@@ -3,7 +3,10 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import subprocess
+import sys
 import tempfile
+import time
 from pathlib import Path
 
 import joblib
@@ -68,19 +71,94 @@ def result_card(r):
 
 def results_table(df: pd.DataFrame):
     st.dataframe(
-        df, hide_index=True, use_container_width=True,
+        df, hide_index=True, width="stretch",
         column_config={
             "score": st.column_config.ProgressColumn("DGA score", min_value=0, max_value=1, format="%.2f"),
             "family_prob": st.column_config.NumberColumn("family prob.", format="%.2f"),
-            "dga_share": st.column_config.ProgressColumn("DGA share", min_value=0, max_value=1, format="%.2f"),
+            "nx_share": st.column_config.ProgressColumn("NXDOMAIN share", min_value=0, max_value=1,
+                                                        format="%.2f"),
+            "nx_domains": st.column_config.NumberColumn("NXDOMAIN names"),
+            "dga_domains": st.column_config.NumberColumn("DGA-like names"),
         })
+
+
+# ---------------------------------------------------------------- live monitor helpers
+LIVE = ROOT / "live_state"
+
+
+def _monitor_proc():
+    p = st.session_state.get("monitor_proc")
+    return p if p is not None and p.poll() is None else None
+
+
+def _stop_monitor():
+    p = _monitor_proc()
+    if p is not None:
+        p.terminate()
+        try:
+            p.wait(timeout=5)
+        except subprocess.TimeoutExpired:
+            p.kill()
+    st.session_state.pop("monitor_proc", None)
+
+
+def _start_monitor(extra: list[str]):
+    _stop_monitor()
+    LIVE.mkdir(exist_ok=True)
+    (LIVE / "state.json").unlink(missing_ok=True)
+    log = open(LIVE / "monitor.log", "w")
+    st.session_state["monitor_proc"] = subprocess.Popen(
+        [sys.executable, str(ROOT / "monitor.py"), "--out", str(LIVE), "--quiet", *extra],
+        cwd=ROOT, stdout=log, stderr=subprocess.STDOUT)
+
+
+@st.fragment(run_every=2)
+def live_view():
+    state_file = LIVE / "state.json"
+    proc = _monitor_proc()
+    if not state_file.exists():
+        if proc is None and (LIVE / "monitor.log").exists():
+            tail = (LIVE / "monitor.log").read_text(errors="ignore").strip().splitlines()[-6:]
+            if tail:
+                st.code("\n".join(tail), language=None)
+        st.info("No monitor running yet. Start one above, or run `python monitor.py` in a terminal.")
+        return
+    try:
+        s = json.loads(state_file.read_text())
+    except (json.JSONDecodeError, OSError):
+        return  # file is being replaced; next refresh picks it up
+    age = time.time() - s["updated"]
+    running = "running" if proc is not None or age < 5 else "stopped"
+    st.caption(f"{s['source']} · {running} · capture clock {s['capture_time']} · "
+               f"updated {age:.0f} s ago")
+    c = s["counts"]
+    hosts = pd.DataFrame(s["hosts"])
+    flagged = hosts[hosts.status != "ok"] if not hosts.empty else hosts
+    m = st.columns(4)
+    m[0].metric("DNS queries", f"{c.get('queries', 0):,}")
+    m[1].metric("NXDOMAIN answers", f"{c.get('nxdomain', 0):,}")
+    m[2].metric("DGA-like names", f"{len(s['flagged'])}")
+    m[3].metric("Hosts flagged", f"{len(flagged)} / {len(hosts)}")
+    for a in reversed(s["alerts"][-5:]):
+        clock = dt.datetime.fromtimestamp(a["time"]).strftime("%H:%M:%S")
+        fam = f" · likely family: {a['likely_family']}" if a["likely_family"] else ""
+        box = st.error if a["status"] == "INFECTED" else st.warning
+        box(f"**{clock} · {a['host']} · {a['status']}**{fam}\n\n" + "\n".join(f"- {r}" for r in a["reasons"]))
+    if not hosts.empty:
+        st.markdown("**Hosts** (counts since monitoring started; `burst_now` = new names in the last 60 s)")
+        results_table(hosts.sort_values(["status", "dga_domains"], ascending=[True, False]))
+    if s["flagged"]:
+        st.markdown("**Latest DGA-like names**")
+        recent = pd.DataFrame(s["flagged"][-15:][::-1])
+        recent["time"] = recent.time.map(lambda t: dt.datetime.fromtimestamp(t).strftime("%H:%M:%S"))
+        results_table(recent)
 
 
 st.title("DGA-Guard")
 st.caption("Machine-learning detection of botnet domains created by Domain Generation Algorithms (DGAs).")
 
-tab_check, tab_scan, tab_how, tab_report = st.tabs(
-    ["Check domains", "Scan DNS traffic", "How DGAs work", "Model report"])
+tab_check, tab_scan, tab_live, tab_how, tab_report = st.tabs(
+    ["Check domains", "Scan DNS traffic", "Live monitor", "How DGAs work", "Model report"])
 
 # ---------------------------------------------------------------- check
 with tab_check:
@@ -122,6 +200,10 @@ with tab_scan:
             st.warning("No DNS queries found in that file.")
         else:
             infected = hosts[hosts.status != "ok"]
+            for h in infected.itertuples():
+                box = st.error if h.status == "INFECTED" else st.warning
+                box(f"**{h.host} · {h.status}**" + (f" · likely family: {h.likely_family}" if h.likely_family else "")
+                    + "\n\n" + "\n".join(f"- {r}" for r in h.reasons.split("; ") if r))
             c1, c2, c3 = st.columns(3)
             c1.metric("DNS queries", f"{len(records):,}")
             c2.metric("Unique domains flagged", f"{(doms.verdict == 'DGA').sum()} / {len(doms)}")
@@ -135,6 +217,23 @@ with tab_scan:
             st.download_button("Download report (JSON)", json.dumps(
                 {"hosts": hosts.to_dict("records"), "domains": doms.to_dict("records")},
                 indent=2, default=str), file_name="dga_guard_report.json")
+
+# ---------------------------------------------------------------- live
+with tab_live:
+    st.write("Watches DNS traffic as it happens. Each host is judged two ways: the **names** it looks up "
+             "(the ML models) and its **behaviour**: a bot hunting for its command server gets "
+             "*NXDOMAIN* (no such domain) again and again, in bursts. Behaviour catches word-based DGAs "
+             "that look like normal names.")
+    b = st.columns([1.3, 1.3, 1, 3])
+    if b[0].button("Start demo replay", type="primary", help="Replays samples/demo_capture.pcap at 30x speed"):
+        _start_monitor(["--replay", str(ROOT / "samples" / "demo_capture.pcap"), "--speed", "30"])
+    if b[1].button("Start live capture", help="Needs Npcap and an Administrator terminal for the dashboard"):
+        _start_monitor([])
+    if b[2].button("Stop"):
+        _stop_monitor()
+    b[3].caption("Simulate an infected PC safely while capturing: "
+                 "`python scripts/simulate_bot.py --family suppobox`")
+    live_view()
 
 # ---------------------------------------------------------------- how
 with tab_how:
@@ -150,7 +249,7 @@ with tab_how:
         st.dataframe(pd.DataFrame({
             f"{day:%d %b}": today, "score": [res[d].score for d in today],
             f"{day + dt.timedelta(days=1):%d %b}": tomorrow,
-            "score ": [res[d].score for d in tomorrow]}), hide_index=True, use_container_width=True)
+            "score ": [res[d].score for d in tomorrow]}), hide_index=True, width="stretch")
         st.caption("Same date gives the same list every time: that is how bot and operator agree.")
     with c2:
         gen = smart_dga()
@@ -162,7 +261,7 @@ with tab_how:
             res = detector().analyse(smart)
             st.dataframe(pd.DataFrame({"domain": smart, "score": [r.score for r in res],
                                        "verdict": [r.verdict for r in res]}),
-                         hide_index=True, use_container_width=True)
+                         hide_index=True, width="stretch")
             st.caption("Pronounceable random names are much harder to catch. "
                        "See the Model report for the full evasion experiment.")
 
@@ -184,7 +283,7 @@ with tab_report:
         c[4].metric("Family accuracy", f"{f['accuracy']:.2%}")
         rows = [{"model": k.replace("_", " ").title(), **{kk: round(vv, 4) for kk, vv in v.items()}}
                 for k, v in m["binary"].items()]
-        st.dataframe(pd.DataFrame(rows), hide_index=True, use_container_width=True)
+        st.dataframe(pd.DataFrame(rows), hide_index=True, width="stretch")
         g1, g2 = st.columns(2)
         g1.image(str(REPORTS / "figures" / "roc.png"))
         g2.image(str(REPORTS / "figures" / "family_recall.png"))

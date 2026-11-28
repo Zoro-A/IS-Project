@@ -39,8 +39,26 @@ def normalise(domain: str) -> tuple[str, str]:
     if not d:
         return "", ""
     ext = _EXTRACT(d)
+    if not ext.suffix and "." in d:
+        # Unknown TLD (a brand-new gTLD, or a reserved one such as .test):
+        # treat the last label as the suffix rather than as the name.
+        parts = d.split(".")
+        return parts[-2], parts[-1]
     label = ext.domain or d.split(".")[0]
     return label, ext.suffix
+
+
+# Names a bot cannot use for command-and-control on the internet: no dot
+# (browser intranet probes, e.g. Chrome's random single-label lookups),
+# reverse lookups and local-network suffixes.
+_LOCAL_SUFFIXES = (".arpa", ".local", ".lan", ".home", ".internal", ".localdomain", ".corp")
+
+
+def is_internet_name(domain: str) -> bool:
+    d = clean(domain)
+    if "." not in d or IPV4_RE.fullmatch(d):
+        return False
+    return not d.endswith(_LOCAL_SUFFIXES)
 
 
 def extract_domains(text: str) -> list[str]:

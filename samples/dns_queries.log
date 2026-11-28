@@ -1,335 +1,1011 @@
-23-Nov-2026 09:00:00.839 queries: info: client 192.168.1.10#61889 (outlook.office365.com): query: outlook.office365.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:00:03.848 queries: info: client 192.168.1.23#59918 (update.microsoft.com): query: update.microsoft.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:00:13.041 queries: info: client 192.168.1.23#56989 (www.reddit.com): query: www.reddit.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:00:43.427 queries: info: client 192.168.1.10#61585 (docs.google.com): query: docs.google.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:00:44.889 queries: info: client 192.168.1.42#64536 (web.whatsapp.com): query: web.whatsapp.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:00:51.318 queries: info: client 192.168.1.23#64623 (fonts.gstatic.com): query: fonts.gstatic.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:00:55.246 queries: info: client 192.168.1.15#49361 (www.instagram.com): query: www.instagram.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:01:17.028 queries: info: client 192.168.1.10#50020 (stackoverflow.com): query: stackoverflow.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:01:21.226 queries: info: client 192.168.1.10#63478 (chat.openai.com): query: chat.openai.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:01:40.777 queries: info: client 192.168.1.15#56814 (api.spotify.com): query: api.spotify.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:02:14.984 queries: info: client 192.168.1.10#59236 (www.geo.tv): query: www.geo.tv IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:02:22.517 queries: info: client 192.168.1.15#56097 (docs.google.com): query: docs.google.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:02:31.916 queries: info: client 192.168.1.15#61982 (stackoverflow.com): query: stackoverflow.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:02:37.637 queries: info: client 192.168.1.23#51701 (www.geo.tv): query: www.geo.tv IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:02:42.854 queries: info: client 192.168.1.23#54773 (docs.google.com): query: docs.google.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:02:47.697 queries: info: client 192.168.1.10#53890 (www.dawn.com): query: www.dawn.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:02:58.521 queries: info: client 192.168.1.10#50230 (www.bbc.co.uk): query: www.bbc.co.uk IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:03:32.797 queries: info: client 192.168.1.10#50033 (www.daraz.pk): query: www.daraz.pk IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:03:38.409 queries: info: client 192.168.1.10#52818 (zoom.us): query: zoom.us IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:03:44.092 queries: info: client 192.168.1.10#52647 (www.wikipedia.org): query: www.wikipedia.org IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:03:59.841 queries: info: client 192.168.1.15#54454 (www.daraz.pk): query: www.daraz.pk IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:04:07.546 queries: info: client 192.168.1.10#60452 (github.com): query: github.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:04:20.770 queries: info: client 192.168.1.10#53799 (stackoverflow.com): query: stackoverflow.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:04:23.234 queries: info: client 192.168.1.15#50093 (zoom.us): query: zoom.us IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:04:28.606 queries: info: client 192.168.1.42#50163 (github.com): query: github.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:04:36.263 queries: info: client 192.168.1.42#50516 (www.amazon.com): query: www.amazon.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:04:38.898 queries: info: client 192.168.1.42#53687 (outlook.office365.com): query: outlook.office365.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:04:49.937 queries: info: client 192.168.1.10#50549 (stackoverflow.com): query: stackoverflow.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:04:50.092 queries: info: client 192.168.1.10#51374 (www.jazz.com.pk): query: www.jazz.com.pk IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:04:54.678 queries: info: client 192.168.1.10#50681 (zoom.us): query: zoom.us IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:04:58.744 queries: info: client 192.168.1.10#51306 (outlook.office365.com): query: outlook.office365.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:05:01.473 queries: info: client 192.168.1.15#61060 (www.bbc.co.uk): query: www.bbc.co.uk IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:05:02.006 queries: info: client 192.168.1.23#55683 (www.linkedin.com): query: www.linkedin.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:05:02.620 queries: info: client 192.168.1.15#51312 (www.linkedin.com): query: www.linkedin.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:05:04.137 queries: info: client 192.168.1.23#61729 (outlook.office365.com): query: outlook.office365.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:05:04.145 queries: info: client 192.168.1.23#52661 (update.microsoft.com): query: update.microsoft.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:05:06.330 queries: info: client 192.168.1.23#57231 (facebook.com): query: facebook.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:05:09.184 queries: info: client 192.168.1.10#55893 (stackoverflow.com): query: stackoverflow.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:05:12.299 queries: info: client 192.168.1.10#55809 (www.nu.edu.pk): query: www.nu.edu.pk IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:05:26.566 queries: info: client 192.168.1.10#52821 (www.geo.tv): query: www.geo.tv IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:05:27.066 queries: info: client 192.168.1.23#50261 (github.com): query: github.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:06:11.000 queries: info: client 192.168.1.10#50280 (www.instagram.com): query: www.instagram.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:06:12.733 queries: info: client 192.168.1.10#52018 (www.nu.edu.pk): query: www.nu.edu.pk IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:06:46.259 queries: info: client 192.168.1.15#58568 (www.bbc.co.uk): query: www.bbc.co.uk IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:07:05.036 queries: info: client 192.168.1.10#64786 (mail.google.com): query: mail.google.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:07:59.135 queries: info: client 192.168.1.23#52424 (www.reddit.com): query: www.reddit.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:08:30.266 queries: info: client 192.168.1.42#53498 (fonts.gstatic.com): query: fonts.gstatic.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:08:34.724 queries: info: client 192.168.1.15#52358 (www.dawn.com): query: www.dawn.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:08:37.914 queries: info: client 192.168.1.23#55869 (facebook.com): query: facebook.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:08:44.435 queries: info: client 192.168.1.10#58800 (www.reddit.com): query: www.reddit.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:08:47.769 queries: info: client 192.168.1.10#59609 (www.youtube.com): query: www.youtube.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:08:54.781 queries: info: client 192.168.1.10#60178 (fonts.gstatic.com): query: fonts.gstatic.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:08:58.067 queries: info: client 192.168.1.23#63037 (outlook.office365.com): query: outlook.office365.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:09:04.142 queries: info: client 192.168.1.10#57709 (chat.openai.com): query: chat.openai.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:09:07.144 queries: info: client 192.168.1.10#49837 (pypi.org): query: pypi.org IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:09:21.284 queries: info: client 192.168.1.10#60650 (www.dawn.com): query: www.dawn.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:09:27.118 queries: info: client 192.168.1.23#57563 (www.jazz.com.pk): query: www.jazz.com.pk IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:09:41.277 queries: info: client 192.168.1.15#58412 (www.geo.tv): query: www.geo.tv IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:09:44.291 queries: info: client 192.168.1.10#50738 (www.netflix.com): query: www.netflix.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:09:46.062 queries: info: client 192.168.1.15#61211 (www.bbc.co.uk): query: www.bbc.co.uk IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:09:53.863 queries: info: client 192.168.1.10#59664 (www.netflix.com): query: www.netflix.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:10:20.448 queries: info: client 192.168.1.15#64752 (www.kaggle.com): query: www.kaggle.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:11:59.704 queries: info: client 192.168.1.10#58577 (pypi.org): query: pypi.org IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:12:00.000 queries: info: client 192.168.1.23#50167 (pennkjjtwhquisrn.eu): query: pennkjjtwhquisrn.eu IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:12:02.000 queries: info: client 192.168.1.23#62682 (reimrlppxuupsbxx.eu): query: reimrlppxuupsbxx.eu IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:12:04.000 queries: info: client 192.168.1.23#50175 (ssdcobihiagnsvhf.eu): query: ssdcobihiagnsvhf.eu IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:12:06.000 queries: info: client 192.168.1.23#63453 (qovjbhsqacnhjcqd.eu): query: qovjbhsqacnhjcqd.eu IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:12:06.365 queries: info: client 192.168.1.15#52373 (zoom.us): query: zoom.us IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:12:08.000 queries: info: client 192.168.1.23#60515 (xkfoxqgmtletavyd.eu): query: xkfoxqgmtletavyd.eu IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:12:10.000 queries: info: client 192.168.1.23#64518 (afyjjfarnnlpfbur.eu): query: afyjjfarnnlpfbur.eu IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:12:12.000 queries: info: client 192.168.1.23#50728 (fqsaehblwpfbrwal.eu): query: fqsaehblwpfbrwal.eu IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:12:14.000 queries: info: client 192.168.1.23#56248 (gpplexvkoabqupii.eu): query: gpplexvkoabqupii.eu IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:12:16.000 queries: info: client 192.168.1.23#52130 (wmxvuumuabsprhgx.eu): query: wmxvuumuabsprhgx.eu IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:12:18.000 queries: info: client 192.168.1.23#58560 (qijnuisacnkeihfw.eu): query: qijnuisacnkeihfw.eu IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:12:20.000 queries: info: client 192.168.1.23#54734 (oatrhpbjkoppyduk.eu): query: oatrhpbjkoppyduk.eu IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:12:22.000 queries: info: client 192.168.1.23#63440 (rkenukotuoutgktu.eu): query: rkenukotuoutgktu.eu IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:12:24.000 queries: info: client 192.168.1.23#49194 (xsjyhvtwjuhacvop.eu): query: xsjyhvtwjuhacvop.eu IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:12:26.000 queries: info: client 192.168.1.23#55772 (eivoqresxubkefbd.eu): query: eivoqresxubkefbd.eu IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:12:28.000 queries: info: client 192.168.1.23#58600 (kifkbdvusdcluasp.eu): query: kifkbdvusdcluasp.eu IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:12:30.000 queries: info: client 192.168.1.23#50920 (dhhlvqfkbunwnllc.eu): query: dhhlvqfkbunwnllc.eu IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:12:32.000 queries: info: client 192.168.1.23#49294 (ioppsbwlkbvywchk.eu): query: ioppsbwlkbvywchk.eu IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:12:34.000 queries: info: client 192.168.1.23#60548 (xxdaanagmwolbdqg.eu): query: xxdaanagmwolbdqg.eu IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:12:35.413 queries: info: client 192.168.1.42#65235 (api.spotify.com): query: api.spotify.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:12:36.000 queries: info: client 192.168.1.23#52287 (waqntpffpuptpssu.eu): query: waqntpffpuptpssu.eu IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:12:38.000 queries: info: client 192.168.1.23#65256 (hrfchwndtouolvgx.eu): query: hrfchwndtouolvgx.eu IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:12:40.000 queries: info: client 192.168.1.23#55198 (wlncjuwntdixnfve.eu): query: wlncjuwntdixnfve.eu IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:12:42.000 queries: info: client 192.168.1.23#65358 (ndjdypmsuwftvvep.eu): query: ndjdypmsuwftvvep.eu IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:12:44.000 queries: info: client 192.168.1.23#60528 (bqwsekmywbelbiop.eu): query: bqwsekmywbelbiop.eu IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:12:46.000 queries: info: client 192.168.1.23#57690 (dqpncyalnfsxjtep.eu): query: dqpncyalnfsxjtep.eu IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:12:48.000 queries: info: client 192.168.1.23#54358 (nhwblrnvcmyvmvdo.eu): query: nhwblrnvcmyvmvdo.eu IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:12:50.000 queries: info: client 192.168.1.23#58449 (nxrgjyjvctrhfutl.eu): query: nxrgjyjvctrhfutl.eu IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:12:52.000 queries: info: client 192.168.1.23#56187 (jknnlpngbpvwqscx.eu): query: jknnlpngbpvwqscx.eu IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:12:54.000 queries: info: client 192.168.1.23#56738 (uyqftvvfvtwgaoja.eu): query: uyqftvvfvtwgaoja.eu IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:12:56.000 queries: info: client 192.168.1.23#65480 (rkcifyccowjhffon.eu): query: rkcifyccowjhffon.eu IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:12:58.000 queries: info: client 192.168.1.23#54584 (bsyjnrqaqpgobrxd.eu): query: bsyjnrqaqpgobrxd.eu IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:13:00.000 queries: info: client 192.168.1.23#52753 (iqaxgreeyqccfowm.eu): query: iqaxgreeyqccfowm.eu IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:13:02.000 queries: info: client 192.168.1.23#51802 (jnyivyrjpdgpxcnt.eu): query: jnyivyrjpdgpxcnt.eu IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:13:04.000 queries: info: client 192.168.1.23#65217 (ghtdbpcirehwryhx.eu): query: ghtdbpcirehwryhx.eu IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:13:04.317 queries: info: client 192.168.1.23#52578 (docs.google.com): query: docs.google.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:13:06.000 queries: info: client 192.168.1.23#59855 (gxyosdkopgoxjrmi.eu): query: gxyosdkopgoxjrmi.eu IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:13:08.000 queries: info: client 192.168.1.23#60804 (jryhyjbsjvfmmtny.eu): query: jryhyjbsjvfmmtny.eu IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:13:10.000 queries: info: client 192.168.1.23#52269 (bkwhxvslfuryvlhi.eu): query: bkwhxvslfuryvlhi.eu IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:13:12.000 queries: info: client 192.168.1.23#62300 (ntfhktceqddugpox.eu): query: ntfhktceqddugpox.eu IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:13:14.000 queries: info: client 192.168.1.23#62082 (mptsiydprourdhej.eu): query: mptsiydprourdhej.eu IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:13:16.000 queries: info: client 192.168.1.23#51975 (cgonmwgjfdmpoque.eu): query: cgonmwgjfdmpoque.eu IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:13:18.000 queries: info: client 192.168.1.23#62984 (gfaoepulmsmwxhpx.eu): query: gfaoepulmsmwxhpx.eu IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:13:36.644 queries: info: client 192.168.1.10#49976 (www.instagram.com): query: www.instagram.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:13:50.650 queries: info: client 192.168.1.42#61340 (chat.openai.com): query: chat.openai.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:13:55.044 queries: info: client 192.168.1.10#55906 (www.bbc.co.uk): query: www.bbc.co.uk IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:14:40.007 queries: info: client 192.168.1.23#59085 (zoom.us): query: zoom.us IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:14:53.445 queries: info: client 192.168.1.23#57776 (google.com): query: google.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:14:54.579 queries: info: client 192.168.1.15#63178 (www.linkedin.com): query: www.linkedin.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:15:07.896 queries: info: client 192.168.1.42#54758 (www.wikipedia.org): query: www.wikipedia.org IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:15:33.713 queries: info: client 192.168.1.15#61581 (mail.google.com): query: mail.google.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:15:42.823 queries: info: client 192.168.1.15#56805 (docs.google.com): query: docs.google.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:15:45.887 queries: info: client 192.168.1.10#64255 (google.com): query: google.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:16:08.124 queries: info: client 192.168.1.15#53309 (www.youtube.com): query: www.youtube.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:16:13.605 queries: info: client 192.168.1.15#50262 (www.dawn.com): query: www.dawn.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:16:13.880 queries: info: client 192.168.1.15#60571 (www.youtube.com): query: www.youtube.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:16:44.624 queries: info: client 192.168.1.15#59856 (docs.google.com): query: docs.google.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:17:04.543 queries: info: client 192.168.1.10#54241 (update.microsoft.com): query: update.microsoft.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:17:22.519 queries: info: client 192.168.1.42#63907 (www.wikipedia.org): query: www.wikipedia.org IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:17:22.593 queries: info: client 192.168.1.10#59747 (outlook.office365.com): query: outlook.office365.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:17:23.859 queries: info: client 192.168.1.15#54707 (docs.google.com): query: docs.google.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:17:27.083 queries: info: client 192.168.1.42#64328 (www.amazon.com): query: www.amazon.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:17:34.679 queries: info: client 192.168.1.15#63530 (cdn.jsdelivr.net): query: cdn.jsdelivr.net IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:18:15.280 queries: info: client 192.168.1.23#57580 (www.bbc.co.uk): query: www.bbc.co.uk IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:18:42.028 queries: info: client 192.168.1.42#56722 (github.com): query: github.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:19:25.797 queries: info: client 192.168.1.10#53282 (outlook.office365.com): query: outlook.office365.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:19:54.382 queries: info: client 192.168.1.42#60098 (zoom.us): query: zoom.us IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:20:15.854 queries: info: client 192.168.1.10#64291 (www.kaggle.com): query: www.kaggle.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:20:16.726 queries: info: client 192.168.1.15#56948 (chat.openai.com): query: chat.openai.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:20:20.818 queries: info: client 192.168.1.15#55429 (www.instagram.com): query: www.instagram.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:20:24.440 queries: info: client 192.168.1.10#57916 (x.com): query: x.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:20:33.736 queries: info: client 192.168.1.23#59031 (www.dawn.com): query: www.dawn.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:21:19.670 queries: info: client 192.168.1.10#54217 (www.daraz.pk): query: www.daraz.pk IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:21:20.025 queries: info: client 192.168.1.10#54263 (www.youtube.com): query: www.youtube.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:21:20.506 queries: info: client 192.168.1.10#57264 (www.bbc.co.uk): query: www.bbc.co.uk IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:21:23.813 queries: info: client 192.168.1.15#59852 (github.com): query: github.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:21:41.696 queries: info: client 192.168.1.10#60575 (cdn.jsdelivr.net): query: cdn.jsdelivr.net IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:21:56.480 queries: info: client 192.168.1.10#54425 (web.whatsapp.com): query: web.whatsapp.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:22:20.631 queries: info: client 192.168.1.10#56892 (www.wikipedia.org): query: www.wikipedia.org IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:23:03.640 queries: info: client 192.168.1.15#59902 (www.amazon.com): query: www.amazon.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:23:27.418 queries: info: client 192.168.1.10#55354 (pypi.org): query: pypi.org IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:23:38.323 queries: info: client 192.168.1.23#57628 (zoom.us): query: zoom.us IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:23:41.364 queries: info: client 192.168.1.10#52487 (web.whatsapp.com): query: web.whatsapp.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:23:53.050 queries: info: client 192.168.1.10#54545 (www.nu.edu.pk): query: www.nu.edu.pk IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:23:53.724 queries: info: client 192.168.1.15#52482 (pypi.org): query: pypi.org IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:24:05.919 queries: info: client 192.168.1.10#55555 (www.linkedin.com): query: www.linkedin.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:24:16.911 queries: info: client 192.168.1.23#61742 (x.com): query: x.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:24:21.412 queries: info: client 192.168.1.15#54098 (pypi.org): query: pypi.org IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:24:59.893 queries: info: client 192.168.1.15#54012 (www.nu.edu.pk): query: www.nu.edu.pk IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:25:05.419 queries: info: client 192.168.1.10#59051 (cdn.jsdelivr.net): query: cdn.jsdelivr.net IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:25:18.114 queries: info: client 192.168.1.10#58897 (www.wikipedia.org): query: www.wikipedia.org IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:25:31.141 queries: info: client 192.168.1.15#63403 (www.wikipedia.org): query: www.wikipedia.org IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:25:50.666 queries: info: client 192.168.1.23#58124 (web.whatsapp.com): query: web.whatsapp.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:26:01.713 queries: info: client 192.168.1.15#55580 (www.instagram.com): query: www.instagram.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:26:02.130 queries: info: client 192.168.1.10#52732 (www.netflix.com): query: www.netflix.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:26:25.649 queries: info: client 192.168.1.15#52653 (www.youtube.com): query: www.youtube.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:26:31.625 queries: info: client 192.168.1.15#58353 (www.wikipedia.org): query: www.wikipedia.org IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:26:35.694 queries: info: client 192.168.1.15#55916 (www.instagram.com): query: www.instagram.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:26:50.019 queries: info: client 192.168.1.10#61877 (x.com): query: x.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:27:13.584 queries: info: client 192.168.1.15#64353 (www.netflix.com): query: www.netflix.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:27:23.917 queries: info: client 192.168.1.10#50263 (www.nu.edu.pk): query: www.nu.edu.pk IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:27:25.014 queries: info: client 192.168.1.42#49565 (www.wikipedia.org): query: www.wikipedia.org IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:27:47.377 queries: info: client 192.168.1.10#62227 (github.com): query: github.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:27:52.786 queries: info: client 192.168.1.42#63456 (chat.openai.com): query: chat.openai.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:28:20.064 queries: info: client 192.168.1.10#56441 (www.instagram.com): query: www.instagram.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:28:26.945 queries: info: client 192.168.1.10#58858 (www.daraz.pk): query: www.daraz.pk IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:28:40.917 queries: info: client 192.168.1.10#64332 (docs.google.com): query: docs.google.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:28:43.038 queries: info: client 192.168.1.10#49876 (classroom.google.com): query: classroom.google.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:28:46.104 queries: info: client 192.168.1.10#53798 (x.com): query: x.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:28:49.422 queries: info: client 192.168.1.10#57580 (zoom.us): query: zoom.us IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:29:08.872 queries: info: client 192.168.1.42#62413 (stackoverflow.com): query: stackoverflow.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:29:21.459 queries: info: client 192.168.1.23#49332 (google.com): query: google.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:29:37.294 queries: info: client 192.168.1.10#57091 (api.spotify.com): query: api.spotify.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:29:38.215 queries: info: client 192.168.1.42#63243 (update.microsoft.com): query: update.microsoft.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:29:47.092 queries: info: client 192.168.1.10#62952 (www.geo.tv): query: www.geo.tv IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:30:09.950 queries: info: client 192.168.1.23#56641 (www.instagram.com): query: www.instagram.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:30:27.770 queries: info: client 192.168.1.15#56642 (www.youtube.com): query: www.youtube.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:30:27.906 queries: info: client 192.168.1.15#55099 (cdn.jsdelivr.net): query: cdn.jsdelivr.net IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:30:29.362 queries: info: client 192.168.1.15#53222 (www.kaggle.com): query: www.kaggle.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:30:44.144 queries: info: client 192.168.1.15#64025 (www.wikipedia.org): query: www.wikipedia.org IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:30:51.245 queries: info: client 192.168.1.15#63325 (cdn.jsdelivr.net): query: cdn.jsdelivr.net IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:30:58.804 queries: info: client 192.168.1.10#59408 (api.spotify.com): query: api.spotify.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:31:06.228 queries: info: client 192.168.1.10#57665 (classroom.google.com): query: classroom.google.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:31:30.707 queries: info: client 192.168.1.10#52358 (www.netflix.com): query: www.netflix.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:31:35.691 queries: info: client 192.168.1.15#62900 (www.dawn.com): query: www.dawn.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:31:36.894 queries: info: client 192.168.1.15#57094 (cdn.jsdelivr.net): query: cdn.jsdelivr.net IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:31:54.569 queries: info: client 192.168.1.15#62263 (www.youtube.com): query: www.youtube.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:31:57.332 queries: info: client 192.168.1.10#54278 (www.netflix.com): query: www.netflix.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:32:11.827 queries: info: client 192.168.1.10#57345 (www.reddit.com): query: www.reddit.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:32:26.469 queries: info: client 192.168.1.10#63031 (zoom.us): query: zoom.us IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:33:23.312 queries: info: client 192.168.1.15#64970 (teams.microsoft.com): query: teams.microsoft.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:33:36.926 queries: info: client 192.168.1.10#64067 (docs.google.com): query: docs.google.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:33:51.725 queries: info: client 192.168.1.10#49796 (api.spotify.com): query: api.spotify.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:34:37.570 queries: info: client 192.168.1.10#62565 (www.nu.edu.pk): query: www.nu.edu.pk IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:35:08.022 queries: info: client 192.168.1.10#55150 (chat.openai.com): query: chat.openai.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:35:39.731 queries: info: client 192.168.1.10#59901 (chat.openai.com): query: chat.openai.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:35:55.602 queries: info: client 192.168.1.23#49500 (www.amazon.com): query: www.amazon.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:36:02.618 queries: info: client 192.168.1.10#61889 (stackoverflow.com): query: stackoverflow.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:36:12.116 queries: info: client 192.168.1.42#65203 (www.linkedin.com): query: www.linkedin.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:36:30.796 queries: info: client 192.168.1.15#52637 (outlook.office365.com): query: outlook.office365.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:36:32.252 queries: info: client 192.168.1.10#50401 (www.wikipedia.org): query: www.wikipedia.org IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:36:35.324 queries: info: client 192.168.1.10#57384 (teams.microsoft.com): query: teams.microsoft.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:36:41.664 queries: info: client 192.168.1.10#56291 (www.kaggle.com): query: www.kaggle.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:36:49.454 queries: info: client 192.168.1.10#54422 (www.wikipedia.org): query: www.wikipedia.org IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:37:00.000 queries: info: client 192.168.1.42#55699 (wentprice.net): query: wentprice.net IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:37:03.000 queries: info: client 192.168.1.42#60562 (katherinaunderwood.net): query: katherinaunderwood.net IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:37:06.000 queries: info: client 192.168.1.42#52464 (southfind.net): query: southfind.net IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:37:08.764 queries: info: client 192.168.1.15#64119 (www.daraz.pk): query: www.daraz.pk IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:37:09.000 queries: info: client 192.168.1.42#55868 (forwardvalley.net): query: forwardvalley.net IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:37:12.000 queries: info: client 192.168.1.42#64740 (withinobject.net): query: withinobject.net IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:37:15.000 queries: info: client 192.168.1.42#49679 (wentouter.net): query: wentouter.net IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:37:16.142 queries: info: client 192.168.1.42#61273 (www.dawn.com): query: www.dawn.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:37:18.000 queries: info: client 192.168.1.42#60386 (hairhers.net): query: hairhers.net IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:37:18.132 queries: info: client 192.168.1.15#62598 (facebook.com): query: facebook.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:37:21.000 queries: info: client 192.168.1.42#64124 (amountquarter.net): query: amountquarter.net IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:37:24.000 queries: info: client 192.168.1.42#56036 (maximilianchristopherson.net): query: maximilianchristopherson.net IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:37:26.639 queries: info: client 192.168.1.10#55174 (google.com): query: google.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:37:27.000 queries: info: client 192.168.1.42#62013 (southcount.net): query: southcount.net IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:37:30.000 queries: info: client 192.168.1.42#53162 (jumpbegan.net): query: jumpbegan.net IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:37:33.000 queries: info: client 192.168.1.42#60800 (equaltook.net): query: equaltook.net IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:37:36.000 queries: info: client 192.168.1.42#51007 (eveningborrow.net): query: eveningborrow.net IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:37:39.000 queries: info: client 192.168.1.42#57424 (quickguide.net): query: quickguide.net IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:37:39.961 queries: info: client 192.168.1.23#58142 (cdn.jsdelivr.net): query: cdn.jsdelivr.net IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:37:42.000 queries: info: client 192.168.1.42#61664 (requireearly.net): query: requireearly.net IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:37:43.215 queries: info: client 192.168.1.15#62248 (api.spotify.com): query: api.spotify.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:37:45.000 queries: info: client 192.168.1.42#51167 (lookmarch.net): query: lookmarch.net IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:37:48.000 queries: info: client 192.168.1.42#49588 (fairrule.net): query: fairrule.net IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:37:51.000 queries: info: client 192.168.1.42#51615 (uponpaid.net): query: uponpaid.net IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:37:54.000 queries: info: client 192.168.1.42#62868 (washingtongeorgeson.net): query: washingtongeorgeson.net IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:37:57.000 queries: info: client 192.168.1.42#62932 (rathersafety.net): query: rathersafety.net IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:38:00.000 queries: info: client 192.168.1.42#60690 (deadcity.net): query: deadcity.net IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:38:03.000 queries: info: client 192.168.1.42#57840 (dutyguide.net): query: dutyguide.net IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:38:03.982 queries: info: client 192.168.1.15#52732 (fonts.gstatic.com): query: fonts.gstatic.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:38:06.000 queries: info: client 192.168.1.42#56506 (thenhome.net): query: thenhome.net IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:38:09.000 queries: info: client 192.168.1.42#59096 (amounttravel.net): query: amounttravel.net IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:38:11.190 queries: info: client 192.168.1.10#62274 (www.instagram.com): query: www.instagram.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:38:12.000 queries: info: client 192.168.1.42#56325 (gentleconsider.net): query: gentleconsider.net IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:38:49.663 queries: info: client 192.168.1.10#61995 (www.jazz.com.pk): query: www.jazz.com.pk IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:39:23.433 queries: info: client 192.168.1.23#64294 (www.nu.edu.pk): query: www.nu.edu.pk IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:39:26.165 queries: info: client 192.168.1.10#56099 (x.com): query: x.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:39:27.157 queries: info: client 192.168.1.23#54543 (update.microsoft.com): query: update.microsoft.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:39:29.953 queries: info: client 192.168.1.23#53388 (www.geo.tv): query: www.geo.tv IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:39:33.478 queries: info: client 192.168.1.42#51409 (www.wikipedia.org): query: www.wikipedia.org IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:40:16.159 queries: info: client 192.168.1.15#55481 (www.geo.tv): query: www.geo.tv IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:40:56.392 queries: info: client 192.168.1.15#64525 (www.kaggle.com): query: www.kaggle.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:40:57.803 queries: info: client 192.168.1.10#56557 (update.microsoft.com): query: update.microsoft.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:41:15.870 queries: info: client 192.168.1.23#53944 (www.bbc.co.uk): query: www.bbc.co.uk IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:41:31.866 queries: info: client 192.168.1.42#60723 (pypi.org): query: pypi.org IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:41:33.078 queries: info: client 192.168.1.10#62694 (x.com): query: x.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:41:33.831 queries: info: client 192.168.1.15#64490 (www.jazz.com.pk): query: www.jazz.com.pk IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:41:46.308 queries: info: client 192.168.1.10#58797 (fonts.gstatic.com): query: fonts.gstatic.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:41:49.351 queries: info: client 192.168.1.10#53253 (www.wikipedia.org): query: www.wikipedia.org IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:41:57.184 queries: info: client 192.168.1.15#64533 (fonts.gstatic.com): query: fonts.gstatic.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:42:01.502 queries: info: client 192.168.1.15#60776 (github.com): query: github.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:42:23.028 queries: info: client 192.168.1.10#56703 (x.com): query: x.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:43:19.743 queries: info: client 192.168.1.15#57914 (www.youtube.com): query: www.youtube.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:43:29.275 queries: info: client 192.168.1.10#61477 (classroom.google.com): query: classroom.google.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:43:45.606 queries: info: client 192.168.1.42#57460 (api.spotify.com): query: api.spotify.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:43:46.003 queries: info: client 192.168.1.10#63114 (www.amazon.com): query: www.amazon.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:44:01.867 queries: info: client 192.168.1.23#55243 (www.dawn.com): query: www.dawn.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:44:18.108 queries: info: client 192.168.1.10#64932 (www.nu.edu.pk): query: www.nu.edu.pk IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:44:23.542 queries: info: client 192.168.1.10#49240 (www.bbc.co.uk): query: www.bbc.co.uk IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:44:44.620 queries: info: client 192.168.1.42#58366 (www.kaggle.com): query: www.kaggle.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:44:48.055 queries: info: client 192.168.1.15#60882 (stackoverflow.com): query: stackoverflow.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:44:53.755 queries: info: client 192.168.1.42#57179 (github.com): query: github.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:44:58.826 queries: info: client 192.168.1.10#59042 (fonts.gstatic.com): query: fonts.gstatic.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:45:29.314 queries: info: client 192.168.1.10#59648 (zoom.us): query: zoom.us IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:45:35.975 queries: info: client 192.168.1.15#64865 (www.wikipedia.org): query: www.wikipedia.org IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:45:49.247 queries: info: client 192.168.1.15#65041 (teams.microsoft.com): query: teams.microsoft.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:45:51.520 queries: info: client 192.168.1.23#63192 (pypi.org): query: pypi.org IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:45:52.455 queries: info: client 192.168.1.10#51951 (teams.microsoft.com): query: teams.microsoft.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:46:01.092 queries: info: client 192.168.1.42#61028 (www.instagram.com): query: www.instagram.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:46:01.811 queries: info: client 192.168.1.42#54157 (www.instagram.com): query: www.instagram.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:46:05.638 queries: info: client 192.168.1.10#59086 (www.dawn.com): query: www.dawn.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:46:38.023 queries: info: client 192.168.1.10#61771 (chat.openai.com): query: chat.openai.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:47:02.169 queries: info: client 192.168.1.15#51021 (outlook.office365.com): query: outlook.office365.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:47:03.380 queries: info: client 192.168.1.15#51946 (stackoverflow.com): query: stackoverflow.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:47:39.766 queries: info: client 192.168.1.10#59791 (cdn.jsdelivr.net): query: cdn.jsdelivr.net IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:47:58.717 queries: info: client 192.168.1.10#53752 (github.com): query: github.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:48:21.882 queries: info: client 192.168.1.10#60461 (www.nu.edu.pk): query: www.nu.edu.pk IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:48:23.407 queries: info: client 192.168.1.10#49643 (outlook.office365.com): query: outlook.office365.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:49:11.198 queries: info: client 192.168.1.15#49528 (fonts.gstatic.com): query: fonts.gstatic.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:49:11.631 queries: info: client 192.168.1.42#56025 (www.jazz.com.pk): query: www.jazz.com.pk IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:49:34.158 queries: info: client 192.168.1.15#51511 (api.spotify.com): query: api.spotify.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:49:35.072 queries: info: client 192.168.1.23#58752 (www.bbc.co.uk): query: www.bbc.co.uk IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:49:37.702 queries: info: client 192.168.1.15#57344 (www.dawn.com): query: www.dawn.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:50:03.101 queries: info: client 192.168.1.15#52478 (web.whatsapp.com): query: web.whatsapp.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:50:04.735 queries: info: client 192.168.1.10#53829 (www.daraz.pk): query: www.daraz.pk IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:50:08.956 queries: info: client 192.168.1.23#56807 (web.whatsapp.com): query: web.whatsapp.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:50:23.999 queries: info: client 192.168.1.15#55235 (www.dawn.com): query: www.dawn.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:50:46.081 queries: info: client 192.168.1.42#63961 (cdn.jsdelivr.net): query: cdn.jsdelivr.net IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:50:56.172 queries: info: client 192.168.1.10#60504 (chat.openai.com): query: chat.openai.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:51:50.344 queries: info: client 192.168.1.10#54154 (www.linkedin.com): query: www.linkedin.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:52:13.936 queries: info: client 192.168.1.23#55985 (www.amazon.com): query: www.amazon.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:52:22.100 queries: info: client 192.168.1.15#62340 (docs.google.com): query: docs.google.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:52:27.596 queries: info: client 192.168.1.10#54654 (update.microsoft.com): query: update.microsoft.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:52:59.620 queries: info: client 192.168.1.15#52114 (web.whatsapp.com): query: web.whatsapp.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:53:00.181 queries: info: client 192.168.1.10#58885 (www.geo.tv): query: www.geo.tv IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:53:13.345 queries: info: client 192.168.1.10#55619 (x.com): query: x.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:53:51.734 queries: info: client 192.168.1.15#65354 (mail.google.com): query: mail.google.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:54:34.934 queries: info: client 192.168.1.10#56134 (api.spotify.com): query: api.spotify.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:54:35.197 queries: info: client 192.168.1.10#51728 (www.instagram.com): query: www.instagram.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:54:35.595 queries: info: client 192.168.1.23#63523 (www.youtube.com): query: www.youtube.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:54:36.061 queries: info: client 192.168.1.15#52985 (x.com): query: x.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:55:22.023 queries: info: client 192.168.1.15#53032 (www.instagram.com): query: www.instagram.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:55:36.009 queries: info: client 192.168.1.15#57818 (www.linkedin.com): query: www.linkedin.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:56:04.714 queries: info: client 192.168.1.15#62883 (stackoverflow.com): query: stackoverflow.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:56:10.515 queries: info: client 192.168.1.42#56825 (www.youtube.com): query: www.youtube.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:56:17.253 queries: info: client 192.168.1.15#53717 (classroom.google.com): query: classroom.google.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:56:22.216 queries: info: client 192.168.1.15#64659 (www.reddit.com): query: www.reddit.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:56:40.851 queries: info: client 192.168.1.10#65309 (www.kaggle.com): query: www.kaggle.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:56:50.818 queries: info: client 192.168.1.10#51067 (web.whatsapp.com): query: web.whatsapp.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:57:03.548 queries: info: client 192.168.1.10#65023 (www.reddit.com): query: www.reddit.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:57:09.865 queries: info: client 192.168.1.42#64457 (www.dawn.com): query: www.dawn.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:57:11.152 queries: info: client 192.168.1.10#53884 (web.whatsapp.com): query: web.whatsapp.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:57:18.002 queries: info: client 192.168.1.10#65253 (www.reddit.com): query: www.reddit.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:57:19.684 queries: info: client 192.168.1.10#57231 (www.reddit.com): query: www.reddit.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:57:27.832 queries: info: client 192.168.1.10#65476 (outlook.office365.com): query: outlook.office365.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:57:34.257 queries: info: client 192.168.1.23#54546 (update.microsoft.com): query: update.microsoft.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:57:42.431 queries: info: client 192.168.1.23#49368 (teams.microsoft.com): query: teams.microsoft.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:58:03.161 queries: info: client 192.168.1.15#54406 (www.bbc.co.uk): query: www.bbc.co.uk IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:58:13.124 queries: info: client 192.168.1.23#59660 (zoom.us): query: zoom.us IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:58:18.105 queries: info: client 192.168.1.15#64486 (stackoverflow.com): query: stackoverflow.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:58:42.604 queries: info: client 192.168.1.10#65457 (github.com): query: github.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:58:54.774 queries: info: client 192.168.1.23#58878 (www.dawn.com): query: www.dawn.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:59:04.803 queries: info: client 192.168.1.10#64414 (www.jazz.com.pk): query: www.jazz.com.pk IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:59:22.572 queries: info: client 192.168.1.10#61438 (www.linkedin.com): query: www.linkedin.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:59:35.204 queries: info: client 192.168.1.10#63105 (www.youtube.com): query: www.youtube.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:59:38.281 queries: info: client 192.168.1.42#62875 (update.microsoft.com): query: update.microsoft.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:59:38.661 queries: info: client 192.168.1.15#51622 (www.nu.edu.pk): query: www.nu.edu.pk IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:59:39.501 queries: info: client 192.168.1.15#55067 (mail.google.com): query: mail.google.com IN A +E(0) (192.168.1.1)
-23-Nov-2026 09:59:40.196 queries: info: client 192.168.1.15#60960 (facebook.com): query: facebook.com IN A +E(0) (192.168.1.1)
+Nov 23 09:00:00 dnsmasq[812]: query[A] outlook.office365.com from 192.168.1.10
+Nov 23 09:00:00 dnsmasq[812]: forwarded outlook.office365.com to 8.8.8.8
+Nov 23 09:00:00 dnsmasq[812]: reply outlook.office365.com is 79.254.248.101
+Nov 23 09:00:03 dnsmasq[812]: query[A] update.microsoft.com from 192.168.1.23
+Nov 23 09:00:03 dnsmasq[812]: forwarded update.microsoft.com to 8.8.8.8
+Nov 23 09:00:03 dnsmasq[812]: reply update.microsoft.com is 194.230.207.78
+Nov 23 09:00:13 dnsmasq[812]: query[A] www.reddit.com from 192.168.1.23
+Nov 23 09:00:13 dnsmasq[812]: forwarded www.reddit.com to 8.8.8.8
+Nov 23 09:00:13 dnsmasq[812]: reply www.reddit.com is 116.161.61.216
+Nov 23 09:00:43 dnsmasq[812]: query[A] docs.google.com from 192.168.1.10
+Nov 23 09:00:43 dnsmasq[812]: forwarded docs.google.com to 8.8.8.8
+Nov 23 09:00:43 dnsmasq[812]: reply docs.google.com is 121.61.100.183
+Nov 23 09:00:44 dnsmasq[812]: query[A] web.whatsapp.com from 192.168.1.42
+Nov 23 09:00:44 dnsmasq[812]: forwarded web.whatsapp.com to 8.8.8.8
+Nov 23 09:00:44 dnsmasq[812]: reply web.whatsapp.com is 115.33.201.100
+Nov 23 09:00:51 dnsmasq[812]: query[A] fonts.gstatic.com from 192.168.1.23
+Nov 23 09:00:51 dnsmasq[812]: forwarded fonts.gstatic.com to 8.8.8.8
+Nov 23 09:00:51 dnsmasq[812]: reply fonts.gstatic.com is 129.140.24.72
+Nov 23 09:00:55 dnsmasq[812]: query[A] www.instagram.com from 192.168.1.15
+Nov 23 09:00:55 dnsmasq[812]: forwarded www.instagram.com to 8.8.8.8
+Nov 23 09:00:55 dnsmasq[812]: reply www.instagram.com is 83.136.223.131
+Nov 23 09:01:17 dnsmasq[812]: query[A] stackoverflow.com from 192.168.1.10
+Nov 23 09:01:17 dnsmasq[812]: forwarded stackoverflow.com to 8.8.8.8
+Nov 23 09:01:17 dnsmasq[812]: reply stackoverflow.com is 27.204.104.185
+Nov 23 09:01:21 dnsmasq[812]: query[A] chat.openai.com from 192.168.1.10
+Nov 23 09:01:21 dnsmasq[812]: forwarded chat.openai.com to 8.8.8.8
+Nov 23 09:01:21 dnsmasq[812]: reply chat.openai.com is 177.70.146.125
+Nov 23 09:01:40 dnsmasq[812]: query[A] api.spotify.com from 192.168.1.15
+Nov 23 09:01:40 dnsmasq[812]: forwarded api.spotify.com to 8.8.8.8
+Nov 23 09:01:40 dnsmasq[812]: reply api.spotify.com is 140.212.175.73
+Nov 23 09:02:14 dnsmasq[812]: query[A] www.geo.tv from 192.168.1.10
+Nov 23 09:02:14 dnsmasq[812]: forwarded www.geo.tv to 8.8.8.8
+Nov 23 09:02:14 dnsmasq[812]: reply www.geo.tv is 187.122.154.124
+Nov 23 09:02:22 dnsmasq[812]: query[A] docs.google.com from 192.168.1.15
+Nov 23 09:02:22 dnsmasq[812]: forwarded docs.google.com to 8.8.8.8
+Nov 23 09:02:22 dnsmasq[812]: reply docs.google.com is 62.82.38.54
+Nov 23 09:02:31 dnsmasq[812]: query[A] stackoverflow.com from 192.168.1.15
+Nov 23 09:02:31 dnsmasq[812]: forwarded stackoverflow.com to 8.8.8.8
+Nov 23 09:02:31 dnsmasq[812]: reply stackoverflow.com is 135.170.230.110
+Nov 23 09:02:37 dnsmasq[812]: query[A] www.geo.tv from 192.168.1.23
+Nov 23 09:02:37 dnsmasq[812]: forwarded www.geo.tv to 8.8.8.8
+Nov 23 09:02:37 dnsmasq[812]: reply www.geo.tv is 43.89.175.143
+Nov 23 09:02:42 dnsmasq[812]: query[A] docs.google.com from 192.168.1.23
+Nov 23 09:02:42 dnsmasq[812]: forwarded docs.google.com to 8.8.8.8
+Nov 23 09:02:42 dnsmasq[812]: reply docs.google.com is 86.103.10.192
+Nov 23 09:02:47 dnsmasq[812]: query[A] www.dawn.com from 192.168.1.10
+Nov 23 09:02:47 dnsmasq[812]: forwarded www.dawn.com to 8.8.8.8
+Nov 23 09:02:47 dnsmasq[812]: reply www.dawn.com is 210.107.192.70
+Nov 23 09:02:58 dnsmasq[812]: query[A] www.bbc.co.uk from 192.168.1.10
+Nov 23 09:02:58 dnsmasq[812]: forwarded www.bbc.co.uk to 8.8.8.8
+Nov 23 09:02:58 dnsmasq[812]: reply www.bbc.co.uk is 91.184.64.176
+Nov 23 09:03:32 dnsmasq[812]: query[A] www.daraz.pk from 192.168.1.10
+Nov 23 09:03:32 dnsmasq[812]: forwarded www.daraz.pk to 8.8.8.8
+Nov 23 09:03:32 dnsmasq[812]: reply www.daraz.pk is 89.127.196.103
+Nov 23 09:03:38 dnsmasq[812]: query[A] zoom.us from 192.168.1.10
+Nov 23 09:03:38 dnsmasq[812]: forwarded zoom.us to 8.8.8.8
+Nov 23 09:03:38 dnsmasq[812]: reply zoom.us is 25.65.16.109
+Nov 23 09:03:44 dnsmasq[812]: query[A] www.wikipedia.org from 192.168.1.10
+Nov 23 09:03:44 dnsmasq[812]: forwarded www.wikipedia.org to 8.8.8.8
+Nov 23 09:03:44 dnsmasq[812]: reply www.wikipedia.org is 20.37.200.239
+Nov 23 09:03:59 dnsmasq[812]: query[A] www.daraz.pk from 192.168.1.15
+Nov 23 09:03:59 dnsmasq[812]: forwarded www.daraz.pk to 8.8.8.8
+Nov 23 09:03:59 dnsmasq[812]: reply www.daraz.pk is 83.55.114.40
+Nov 23 09:04:07 dnsmasq[812]: query[A] github.com from 192.168.1.10
+Nov 23 09:04:07 dnsmasq[812]: forwarded github.com to 8.8.8.8
+Nov 23 09:04:07 dnsmasq[812]: reply github.com is 41.20.0.201
+Nov 23 09:04:20 dnsmasq[812]: query[A] stackoverflow.com from 192.168.1.10
+Nov 23 09:04:20 dnsmasq[812]: forwarded stackoverflow.com to 8.8.8.8
+Nov 23 09:04:20 dnsmasq[812]: reply stackoverflow.com is 52.128.223.179
+Nov 23 09:04:23 dnsmasq[812]: query[A] zoom.us from 192.168.1.15
+Nov 23 09:04:23 dnsmasq[812]: forwarded zoom.us to 8.8.8.8
+Nov 23 09:04:23 dnsmasq[812]: reply zoom.us is 96.98.198.67
+Nov 23 09:04:28 dnsmasq[812]: query[A] github.com from 192.168.1.42
+Nov 23 09:04:28 dnsmasq[812]: forwarded github.com to 8.8.8.8
+Nov 23 09:04:28 dnsmasq[812]: reply github.com is 157.154.235.72
+Nov 23 09:04:36 dnsmasq[812]: query[A] www.amazon.com from 192.168.1.42
+Nov 23 09:04:36 dnsmasq[812]: forwarded www.amazon.com to 8.8.8.8
+Nov 23 09:04:36 dnsmasq[812]: reply www.amazon.com is 154.120.126.8
+Nov 23 09:04:38 dnsmasq[812]: query[A] outlook.office365.com from 192.168.1.42
+Nov 23 09:04:38 dnsmasq[812]: forwarded outlook.office365.com to 8.8.8.8
+Nov 23 09:04:38 dnsmasq[812]: reply outlook.office365.com is 25.99.255.227
+Nov 23 09:04:49 dnsmasq[812]: query[A] stackoverflow.com from 192.168.1.10
+Nov 23 09:04:49 dnsmasq[812]: forwarded stackoverflow.com to 8.8.8.8
+Nov 23 09:04:49 dnsmasq[812]: reply stackoverflow.com is 85.116.217.237
+Nov 23 09:04:50 dnsmasq[812]: query[A] www.jazz.com.pk from 192.168.1.10
+Nov 23 09:04:50 dnsmasq[812]: forwarded www.jazz.com.pk to 8.8.8.8
+Nov 23 09:04:50 dnsmasq[812]: reply www.jazz.com.pk is 198.173.215.93
+Nov 23 09:04:54 dnsmasq[812]: query[A] zoom.us from 192.168.1.10
+Nov 23 09:04:54 dnsmasq[812]: forwarded zoom.us to 8.8.8.8
+Nov 23 09:04:54 dnsmasq[812]: reply zoom.us is 94.34.105.127
+Nov 23 09:04:58 dnsmasq[812]: query[A] outlook.office365.com from 192.168.1.10
+Nov 23 09:04:58 dnsmasq[812]: forwarded outlook.office365.com to 8.8.8.8
+Nov 23 09:04:58 dnsmasq[812]: reply outlook.office365.com is 79.238.113.68
+Nov 23 09:05:00 dnsmasq[812]: query[A] gooogle.com from 192.168.1.10
+Nov 23 09:05:00 dnsmasq[812]: forwarded gooogle.com to 8.8.8.8
+Nov 23 09:05:00 dnsmasq[812]: reply gooogle.com is NXDOMAIN
+Nov 23 09:05:01 dnsmasq[812]: query[A] www.bbc.co.uk from 192.168.1.15
+Nov 23 09:05:01 dnsmasq[812]: forwarded www.bbc.co.uk to 8.8.8.8
+Nov 23 09:05:01 dnsmasq[812]: reply www.bbc.co.uk is 172.74.201.14
+Nov 23 09:05:02 dnsmasq[812]: query[A] www.linkedin.com from 192.168.1.23
+Nov 23 09:05:02 dnsmasq[812]: forwarded www.linkedin.com to 8.8.8.8
+Nov 23 09:05:02 dnsmasq[812]: reply www.linkedin.com is 33.30.94.101
+Nov 23 09:05:02 dnsmasq[812]: query[A] www.linkedin.com from 192.168.1.15
+Nov 23 09:05:02 dnsmasq[812]: forwarded www.linkedin.com to 8.8.8.8
+Nov 23 09:05:02 dnsmasq[812]: reply www.linkedin.com is 40.84.168.49
+Nov 23 09:05:04 dnsmasq[812]: query[A] outlook.office365.com from 192.168.1.23
+Nov 23 09:05:04 dnsmasq[812]: forwarded outlook.office365.com to 8.8.8.8
+Nov 23 09:05:04 dnsmasq[812]: reply outlook.office365.com is 99.193.191.253
+Nov 23 09:05:04 dnsmasq[812]: query[A] update.microsoft.com from 192.168.1.23
+Nov 23 09:05:04 dnsmasq[812]: forwarded update.microsoft.com to 8.8.8.8
+Nov 23 09:05:04 dnsmasq[812]: reply update.microsoft.com is 20.40.143.21
+Nov 23 09:05:06 dnsmasq[812]: query[A] facebook.com from 192.168.1.23
+Nov 23 09:05:06 dnsmasq[812]: forwarded facebook.com to 8.8.8.8
+Nov 23 09:05:06 dnsmasq[812]: reply facebook.com is 117.182.158.211
+Nov 23 09:05:09 dnsmasq[812]: query[A] stackoverflow.com from 192.168.1.10
+Nov 23 09:05:09 dnsmasq[812]: forwarded stackoverflow.com to 8.8.8.8
+Nov 23 09:05:09 dnsmasq[812]: reply stackoverflow.com is 200.242.100.96
+Nov 23 09:05:12 dnsmasq[812]: query[A] www.nu.edu.pk from 192.168.1.10
+Nov 23 09:05:12 dnsmasq[812]: forwarded www.nu.edu.pk to 8.8.8.8
+Nov 23 09:05:12 dnsmasq[812]: reply www.nu.edu.pk is 102.186.242.8
+Nov 23 09:05:26 dnsmasq[812]: query[A] www.geo.tv from 192.168.1.10
+Nov 23 09:05:26 dnsmasq[812]: forwarded www.geo.tv to 8.8.8.8
+Nov 23 09:05:26 dnsmasq[812]: reply www.geo.tv is 30.192.17.119
+Nov 23 09:05:27 dnsmasq[812]: query[A] github.com from 192.168.1.23
+Nov 23 09:05:27 dnsmasq[812]: forwarded github.com to 8.8.8.8
+Nov 23 09:05:27 dnsmasq[812]: reply github.com is 69.32.173.93
+Nov 23 09:06:11 dnsmasq[812]: query[A] www.instagram.com from 192.168.1.10
+Nov 23 09:06:11 dnsmasq[812]: forwarded www.instagram.com to 8.8.8.8
+Nov 23 09:06:11 dnsmasq[812]: reply www.instagram.com is 211.162.141.77
+Nov 23 09:06:12 dnsmasq[812]: query[A] www.nu.edu.pk from 192.168.1.10
+Nov 23 09:06:12 dnsmasq[812]: forwarded www.nu.edu.pk to 8.8.8.8
+Nov 23 09:06:12 dnsmasq[812]: reply www.nu.edu.pk is 79.54.243.184
+Nov 23 09:06:46 dnsmasq[812]: query[A] www.bbc.co.uk from 192.168.1.15
+Nov 23 09:06:46 dnsmasq[812]: forwarded www.bbc.co.uk to 8.8.8.8
+Nov 23 09:06:46 dnsmasq[812]: reply www.bbc.co.uk is 130.252.67.238
+Nov 23 09:07:05 dnsmasq[812]: query[A] mail.google.com from 192.168.1.10
+Nov 23 09:07:05 dnsmasq[812]: forwarded mail.google.com to 8.8.8.8
+Nov 23 09:07:05 dnsmasq[812]: reply mail.google.com is 197.77.120.84
+Nov 23 09:07:59 dnsmasq[812]: query[A] www.reddit.com from 192.168.1.23
+Nov 23 09:07:59 dnsmasq[812]: forwarded www.reddit.com to 8.8.8.8
+Nov 23 09:07:59 dnsmasq[812]: reply www.reddit.com is 220.40.101.101
+Nov 23 09:08:30 dnsmasq[812]: query[A] fonts.gstatic.com from 192.168.1.42
+Nov 23 09:08:30 dnsmasq[812]: forwarded fonts.gstatic.com to 8.8.8.8
+Nov 23 09:08:30 dnsmasq[812]: reply fonts.gstatic.com is 36.17.246.142
+Nov 23 09:08:34 dnsmasq[812]: query[A] www.dawn.com from 192.168.1.15
+Nov 23 09:08:34 dnsmasq[812]: forwarded www.dawn.com to 8.8.8.8
+Nov 23 09:08:34 dnsmasq[812]: reply www.dawn.com is 46.36.135.160
+Nov 23 09:08:37 dnsmasq[812]: query[A] facebook.com from 192.168.1.23
+Nov 23 09:08:37 dnsmasq[812]: forwarded facebook.com to 8.8.8.8
+Nov 23 09:08:37 dnsmasq[812]: reply facebook.com is 147.228.88.60
+Nov 23 09:08:44 dnsmasq[812]: query[A] www.reddit.com from 192.168.1.10
+Nov 23 09:08:44 dnsmasq[812]: forwarded www.reddit.com to 8.8.8.8
+Nov 23 09:08:44 dnsmasq[812]: reply www.reddit.com is 211.62.150.76
+Nov 23 09:08:47 dnsmasq[812]: query[A] www.youtube.com from 192.168.1.10
+Nov 23 09:08:47 dnsmasq[812]: forwarded www.youtube.com to 8.8.8.8
+Nov 23 09:08:47 dnsmasq[812]: reply www.youtube.com is 85.133.101.113
+Nov 23 09:08:54 dnsmasq[812]: query[A] fonts.gstatic.com from 192.168.1.10
+Nov 23 09:08:54 dnsmasq[812]: forwarded fonts.gstatic.com to 8.8.8.8
+Nov 23 09:08:54 dnsmasq[812]: reply fonts.gstatic.com is 59.144.96.84
+Nov 23 09:08:58 dnsmasq[812]: query[A] outlook.office365.com from 192.168.1.23
+Nov 23 09:08:58 dnsmasq[812]: forwarded outlook.office365.com to 8.8.8.8
+Nov 23 09:08:58 dnsmasq[812]: reply outlook.office365.com is 149.118.51.168
+Nov 23 09:09:04 dnsmasq[812]: query[A] chat.openai.com from 192.168.1.10
+Nov 23 09:09:04 dnsmasq[812]: forwarded chat.openai.com to 8.8.8.8
+Nov 23 09:09:04 dnsmasq[812]: reply chat.openai.com is 21.243.118.216
+Nov 23 09:09:07 dnsmasq[812]: query[A] pypi.org from 192.168.1.10
+Nov 23 09:09:07 dnsmasq[812]: forwarded pypi.org to 8.8.8.8
+Nov 23 09:09:07 dnsmasq[812]: reply pypi.org is 95.119.61.13
+Nov 23 09:09:21 dnsmasq[812]: query[A] www.dawn.com from 192.168.1.10
+Nov 23 09:09:21 dnsmasq[812]: forwarded www.dawn.com to 8.8.8.8
+Nov 23 09:09:21 dnsmasq[812]: reply www.dawn.com is 115.91.229.155
+Nov 23 09:09:27 dnsmasq[812]: query[A] www.jazz.com.pk from 192.168.1.23
+Nov 23 09:09:27 dnsmasq[812]: forwarded www.jazz.com.pk to 8.8.8.8
+Nov 23 09:09:27 dnsmasq[812]: reply www.jazz.com.pk is 183.179.111.10
+Nov 23 09:09:41 dnsmasq[812]: query[A] www.geo.tv from 192.168.1.15
+Nov 23 09:09:41 dnsmasq[812]: forwarded www.geo.tv to 8.8.8.8
+Nov 23 09:09:41 dnsmasq[812]: reply www.geo.tv is 72.130.19.154
+Nov 23 09:09:44 dnsmasq[812]: query[A] www.netflix.com from 192.168.1.10
+Nov 23 09:09:44 dnsmasq[812]: forwarded www.netflix.com to 8.8.8.8
+Nov 23 09:09:44 dnsmasq[812]: reply www.netflix.com is 103.209.190.48
+Nov 23 09:09:46 dnsmasq[812]: query[A] www.bbc.co.uk from 192.168.1.15
+Nov 23 09:09:46 dnsmasq[812]: forwarded www.bbc.co.uk to 8.8.8.8
+Nov 23 09:09:46 dnsmasq[812]: reply www.bbc.co.uk is 28.253.247.17
+Nov 23 09:09:53 dnsmasq[812]: query[A] www.netflix.com from 192.168.1.10
+Nov 23 09:09:53 dnsmasq[812]: forwarded www.netflix.com to 8.8.8.8
+Nov 23 09:09:53 dnsmasq[812]: reply www.netflix.com is 183.46.83.102
+Nov 23 09:10:20 dnsmasq[812]: query[A] www.kaggle.com from 192.168.1.15
+Nov 23 09:10:20 dnsmasq[812]: forwarded www.kaggle.com to 8.8.8.8
+Nov 23 09:10:20 dnsmasq[812]: reply www.kaggle.com is 190.157.213.245
+Nov 23 09:11:59 dnsmasq[812]: query[A] pypi.org from 192.168.1.10
+Nov 23 09:11:59 dnsmasq[812]: forwarded pypi.org to 8.8.8.8
+Nov 23 09:11:59 dnsmasq[812]: reply pypi.org is 126.9.186.165
+Nov 23 09:12:00 dnsmasq[812]: query[A] pennkjjtwhquisrn.eu from 192.168.1.23
+Nov 23 09:12:00 dnsmasq[812]: forwarded pennkjjtwhquisrn.eu to 8.8.8.8
+Nov 23 09:12:00 dnsmasq[812]: reply pennkjjtwhquisrn.eu is NXDOMAIN
+Nov 23 09:12:02 dnsmasq[812]: query[A] reimrlppxuupsbxx.eu from 192.168.1.23
+Nov 23 09:12:02 dnsmasq[812]: forwarded reimrlppxuupsbxx.eu to 8.8.8.8
+Nov 23 09:12:02 dnsmasq[812]: reply reimrlppxuupsbxx.eu is NXDOMAIN
+Nov 23 09:12:04 dnsmasq[812]: query[A] ssdcobihiagnsvhf.eu from 192.168.1.23
+Nov 23 09:12:04 dnsmasq[812]: forwarded ssdcobihiagnsvhf.eu to 8.8.8.8
+Nov 23 09:12:04 dnsmasq[812]: reply ssdcobihiagnsvhf.eu is NXDOMAIN
+Nov 23 09:12:06 dnsmasq[812]: query[A] qovjbhsqacnhjcqd.eu from 192.168.1.23
+Nov 23 09:12:06 dnsmasq[812]: forwarded qovjbhsqacnhjcqd.eu to 8.8.8.8
+Nov 23 09:12:06 dnsmasq[812]: reply qovjbhsqacnhjcqd.eu is NXDOMAIN
+Nov 23 09:12:06 dnsmasq[812]: query[A] zoom.us from 192.168.1.15
+Nov 23 09:12:06 dnsmasq[812]: forwarded zoom.us to 8.8.8.8
+Nov 23 09:12:06 dnsmasq[812]: reply zoom.us is 118.251.101.78
+Nov 23 09:12:08 dnsmasq[812]: query[A] xkfoxqgmtletavyd.eu from 192.168.1.23
+Nov 23 09:12:08 dnsmasq[812]: forwarded xkfoxqgmtletavyd.eu to 8.8.8.8
+Nov 23 09:12:08 dnsmasq[812]: reply xkfoxqgmtletavyd.eu is NXDOMAIN
+Nov 23 09:12:10 dnsmasq[812]: query[A] afyjjfarnnlpfbur.eu from 192.168.1.23
+Nov 23 09:12:10 dnsmasq[812]: forwarded afyjjfarnnlpfbur.eu to 8.8.8.8
+Nov 23 09:12:10 dnsmasq[812]: reply afyjjfarnnlpfbur.eu is NXDOMAIN
+Nov 23 09:12:12 dnsmasq[812]: query[A] fqsaehblwpfbrwal.eu from 192.168.1.23
+Nov 23 09:12:12 dnsmasq[812]: forwarded fqsaehblwpfbrwal.eu to 8.8.8.8
+Nov 23 09:12:12 dnsmasq[812]: reply fqsaehblwpfbrwal.eu is NXDOMAIN
+Nov 23 09:12:14 dnsmasq[812]: query[A] gpplexvkoabqupii.eu from 192.168.1.23
+Nov 23 09:12:14 dnsmasq[812]: forwarded gpplexvkoabqupii.eu to 8.8.8.8
+Nov 23 09:12:14 dnsmasq[812]: reply gpplexvkoabqupii.eu is NXDOMAIN
+Nov 23 09:12:16 dnsmasq[812]: query[A] wmxvuumuabsprhgx.eu from 192.168.1.23
+Nov 23 09:12:16 dnsmasq[812]: forwarded wmxvuumuabsprhgx.eu to 8.8.8.8
+Nov 23 09:12:16 dnsmasq[812]: reply wmxvuumuabsprhgx.eu is NXDOMAIN
+Nov 23 09:12:18 dnsmasq[812]: query[A] qijnuisacnkeihfw.eu from 192.168.1.23
+Nov 23 09:12:18 dnsmasq[812]: forwarded qijnuisacnkeihfw.eu to 8.8.8.8
+Nov 23 09:12:18 dnsmasq[812]: reply qijnuisacnkeihfw.eu is NXDOMAIN
+Nov 23 09:12:20 dnsmasq[812]: query[A] oatrhpbjkoppyduk.eu from 192.168.1.23
+Nov 23 09:12:20 dnsmasq[812]: forwarded oatrhpbjkoppyduk.eu to 8.8.8.8
+Nov 23 09:12:20 dnsmasq[812]: reply oatrhpbjkoppyduk.eu is NXDOMAIN
+Nov 23 09:12:22 dnsmasq[812]: query[A] rkenukotuoutgktu.eu from 192.168.1.23
+Nov 23 09:12:22 dnsmasq[812]: forwarded rkenukotuoutgktu.eu to 8.8.8.8
+Nov 23 09:12:22 dnsmasq[812]: reply rkenukotuoutgktu.eu is NXDOMAIN
+Nov 23 09:12:24 dnsmasq[812]: query[A] xsjyhvtwjuhacvop.eu from 192.168.1.23
+Nov 23 09:12:24 dnsmasq[812]: forwarded xsjyhvtwjuhacvop.eu to 8.8.8.8
+Nov 23 09:12:24 dnsmasq[812]: reply xsjyhvtwjuhacvop.eu is NXDOMAIN
+Nov 23 09:12:26 dnsmasq[812]: query[A] eivoqresxubkefbd.eu from 192.168.1.23
+Nov 23 09:12:26 dnsmasq[812]: forwarded eivoqresxubkefbd.eu to 8.8.8.8
+Nov 23 09:12:26 dnsmasq[812]: reply eivoqresxubkefbd.eu is NXDOMAIN
+Nov 23 09:12:28 dnsmasq[812]: query[A] kifkbdvusdcluasp.eu from 192.168.1.23
+Nov 23 09:12:28 dnsmasq[812]: forwarded kifkbdvusdcluasp.eu to 8.8.8.8
+Nov 23 09:12:28 dnsmasq[812]: reply kifkbdvusdcluasp.eu is NXDOMAIN
+Nov 23 09:12:30 dnsmasq[812]: query[A] dhhlvqfkbunwnllc.eu from 192.168.1.23
+Nov 23 09:12:30 dnsmasq[812]: forwarded dhhlvqfkbunwnllc.eu to 8.8.8.8
+Nov 23 09:12:30 dnsmasq[812]: reply dhhlvqfkbunwnllc.eu is NXDOMAIN
+Nov 23 09:12:32 dnsmasq[812]: query[A] ioppsbwlkbvywchk.eu from 192.168.1.23
+Nov 23 09:12:32 dnsmasq[812]: forwarded ioppsbwlkbvywchk.eu to 8.8.8.8
+Nov 23 09:12:32 dnsmasq[812]: reply ioppsbwlkbvywchk.eu is NXDOMAIN
+Nov 23 09:12:34 dnsmasq[812]: query[A] xxdaanagmwolbdqg.eu from 192.168.1.23
+Nov 23 09:12:34 dnsmasq[812]: forwarded xxdaanagmwolbdqg.eu to 8.8.8.8
+Nov 23 09:12:34 dnsmasq[812]: reply xxdaanagmwolbdqg.eu is 115.18.101.47
+Nov 23 09:12:35 dnsmasq[812]: query[A] api.spotify.com from 192.168.1.42
+Nov 23 09:12:35 dnsmasq[812]: forwarded api.spotify.com to 8.8.8.8
+Nov 23 09:12:35 dnsmasq[812]: reply api.spotify.com is 116.86.135.30
+Nov 23 09:12:36 dnsmasq[812]: query[A] waqntpffpuptpssu.eu from 192.168.1.23
+Nov 23 09:12:36 dnsmasq[812]: forwarded waqntpffpuptpssu.eu to 8.8.8.8
+Nov 23 09:12:36 dnsmasq[812]: reply waqntpffpuptpssu.eu is NXDOMAIN
+Nov 23 09:12:38 dnsmasq[812]: query[A] hrfchwndtouolvgx.eu from 192.168.1.23
+Nov 23 09:12:38 dnsmasq[812]: forwarded hrfchwndtouolvgx.eu to 8.8.8.8
+Nov 23 09:12:38 dnsmasq[812]: reply hrfchwndtouolvgx.eu is NXDOMAIN
+Nov 23 09:12:40 dnsmasq[812]: query[A] wlncjuwntdixnfve.eu from 192.168.1.23
+Nov 23 09:12:40 dnsmasq[812]: forwarded wlncjuwntdixnfve.eu to 8.8.8.8
+Nov 23 09:12:40 dnsmasq[812]: reply wlncjuwntdixnfve.eu is NXDOMAIN
+Nov 23 09:12:42 dnsmasq[812]: query[A] ndjdypmsuwftvvep.eu from 192.168.1.23
+Nov 23 09:12:42 dnsmasq[812]: forwarded ndjdypmsuwftvvep.eu to 8.8.8.8
+Nov 23 09:12:42 dnsmasq[812]: reply ndjdypmsuwftvvep.eu is NXDOMAIN
+Nov 23 09:12:44 dnsmasq[812]: query[A] bqwsekmywbelbiop.eu from 192.168.1.23
+Nov 23 09:12:44 dnsmasq[812]: forwarded bqwsekmywbelbiop.eu to 8.8.8.8
+Nov 23 09:12:44 dnsmasq[812]: reply bqwsekmywbelbiop.eu is NXDOMAIN
+Nov 23 09:12:46 dnsmasq[812]: query[A] dqpncyalnfsxjtep.eu from 192.168.1.23
+Nov 23 09:12:46 dnsmasq[812]: forwarded dqpncyalnfsxjtep.eu to 8.8.8.8
+Nov 23 09:12:46 dnsmasq[812]: reply dqpncyalnfsxjtep.eu is NXDOMAIN
+Nov 23 09:12:48 dnsmasq[812]: query[A] nhwblrnvcmyvmvdo.eu from 192.168.1.23
+Nov 23 09:12:48 dnsmasq[812]: forwarded nhwblrnvcmyvmvdo.eu to 8.8.8.8
+Nov 23 09:12:48 dnsmasq[812]: reply nhwblrnvcmyvmvdo.eu is NXDOMAIN
+Nov 23 09:12:50 dnsmasq[812]: query[A] nxrgjyjvctrhfutl.eu from 192.168.1.23
+Nov 23 09:12:50 dnsmasq[812]: forwarded nxrgjyjvctrhfutl.eu to 8.8.8.8
+Nov 23 09:12:50 dnsmasq[812]: reply nxrgjyjvctrhfutl.eu is NXDOMAIN
+Nov 23 09:12:52 dnsmasq[812]: query[A] jknnlpngbpvwqscx.eu from 192.168.1.23
+Nov 23 09:12:52 dnsmasq[812]: forwarded jknnlpngbpvwqscx.eu to 8.8.8.8
+Nov 23 09:12:52 dnsmasq[812]: reply jknnlpngbpvwqscx.eu is NXDOMAIN
+Nov 23 09:12:54 dnsmasq[812]: query[A] uyqftvvfvtwgaoja.eu from 192.168.1.23
+Nov 23 09:12:54 dnsmasq[812]: forwarded uyqftvvfvtwgaoja.eu to 8.8.8.8
+Nov 23 09:12:54 dnsmasq[812]: reply uyqftvvfvtwgaoja.eu is NXDOMAIN
+Nov 23 09:12:56 dnsmasq[812]: query[A] rkcifyccowjhffon.eu from 192.168.1.23
+Nov 23 09:12:56 dnsmasq[812]: forwarded rkcifyccowjhffon.eu to 8.8.8.8
+Nov 23 09:12:56 dnsmasq[812]: reply rkcifyccowjhffon.eu is NXDOMAIN
+Nov 23 09:12:58 dnsmasq[812]: query[A] bsyjnrqaqpgobrxd.eu from 192.168.1.23
+Nov 23 09:12:58 dnsmasq[812]: forwarded bsyjnrqaqpgobrxd.eu to 8.8.8.8
+Nov 23 09:12:58 dnsmasq[812]: reply bsyjnrqaqpgobrxd.eu is NXDOMAIN
+Nov 23 09:13:00 dnsmasq[812]: query[A] iqaxgreeyqccfowm.eu from 192.168.1.23
+Nov 23 09:13:00 dnsmasq[812]: forwarded iqaxgreeyqccfowm.eu to 8.8.8.8
+Nov 23 09:13:00 dnsmasq[812]: reply iqaxgreeyqccfowm.eu is NXDOMAIN
+Nov 23 09:13:02 dnsmasq[812]: query[A] jnyivyrjpdgpxcnt.eu from 192.168.1.23
+Nov 23 09:13:02 dnsmasq[812]: forwarded jnyivyrjpdgpxcnt.eu to 8.8.8.8
+Nov 23 09:13:02 dnsmasq[812]: reply jnyivyrjpdgpxcnt.eu is NXDOMAIN
+Nov 23 09:13:04 dnsmasq[812]: query[A] ghtdbpcirehwryhx.eu from 192.168.1.23
+Nov 23 09:13:04 dnsmasq[812]: forwarded ghtdbpcirehwryhx.eu to 8.8.8.8
+Nov 23 09:13:04 dnsmasq[812]: reply ghtdbpcirehwryhx.eu is NXDOMAIN
+Nov 23 09:13:04 dnsmasq[812]: query[A] docs.google.com from 192.168.1.23
+Nov 23 09:13:04 dnsmasq[812]: forwarded docs.google.com to 8.8.8.8
+Nov 23 09:13:04 dnsmasq[812]: reply docs.google.com is 116.223.238.21
+Nov 23 09:13:06 dnsmasq[812]: query[A] gxyosdkopgoxjrmi.eu from 192.168.1.23
+Nov 23 09:13:06 dnsmasq[812]: forwarded gxyosdkopgoxjrmi.eu to 8.8.8.8
+Nov 23 09:13:06 dnsmasq[812]: reply gxyosdkopgoxjrmi.eu is NXDOMAIN
+Nov 23 09:13:08 dnsmasq[812]: query[A] jryhyjbsjvfmmtny.eu from 192.168.1.23
+Nov 23 09:13:08 dnsmasq[812]: forwarded jryhyjbsjvfmmtny.eu to 8.8.8.8
+Nov 23 09:13:08 dnsmasq[812]: reply jryhyjbsjvfmmtny.eu is NXDOMAIN
+Nov 23 09:13:10 dnsmasq[812]: query[A] bkwhxvslfuryvlhi.eu from 192.168.1.23
+Nov 23 09:13:10 dnsmasq[812]: forwarded bkwhxvslfuryvlhi.eu to 8.8.8.8
+Nov 23 09:13:10 dnsmasq[812]: reply bkwhxvslfuryvlhi.eu is NXDOMAIN
+Nov 23 09:13:12 dnsmasq[812]: query[A] ntfhktceqddugpox.eu from 192.168.1.23
+Nov 23 09:13:12 dnsmasq[812]: forwarded ntfhktceqddugpox.eu to 8.8.8.8
+Nov 23 09:13:12 dnsmasq[812]: reply ntfhktceqddugpox.eu is NXDOMAIN
+Nov 23 09:13:14 dnsmasq[812]: query[A] mptsiydprourdhej.eu from 192.168.1.23
+Nov 23 09:13:14 dnsmasq[812]: forwarded mptsiydprourdhej.eu to 8.8.8.8
+Nov 23 09:13:14 dnsmasq[812]: reply mptsiydprourdhej.eu is NXDOMAIN
+Nov 23 09:13:16 dnsmasq[812]: query[A] cgonmwgjfdmpoque.eu from 192.168.1.23
+Nov 23 09:13:16 dnsmasq[812]: forwarded cgonmwgjfdmpoque.eu to 8.8.8.8
+Nov 23 09:13:16 dnsmasq[812]: reply cgonmwgjfdmpoque.eu is NXDOMAIN
+Nov 23 09:13:18 dnsmasq[812]: query[A] gfaoepulmsmwxhpx.eu from 192.168.1.23
+Nov 23 09:13:18 dnsmasq[812]: forwarded gfaoepulmsmwxhpx.eu to 8.8.8.8
+Nov 23 09:13:18 dnsmasq[812]: reply gfaoepulmsmwxhpx.eu is NXDOMAIN
+Nov 23 09:13:36 dnsmasq[812]: query[A] www.instagram.com from 192.168.1.10
+Nov 23 09:13:36 dnsmasq[812]: forwarded www.instagram.com to 8.8.8.8
+Nov 23 09:13:36 dnsmasq[812]: reply www.instagram.com is 26.57.54.160
+Nov 23 09:13:50 dnsmasq[812]: query[A] chat.openai.com from 192.168.1.42
+Nov 23 09:13:50 dnsmasq[812]: forwarded chat.openai.com to 8.8.8.8
+Nov 23 09:13:50 dnsmasq[812]: reply chat.openai.com is 199.14.15.11
+Nov 23 09:13:55 dnsmasq[812]: query[A] www.bbc.co.uk from 192.168.1.10
+Nov 23 09:13:55 dnsmasq[812]: forwarded www.bbc.co.uk to 8.8.8.8
+Nov 23 09:13:55 dnsmasq[812]: reply www.bbc.co.uk is 208.23.33.220
+Nov 23 09:14:40 dnsmasq[812]: query[A] zoom.us from 192.168.1.23
+Nov 23 09:14:40 dnsmasq[812]: forwarded zoom.us to 8.8.8.8
+Nov 23 09:14:40 dnsmasq[812]: reply zoom.us is 156.33.196.28
+Nov 23 09:14:53 dnsmasq[812]: query[A] google.com from 192.168.1.23
+Nov 23 09:14:53 dnsmasq[812]: forwarded google.com to 8.8.8.8
+Nov 23 09:14:53 dnsmasq[812]: reply google.com is 28.17.44.212
+Nov 23 09:14:54 dnsmasq[812]: query[A] www.linkedin.com from 192.168.1.15
+Nov 23 09:14:54 dnsmasq[812]: forwarded www.linkedin.com to 8.8.8.8
+Nov 23 09:14:54 dnsmasq[812]: reply www.linkedin.com is 45.67.50.203
+Nov 23 09:15:07 dnsmasq[812]: query[A] www.wikipedia.org from 192.168.1.42
+Nov 23 09:15:07 dnsmasq[812]: forwarded www.wikipedia.org to 8.8.8.8
+Nov 23 09:15:07 dnsmasq[812]: reply www.wikipedia.org is 101.172.216.67
+Nov 23 09:15:33 dnsmasq[812]: query[A] mail.google.com from 192.168.1.15
+Nov 23 09:15:33 dnsmasq[812]: forwarded mail.google.com to 8.8.8.8
+Nov 23 09:15:33 dnsmasq[812]: reply mail.google.com is 32.188.164.197
+Nov 23 09:15:42 dnsmasq[812]: query[A] docs.google.com from 192.168.1.15
+Nov 23 09:15:42 dnsmasq[812]: forwarded docs.google.com to 8.8.8.8
+Nov 23 09:15:42 dnsmasq[812]: reply docs.google.com is 178.15.211.8
+Nov 23 09:15:45 dnsmasq[812]: query[A] google.com from 192.168.1.10
+Nov 23 09:15:45 dnsmasq[812]: forwarded google.com to 8.8.8.8
+Nov 23 09:15:45 dnsmasq[812]: reply google.com is 140.24.110.183
+Nov 23 09:16:08 dnsmasq[812]: query[A] www.youtube.com from 192.168.1.15
+Nov 23 09:16:08 dnsmasq[812]: forwarded www.youtube.com to 8.8.8.8
+Nov 23 09:16:08 dnsmasq[812]: reply www.youtube.com is 63.223.0.135
+Nov 23 09:16:13 dnsmasq[812]: query[A] www.dawn.com from 192.168.1.15
+Nov 23 09:16:13 dnsmasq[812]: forwarded www.dawn.com to 8.8.8.8
+Nov 23 09:16:13 dnsmasq[812]: reply www.dawn.com is 109.251.48.126
+Nov 23 09:16:13 dnsmasq[812]: query[A] www.youtube.com from 192.168.1.15
+Nov 23 09:16:13 dnsmasq[812]: forwarded www.youtube.com to 8.8.8.8
+Nov 23 09:16:13 dnsmasq[812]: reply www.youtube.com is 171.177.133.148
+Nov 23 09:16:44 dnsmasq[812]: query[A] docs.google.com from 192.168.1.15
+Nov 23 09:16:44 dnsmasq[812]: forwarded docs.google.com to 8.8.8.8
+Nov 23 09:16:44 dnsmasq[812]: reply docs.google.com is 199.118.255.43
+Nov 23 09:17:04 dnsmasq[812]: query[A] update.microsoft.com from 192.168.1.10
+Nov 23 09:17:04 dnsmasq[812]: forwarded update.microsoft.com to 8.8.8.8
+Nov 23 09:17:04 dnsmasq[812]: reply update.microsoft.com is 198.53.167.92
+Nov 23 09:17:22 dnsmasq[812]: query[A] www.wikipedia.org from 192.168.1.42
+Nov 23 09:17:22 dnsmasq[812]: forwarded www.wikipedia.org to 8.8.8.8
+Nov 23 09:17:22 dnsmasq[812]: reply www.wikipedia.org is 128.12.190.53
+Nov 23 09:17:22 dnsmasq[812]: query[A] outlook.office365.com from 192.168.1.10
+Nov 23 09:17:22 dnsmasq[812]: forwarded outlook.office365.com to 8.8.8.8
+Nov 23 09:17:22 dnsmasq[812]: reply outlook.office365.com is 117.119.235.33
+Nov 23 09:17:23 dnsmasq[812]: query[A] docs.google.com from 192.168.1.15
+Nov 23 09:17:23 dnsmasq[812]: forwarded docs.google.com to 8.8.8.8
+Nov 23 09:17:23 dnsmasq[812]: reply docs.google.com is 168.167.79.223
+Nov 23 09:17:27 dnsmasq[812]: query[A] www.amazon.com from 192.168.1.42
+Nov 23 09:17:27 dnsmasq[812]: forwarded www.amazon.com to 8.8.8.8
+Nov 23 09:17:27 dnsmasq[812]: reply www.amazon.com is 138.224.131.149
+Nov 23 09:17:34 dnsmasq[812]: query[A] cdn.jsdelivr.net from 192.168.1.15
+Nov 23 09:17:34 dnsmasq[812]: forwarded cdn.jsdelivr.net to 8.8.8.8
+Nov 23 09:17:34 dnsmasq[812]: reply cdn.jsdelivr.net is 184.121.98.69
+Nov 23 09:18:15 dnsmasq[812]: query[A] www.bbc.co.uk from 192.168.1.23
+Nov 23 09:18:15 dnsmasq[812]: forwarded www.bbc.co.uk to 8.8.8.8
+Nov 23 09:18:15 dnsmasq[812]: reply www.bbc.co.uk is 83.167.178.42
+Nov 23 09:18:42 dnsmasq[812]: query[A] github.com from 192.168.1.42
+Nov 23 09:18:42 dnsmasq[812]: forwarded github.com to 8.8.8.8
+Nov 23 09:18:42 dnsmasq[812]: reply github.com is 206.52.84.247
+Nov 23 09:19:25 dnsmasq[812]: query[A] outlook.office365.com from 192.168.1.10
+Nov 23 09:19:25 dnsmasq[812]: forwarded outlook.office365.com to 8.8.8.8
+Nov 23 09:19:25 dnsmasq[812]: reply outlook.office365.com is 58.75.154.188
+Nov 23 09:19:54 dnsmasq[812]: query[A] zoom.us from 192.168.1.42
+Nov 23 09:19:54 dnsmasq[812]: forwarded zoom.us to 8.8.8.8
+Nov 23 09:19:54 dnsmasq[812]: reply zoom.us is 47.54.143.53
+Nov 23 09:20:15 dnsmasq[812]: query[A] www.kaggle.com from 192.168.1.10
+Nov 23 09:20:15 dnsmasq[812]: forwarded www.kaggle.com to 8.8.8.8
+Nov 23 09:20:15 dnsmasq[812]: reply www.kaggle.com is 23.204.223.178
+Nov 23 09:20:16 dnsmasq[812]: query[A] chat.openai.com from 192.168.1.15
+Nov 23 09:20:16 dnsmasq[812]: forwarded chat.openai.com to 8.8.8.8
+Nov 23 09:20:16 dnsmasq[812]: reply chat.openai.com is 25.72.131.155
+Nov 23 09:20:20 dnsmasq[812]: query[A] www.instagram.com from 192.168.1.15
+Nov 23 09:20:20 dnsmasq[812]: forwarded www.instagram.com to 8.8.8.8
+Nov 23 09:20:20 dnsmasq[812]: reply www.instagram.com is 130.215.117.171
+Nov 23 09:20:24 dnsmasq[812]: query[A] x.com from 192.168.1.10
+Nov 23 09:20:24 dnsmasq[812]: forwarded x.com to 8.8.8.8
+Nov 23 09:20:24 dnsmasq[812]: reply x.com is 184.63.232.111
+Nov 23 09:20:33 dnsmasq[812]: query[A] www.dawn.com from 192.168.1.23
+Nov 23 09:20:33 dnsmasq[812]: forwarded www.dawn.com to 8.8.8.8
+Nov 23 09:20:33 dnsmasq[812]: reply www.dawn.com is 82.204.80.65
+Nov 23 09:21:19 dnsmasq[812]: query[A] www.daraz.pk from 192.168.1.10
+Nov 23 09:21:19 dnsmasq[812]: forwarded www.daraz.pk to 8.8.8.8
+Nov 23 09:21:19 dnsmasq[812]: reply www.daraz.pk is 25.209.93.229
+Nov 23 09:21:20 dnsmasq[812]: query[A] www.youtube.com from 192.168.1.10
+Nov 23 09:21:20 dnsmasq[812]: forwarded www.youtube.com to 8.8.8.8
+Nov 23 09:21:20 dnsmasq[812]: reply www.youtube.com is 145.54.19.65
+Nov 23 09:21:20 dnsmasq[812]: query[A] www.bbc.co.uk from 192.168.1.10
+Nov 23 09:21:20 dnsmasq[812]: forwarded www.bbc.co.uk to 8.8.8.8
+Nov 23 09:21:20 dnsmasq[812]: reply www.bbc.co.uk is 152.178.51.217
+Nov 23 09:21:23 dnsmasq[812]: query[A] github.com from 192.168.1.15
+Nov 23 09:21:23 dnsmasq[812]: forwarded github.com to 8.8.8.8
+Nov 23 09:21:23 dnsmasq[812]: reply github.com is 151.8.189.134
+Nov 23 09:21:41 dnsmasq[812]: query[A] cdn.jsdelivr.net from 192.168.1.10
+Nov 23 09:21:41 dnsmasq[812]: forwarded cdn.jsdelivr.net to 8.8.8.8
+Nov 23 09:21:41 dnsmasq[812]: reply cdn.jsdelivr.net is 195.94.200.132
+Nov 23 09:21:56 dnsmasq[812]: query[A] web.whatsapp.com from 192.168.1.10
+Nov 23 09:21:56 dnsmasq[812]: forwarded web.whatsapp.com to 8.8.8.8
+Nov 23 09:21:56 dnsmasq[812]: reply web.whatsapp.com is 183.28.129.71
+Nov 23 09:22:20 dnsmasq[812]: query[A] www.wikipedia.org from 192.168.1.10
+Nov 23 09:22:20 dnsmasq[812]: forwarded www.wikipedia.org to 8.8.8.8
+Nov 23 09:22:20 dnsmasq[812]: reply www.wikipedia.org is 39.214.215.161
+Nov 23 09:23:03 dnsmasq[812]: query[A] www.amazon.com from 192.168.1.15
+Nov 23 09:23:03 dnsmasq[812]: forwarded www.amazon.com to 8.8.8.8
+Nov 23 09:23:03 dnsmasq[812]: reply www.amazon.com is 47.114.155.190
+Nov 23 09:23:27 dnsmasq[812]: query[A] pypi.org from 192.168.1.10
+Nov 23 09:23:27 dnsmasq[812]: forwarded pypi.org to 8.8.8.8
+Nov 23 09:23:27 dnsmasq[812]: reply pypi.org is 138.108.84.34
+Nov 23 09:23:38 dnsmasq[812]: query[A] zoom.us from 192.168.1.23
+Nov 23 09:23:38 dnsmasq[812]: forwarded zoom.us to 8.8.8.8
+Nov 23 09:23:38 dnsmasq[812]: reply zoom.us is 140.115.74.91
+Nov 23 09:23:41 dnsmasq[812]: query[A] web.whatsapp.com from 192.168.1.10
+Nov 23 09:23:41 dnsmasq[812]: forwarded web.whatsapp.com to 8.8.8.8
+Nov 23 09:23:41 dnsmasq[812]: reply web.whatsapp.com is 95.64.240.91
+Nov 23 09:23:53 dnsmasq[812]: query[A] www.nu.edu.pk from 192.168.1.10
+Nov 23 09:23:53 dnsmasq[812]: forwarded www.nu.edu.pk to 8.8.8.8
+Nov 23 09:23:53 dnsmasq[812]: reply www.nu.edu.pk is 200.192.129.252
+Nov 23 09:23:53 dnsmasq[812]: query[A] pypi.org from 192.168.1.15
+Nov 23 09:23:53 dnsmasq[812]: forwarded pypi.org to 8.8.8.8
+Nov 23 09:23:53 dnsmasq[812]: reply pypi.org is 20.143.183.63
+Nov 23 09:24:05 dnsmasq[812]: query[A] www.linkedin.com from 192.168.1.10
+Nov 23 09:24:05 dnsmasq[812]: forwarded www.linkedin.com to 8.8.8.8
+Nov 23 09:24:05 dnsmasq[812]: reply www.linkedin.com is 144.219.43.169
+Nov 23 09:24:16 dnsmasq[812]: query[A] x.com from 192.168.1.23
+Nov 23 09:24:16 dnsmasq[812]: forwarded x.com to 8.8.8.8
+Nov 23 09:24:16 dnsmasq[812]: reply x.com is 118.29.43.212
+Nov 23 09:24:21 dnsmasq[812]: query[A] pypi.org from 192.168.1.15
+Nov 23 09:24:21 dnsmasq[812]: forwarded pypi.org to 8.8.8.8
+Nov 23 09:24:21 dnsmasq[812]: reply pypi.org is 155.176.7.169
+Nov 23 09:24:59 dnsmasq[812]: query[A] www.nu.edu.pk from 192.168.1.15
+Nov 23 09:24:59 dnsmasq[812]: forwarded www.nu.edu.pk to 8.8.8.8
+Nov 23 09:24:59 dnsmasq[812]: reply www.nu.edu.pk is 84.51.73.219
+Nov 23 09:25:05 dnsmasq[812]: query[A] cdn.jsdelivr.net from 192.168.1.10
+Nov 23 09:25:05 dnsmasq[812]: forwarded cdn.jsdelivr.net to 8.8.8.8
+Nov 23 09:25:05 dnsmasq[812]: reply cdn.jsdelivr.net is 220.78.106.232
+Nov 23 09:25:18 dnsmasq[812]: query[A] www.wikipedia.org from 192.168.1.10
+Nov 23 09:25:18 dnsmasq[812]: forwarded www.wikipedia.org to 8.8.8.8
+Nov 23 09:25:18 dnsmasq[812]: reply www.wikipedia.org is 191.152.101.127
+Nov 23 09:25:31 dnsmasq[812]: query[A] www.wikipedia.org from 192.168.1.15
+Nov 23 09:25:31 dnsmasq[812]: forwarded www.wikipedia.org to 8.8.8.8
+Nov 23 09:25:31 dnsmasq[812]: reply www.wikipedia.org is 191.59.60.68
+Nov 23 09:25:50 dnsmasq[812]: query[A] web.whatsapp.com from 192.168.1.23
+Nov 23 09:25:50 dnsmasq[812]: forwarded web.whatsapp.com to 8.8.8.8
+Nov 23 09:25:50 dnsmasq[812]: reply web.whatsapp.com is 146.29.247.120
+Nov 23 09:26:01 dnsmasq[812]: query[A] www.instagram.com from 192.168.1.15
+Nov 23 09:26:01 dnsmasq[812]: forwarded www.instagram.com to 8.8.8.8
+Nov 23 09:26:01 dnsmasq[812]: reply www.instagram.com is 147.84.3.42
+Nov 23 09:26:02 dnsmasq[812]: query[A] www.netflix.com from 192.168.1.10
+Nov 23 09:26:02 dnsmasq[812]: forwarded www.netflix.com to 8.8.8.8
+Nov 23 09:26:02 dnsmasq[812]: reply www.netflix.com is 190.151.238.96
+Nov 23 09:26:25 dnsmasq[812]: query[A] www.youtube.com from 192.168.1.15
+Nov 23 09:26:25 dnsmasq[812]: forwarded www.youtube.com to 8.8.8.8
+Nov 23 09:26:25 dnsmasq[812]: reply www.youtube.com is 183.184.14.6
+Nov 23 09:26:31 dnsmasq[812]: query[A] www.wikipedia.org from 192.168.1.15
+Nov 23 09:26:31 dnsmasq[812]: forwarded www.wikipedia.org to 8.8.8.8
+Nov 23 09:26:31 dnsmasq[812]: reply www.wikipedia.org is 150.247.248.194
+Nov 23 09:26:35 dnsmasq[812]: query[A] www.instagram.com from 192.168.1.15
+Nov 23 09:26:35 dnsmasq[812]: forwarded www.instagram.com to 8.8.8.8
+Nov 23 09:26:35 dnsmasq[812]: reply www.instagram.com is 203.212.64.87
+Nov 23 09:26:50 dnsmasq[812]: query[A] x.com from 192.168.1.10
+Nov 23 09:26:50 dnsmasq[812]: forwarded x.com to 8.8.8.8
+Nov 23 09:26:50 dnsmasq[812]: reply x.com is 141.107.145.112
+Nov 23 09:27:13 dnsmasq[812]: query[A] www.netflix.com from 192.168.1.15
+Nov 23 09:27:13 dnsmasq[812]: forwarded www.netflix.com to 8.8.8.8
+Nov 23 09:27:13 dnsmasq[812]: reply www.netflix.com is 94.149.181.212
+Nov 23 09:27:23 dnsmasq[812]: query[A] www.nu.edu.pk from 192.168.1.10
+Nov 23 09:27:23 dnsmasq[812]: forwarded www.nu.edu.pk to 8.8.8.8
+Nov 23 09:27:23 dnsmasq[812]: reply www.nu.edu.pk is 149.176.104.168
+Nov 23 09:27:25 dnsmasq[812]: query[A] www.wikipedia.org from 192.168.1.42
+Nov 23 09:27:25 dnsmasq[812]: forwarded www.wikipedia.org to 8.8.8.8
+Nov 23 09:27:25 dnsmasq[812]: reply www.wikipedia.org is 69.162.153.33
+Nov 23 09:27:47 dnsmasq[812]: query[A] github.com from 192.168.1.10
+Nov 23 09:27:47 dnsmasq[812]: forwarded github.com to 8.8.8.8
+Nov 23 09:27:47 dnsmasq[812]: reply github.com is 122.207.25.103
+Nov 23 09:27:52 dnsmasq[812]: query[A] chat.openai.com from 192.168.1.42
+Nov 23 09:27:52 dnsmasq[812]: forwarded chat.openai.com to 8.8.8.8
+Nov 23 09:27:52 dnsmasq[812]: reply chat.openai.com is 68.243.30.202
+Nov 23 09:28:20 dnsmasq[812]: query[A] www.instagram.com from 192.168.1.10
+Nov 23 09:28:20 dnsmasq[812]: forwarded www.instagram.com to 8.8.8.8
+Nov 23 09:28:20 dnsmasq[812]: reply www.instagram.com is 180.42.108.11
+Nov 23 09:28:26 dnsmasq[812]: query[A] www.daraz.pk from 192.168.1.10
+Nov 23 09:28:26 dnsmasq[812]: forwarded www.daraz.pk to 8.8.8.8
+Nov 23 09:28:26 dnsmasq[812]: reply www.daraz.pk is 45.92.18.108
+Nov 23 09:28:40 dnsmasq[812]: query[A] docs.google.com from 192.168.1.10
+Nov 23 09:28:40 dnsmasq[812]: forwarded docs.google.com to 8.8.8.8
+Nov 23 09:28:40 dnsmasq[812]: reply docs.google.com is 55.158.132.221
+Nov 23 09:28:43 dnsmasq[812]: query[A] classroom.google.com from 192.168.1.10
+Nov 23 09:28:43 dnsmasq[812]: forwarded classroom.google.com to 8.8.8.8
+Nov 23 09:28:43 dnsmasq[812]: reply classroom.google.com is 101.10.220.145
+Nov 23 09:28:46 dnsmasq[812]: query[A] x.com from 192.168.1.10
+Nov 23 09:28:46 dnsmasq[812]: forwarded x.com to 8.8.8.8
+Nov 23 09:28:46 dnsmasq[812]: reply x.com is 165.20.60.199
+Nov 23 09:28:49 dnsmasq[812]: query[A] zoom.us from 192.168.1.10
+Nov 23 09:28:49 dnsmasq[812]: forwarded zoom.us to 8.8.8.8
+Nov 23 09:28:49 dnsmasq[812]: reply zoom.us is 37.7.198.153
+Nov 23 09:29:08 dnsmasq[812]: query[A] stackoverflow.com from 192.168.1.42
+Nov 23 09:29:08 dnsmasq[812]: forwarded stackoverflow.com to 8.8.8.8
+Nov 23 09:29:08 dnsmasq[812]: reply stackoverflow.com is 217.211.52.22
+Nov 23 09:29:21 dnsmasq[812]: query[A] google.com from 192.168.1.23
+Nov 23 09:29:21 dnsmasq[812]: forwarded google.com to 8.8.8.8
+Nov 23 09:29:21 dnsmasq[812]: reply google.com is 180.7.218.2
+Nov 23 09:29:37 dnsmasq[812]: query[A] api.spotify.com from 192.168.1.10
+Nov 23 09:29:37 dnsmasq[812]: forwarded api.spotify.com to 8.8.8.8
+Nov 23 09:29:37 dnsmasq[812]: reply api.spotify.com is 75.62.66.121
+Nov 23 09:29:38 dnsmasq[812]: query[A] update.microsoft.com from 192.168.1.42
+Nov 23 09:29:38 dnsmasq[812]: forwarded update.microsoft.com to 8.8.8.8
+Nov 23 09:29:38 dnsmasq[812]: reply update.microsoft.com is 207.95.25.94
+Nov 23 09:29:47 dnsmasq[812]: query[A] www.geo.tv from 192.168.1.10
+Nov 23 09:29:47 dnsmasq[812]: forwarded www.geo.tv to 8.8.8.8
+Nov 23 09:29:47 dnsmasq[812]: reply www.geo.tv is 95.255.235.172
+Nov 23 09:30:09 dnsmasq[812]: query[A] www.instagram.com from 192.168.1.23
+Nov 23 09:30:09 dnsmasq[812]: forwarded www.instagram.com to 8.8.8.8
+Nov 23 09:30:09 dnsmasq[812]: reply www.instagram.com is 203.16.5.16
+Nov 23 09:30:27 dnsmasq[812]: query[A] www.youtube.com from 192.168.1.15
+Nov 23 09:30:27 dnsmasq[812]: forwarded www.youtube.com to 8.8.8.8
+Nov 23 09:30:27 dnsmasq[812]: reply www.youtube.com is 99.159.84.246
+Nov 23 09:30:27 dnsmasq[812]: query[A] cdn.jsdelivr.net from 192.168.1.15
+Nov 23 09:30:27 dnsmasq[812]: forwarded cdn.jsdelivr.net to 8.8.8.8
+Nov 23 09:30:27 dnsmasq[812]: reply cdn.jsdelivr.net is 100.188.224.121
+Nov 23 09:30:29 dnsmasq[812]: query[A] www.kaggle.com from 192.168.1.15
+Nov 23 09:30:29 dnsmasq[812]: forwarded www.kaggle.com to 8.8.8.8
+Nov 23 09:30:29 dnsmasq[812]: reply www.kaggle.com is 112.83.213.123
+Nov 23 09:30:44 dnsmasq[812]: query[A] www.wikipedia.org from 192.168.1.15
+Nov 23 09:30:44 dnsmasq[812]: forwarded www.wikipedia.org to 8.8.8.8
+Nov 23 09:30:44 dnsmasq[812]: reply www.wikipedia.org is 220.170.149.72
+Nov 23 09:30:51 dnsmasq[812]: query[A] cdn.jsdelivr.net from 192.168.1.15
+Nov 23 09:30:51 dnsmasq[812]: forwarded cdn.jsdelivr.net to 8.8.8.8
+Nov 23 09:30:51 dnsmasq[812]: reply cdn.jsdelivr.net is 58.158.219.250
+Nov 23 09:30:58 dnsmasq[812]: query[A] api.spotify.com from 192.168.1.10
+Nov 23 09:30:58 dnsmasq[812]: forwarded api.spotify.com to 8.8.8.8
+Nov 23 09:30:58 dnsmasq[812]: reply api.spotify.com is 195.192.119.207
+Nov 23 09:31:06 dnsmasq[812]: query[A] classroom.google.com from 192.168.1.10
+Nov 23 09:31:06 dnsmasq[812]: forwarded classroom.google.com to 8.8.8.8
+Nov 23 09:31:06 dnsmasq[812]: reply classroom.google.com is 87.137.216.41
+Nov 23 09:31:30 dnsmasq[812]: query[A] www.netflix.com from 192.168.1.10
+Nov 23 09:31:30 dnsmasq[812]: forwarded www.netflix.com to 8.8.8.8
+Nov 23 09:31:30 dnsmasq[812]: reply www.netflix.com is 56.75.140.250
+Nov 23 09:31:35 dnsmasq[812]: query[A] www.dawn.com from 192.168.1.15
+Nov 23 09:31:35 dnsmasq[812]: forwarded www.dawn.com to 8.8.8.8
+Nov 23 09:31:35 dnsmasq[812]: reply www.dawn.com is 156.43.248.205
+Nov 23 09:31:36 dnsmasq[812]: query[A] cdn.jsdelivr.net from 192.168.1.15
+Nov 23 09:31:36 dnsmasq[812]: forwarded cdn.jsdelivr.net to 8.8.8.8
+Nov 23 09:31:36 dnsmasq[812]: reply cdn.jsdelivr.net is 175.29.202.120
+Nov 23 09:31:54 dnsmasq[812]: query[A] www.youtube.com from 192.168.1.15
+Nov 23 09:31:54 dnsmasq[812]: forwarded www.youtube.com to 8.8.8.8
+Nov 23 09:31:54 dnsmasq[812]: reply www.youtube.com is 118.235.44.138
+Nov 23 09:31:57 dnsmasq[812]: query[A] www.netflix.com from 192.168.1.10
+Nov 23 09:31:57 dnsmasq[812]: forwarded www.netflix.com to 8.8.8.8
+Nov 23 09:31:57 dnsmasq[812]: reply www.netflix.com is 121.132.164.123
+Nov 23 09:32:11 dnsmasq[812]: query[A] www.reddit.com from 192.168.1.10
+Nov 23 09:32:11 dnsmasq[812]: forwarded www.reddit.com to 8.8.8.8
+Nov 23 09:32:11 dnsmasq[812]: reply www.reddit.com is 74.98.47.47
+Nov 23 09:32:26 dnsmasq[812]: query[A] zoom.us from 192.168.1.10
+Nov 23 09:32:26 dnsmasq[812]: forwarded zoom.us to 8.8.8.8
+Nov 23 09:32:26 dnsmasq[812]: reply zoom.us is 167.183.206.200
+Nov 23 09:33:23 dnsmasq[812]: query[A] teams.microsoft.com from 192.168.1.15
+Nov 23 09:33:23 dnsmasq[812]: forwarded teams.microsoft.com to 8.8.8.8
+Nov 23 09:33:23 dnsmasq[812]: reply teams.microsoft.com is 31.252.191.222
+Nov 23 09:33:36 dnsmasq[812]: query[A] docs.google.com from 192.168.1.10
+Nov 23 09:33:36 dnsmasq[812]: forwarded docs.google.com to 8.8.8.8
+Nov 23 09:33:36 dnsmasq[812]: reply docs.google.com is 59.161.15.89
+Nov 23 09:33:51 dnsmasq[812]: query[A] api.spotify.com from 192.168.1.10
+Nov 23 09:33:51 dnsmasq[812]: forwarded api.spotify.com to 8.8.8.8
+Nov 23 09:33:51 dnsmasq[812]: reply api.spotify.com is 28.104.248.151
+Nov 23 09:34:37 dnsmasq[812]: query[A] www.nu.edu.pk from 192.168.1.10
+Nov 23 09:34:37 dnsmasq[812]: forwarded www.nu.edu.pk to 8.8.8.8
+Nov 23 09:34:37 dnsmasq[812]: reply www.nu.edu.pk is 129.49.228.197
+Nov 23 09:35:08 dnsmasq[812]: query[A] chat.openai.com from 192.168.1.10
+Nov 23 09:35:08 dnsmasq[812]: forwarded chat.openai.com to 8.8.8.8
+Nov 23 09:35:08 dnsmasq[812]: reply chat.openai.com is 29.173.102.47
+Nov 23 09:35:39 dnsmasq[812]: query[A] chat.openai.com from 192.168.1.10
+Nov 23 09:35:39 dnsmasq[812]: forwarded chat.openai.com to 8.8.8.8
+Nov 23 09:35:39 dnsmasq[812]: reply chat.openai.com is 28.189.234.125
+Nov 23 09:35:55 dnsmasq[812]: query[A] www.amazon.com from 192.168.1.23
+Nov 23 09:35:55 dnsmasq[812]: forwarded www.amazon.com to 8.8.8.8
+Nov 23 09:35:55 dnsmasq[812]: reply www.amazon.com is 50.46.131.82
+Nov 23 09:36:02 dnsmasq[812]: query[A] stackoverflow.com from 192.168.1.10
+Nov 23 09:36:02 dnsmasq[812]: forwarded stackoverflow.com to 8.8.8.8
+Nov 23 09:36:02 dnsmasq[812]: reply stackoverflow.com is 66.229.81.95
+Nov 23 09:36:12 dnsmasq[812]: query[A] www.linkedin.com from 192.168.1.42
+Nov 23 09:36:12 dnsmasq[812]: forwarded www.linkedin.com to 8.8.8.8
+Nov 23 09:36:12 dnsmasq[812]: reply www.linkedin.com is 29.131.180.16
+Nov 23 09:36:30 dnsmasq[812]: query[A] outlook.office365.com from 192.168.1.15
+Nov 23 09:36:30 dnsmasq[812]: forwarded outlook.office365.com to 8.8.8.8
+Nov 23 09:36:30 dnsmasq[812]: reply outlook.office365.com is 86.247.28.26
+Nov 23 09:36:32 dnsmasq[812]: query[A] www.wikipedia.org from 192.168.1.10
+Nov 23 09:36:32 dnsmasq[812]: forwarded www.wikipedia.org to 8.8.8.8
+Nov 23 09:36:32 dnsmasq[812]: reply www.wikipedia.org is 193.152.225.195
+Nov 23 09:36:35 dnsmasq[812]: query[A] teams.microsoft.com from 192.168.1.10
+Nov 23 09:36:35 dnsmasq[812]: forwarded teams.microsoft.com to 8.8.8.8
+Nov 23 09:36:35 dnsmasq[812]: reply teams.microsoft.com is 115.131.199.32
+Nov 23 09:36:41 dnsmasq[812]: query[A] www.kaggle.com from 192.168.1.10
+Nov 23 09:36:41 dnsmasq[812]: forwarded www.kaggle.com to 8.8.8.8
+Nov 23 09:36:41 dnsmasq[812]: reply www.kaggle.com is 132.122.73.235
+Nov 23 09:36:49 dnsmasq[812]: query[A] www.wikipedia.org from 192.168.1.10
+Nov 23 09:36:49 dnsmasq[812]: forwarded www.wikipedia.org to 8.8.8.8
+Nov 23 09:36:49 dnsmasq[812]: reply www.wikipedia.org is 203.99.18.41
+Nov 23 09:37:00 dnsmasq[812]: query[A] wentprice.net from 192.168.1.42
+Nov 23 09:37:00 dnsmasq[812]: forwarded wentprice.net to 8.8.8.8
+Nov 23 09:37:00 dnsmasq[812]: reply wentprice.net is NXDOMAIN
+Nov 23 09:37:03 dnsmasq[812]: query[A] katherinaunderwood.net from 192.168.1.42
+Nov 23 09:37:03 dnsmasq[812]: forwarded katherinaunderwood.net to 8.8.8.8
+Nov 23 09:37:03 dnsmasq[812]: reply katherinaunderwood.net is NXDOMAIN
+Nov 23 09:37:06 dnsmasq[812]: query[A] southfind.net from 192.168.1.42
+Nov 23 09:37:06 dnsmasq[812]: forwarded southfind.net to 8.8.8.8
+Nov 23 09:37:06 dnsmasq[812]: reply southfind.net is NXDOMAIN
+Nov 23 09:37:08 dnsmasq[812]: query[A] www.daraz.pk from 192.168.1.15
+Nov 23 09:37:08 dnsmasq[812]: forwarded www.daraz.pk to 8.8.8.8
+Nov 23 09:37:08 dnsmasq[812]: reply www.daraz.pk is 202.231.74.113
+Nov 23 09:37:09 dnsmasq[812]: query[A] forwardvalley.net from 192.168.1.42
+Nov 23 09:37:09 dnsmasq[812]: forwarded forwardvalley.net to 8.8.8.8
+Nov 23 09:37:09 dnsmasq[812]: reply forwardvalley.net is NXDOMAIN
+Nov 23 09:37:12 dnsmasq[812]: query[A] withinobject.net from 192.168.1.42
+Nov 23 09:37:12 dnsmasq[812]: forwarded withinobject.net to 8.8.8.8
+Nov 23 09:37:12 dnsmasq[812]: reply withinobject.net is NXDOMAIN
+Nov 23 09:37:15 dnsmasq[812]: query[A] wentouter.net from 192.168.1.42
+Nov 23 09:37:15 dnsmasq[812]: forwarded wentouter.net to 8.8.8.8
+Nov 23 09:37:15 dnsmasq[812]: reply wentouter.net is NXDOMAIN
+Nov 23 09:37:16 dnsmasq[812]: query[A] www.dawn.com from 192.168.1.42
+Nov 23 09:37:16 dnsmasq[812]: forwarded www.dawn.com to 8.8.8.8
+Nov 23 09:37:16 dnsmasq[812]: reply www.dawn.com is 85.103.186.111
+Nov 23 09:37:18 dnsmasq[812]: query[A] hairhers.net from 192.168.1.42
+Nov 23 09:37:18 dnsmasq[812]: forwarded hairhers.net to 8.8.8.8
+Nov 23 09:37:18 dnsmasq[812]: reply hairhers.net is NXDOMAIN
+Nov 23 09:37:18 dnsmasq[812]: query[A] facebook.com from 192.168.1.15
+Nov 23 09:37:18 dnsmasq[812]: forwarded facebook.com to 8.8.8.8
+Nov 23 09:37:18 dnsmasq[812]: reply facebook.com is 56.8.226.207
+Nov 23 09:37:21 dnsmasq[812]: query[A] amountquarter.net from 192.168.1.42
+Nov 23 09:37:21 dnsmasq[812]: forwarded amountquarter.net to 8.8.8.8
+Nov 23 09:37:21 dnsmasq[812]: reply amountquarter.net is NXDOMAIN
+Nov 23 09:37:24 dnsmasq[812]: query[A] maximilianchristopherson.net from 192.168.1.42
+Nov 23 09:37:24 dnsmasq[812]: forwarded maximilianchristopherson.net to 8.8.8.8
+Nov 23 09:37:24 dnsmasq[812]: reply maximilianchristopherson.net is NXDOMAIN
+Nov 23 09:37:26 dnsmasq[812]: query[A] google.com from 192.168.1.10
+Nov 23 09:37:26 dnsmasq[812]: forwarded google.com to 8.8.8.8
+Nov 23 09:37:26 dnsmasq[812]: reply google.com is 70.40.44.228
+Nov 23 09:37:27 dnsmasq[812]: query[A] southcount.net from 192.168.1.42
+Nov 23 09:37:27 dnsmasq[812]: forwarded southcount.net to 8.8.8.8
+Nov 23 09:37:27 dnsmasq[812]: reply southcount.net is NXDOMAIN
+Nov 23 09:37:30 dnsmasq[812]: query[A] jumpbegan.net from 192.168.1.42
+Nov 23 09:37:30 dnsmasq[812]: forwarded jumpbegan.net to 8.8.8.8
+Nov 23 09:37:30 dnsmasq[812]: reply jumpbegan.net is NXDOMAIN
+Nov 23 09:37:33 dnsmasq[812]: query[A] equaltook.net from 192.168.1.42
+Nov 23 09:37:33 dnsmasq[812]: forwarded equaltook.net to 8.8.8.8
+Nov 23 09:37:33 dnsmasq[812]: reply equaltook.net is 152.177.171.73
+Nov 23 09:37:36 dnsmasq[812]: query[A] eveningborrow.net from 192.168.1.42
+Nov 23 09:37:36 dnsmasq[812]: forwarded eveningborrow.net to 8.8.8.8
+Nov 23 09:37:36 dnsmasq[812]: reply eveningborrow.net is NXDOMAIN
+Nov 23 09:37:39 dnsmasq[812]: query[A] quickguide.net from 192.168.1.42
+Nov 23 09:37:39 dnsmasq[812]: forwarded quickguide.net to 8.8.8.8
+Nov 23 09:37:39 dnsmasq[812]: reply quickguide.net is NXDOMAIN
+Nov 23 09:37:39 dnsmasq[812]: query[A] cdn.jsdelivr.net from 192.168.1.23
+Nov 23 09:37:39 dnsmasq[812]: forwarded cdn.jsdelivr.net to 8.8.8.8
+Nov 23 09:37:39 dnsmasq[812]: reply cdn.jsdelivr.net is 153.228.36.31
+Nov 23 09:37:42 dnsmasq[812]: query[A] requireearly.net from 192.168.1.42
+Nov 23 09:37:42 dnsmasq[812]: forwarded requireearly.net to 8.8.8.8
+Nov 23 09:37:42 dnsmasq[812]: reply requireearly.net is NXDOMAIN
+Nov 23 09:37:43 dnsmasq[812]: query[A] api.spotify.com from 192.168.1.15
+Nov 23 09:37:43 dnsmasq[812]: forwarded api.spotify.com to 8.8.8.8
+Nov 23 09:37:43 dnsmasq[812]: reply api.spotify.com is 151.13.68.6
+Nov 23 09:37:45 dnsmasq[812]: query[A] lookmarch.net from 192.168.1.42
+Nov 23 09:37:45 dnsmasq[812]: forwarded lookmarch.net to 8.8.8.8
+Nov 23 09:37:45 dnsmasq[812]: reply lookmarch.net is NXDOMAIN
+Nov 23 09:37:48 dnsmasq[812]: query[A] fairrule.net from 192.168.1.42
+Nov 23 09:37:48 dnsmasq[812]: forwarded fairrule.net to 8.8.8.8
+Nov 23 09:37:48 dnsmasq[812]: reply fairrule.net is NXDOMAIN
+Nov 23 09:37:51 dnsmasq[812]: query[A] uponpaid.net from 192.168.1.42
+Nov 23 09:37:51 dnsmasq[812]: forwarded uponpaid.net to 8.8.8.8
+Nov 23 09:37:51 dnsmasq[812]: reply uponpaid.net is NXDOMAIN
+Nov 23 09:37:54 dnsmasq[812]: query[A] washingtongeorgeson.net from 192.168.1.42
+Nov 23 09:37:54 dnsmasq[812]: forwarded washingtongeorgeson.net to 8.8.8.8
+Nov 23 09:37:54 dnsmasq[812]: reply washingtongeorgeson.net is NXDOMAIN
+Nov 23 09:37:57 dnsmasq[812]: query[A] rathersafety.net from 192.168.1.42
+Nov 23 09:37:57 dnsmasq[812]: forwarded rathersafety.net to 8.8.8.8
+Nov 23 09:37:57 dnsmasq[812]: reply rathersafety.net is NXDOMAIN
+Nov 23 09:38:00 dnsmasq[812]: query[A] deadcity.net from 192.168.1.42
+Nov 23 09:38:00 dnsmasq[812]: forwarded deadcity.net to 8.8.8.8
+Nov 23 09:38:00 dnsmasq[812]: reply deadcity.net is NXDOMAIN
+Nov 23 09:38:03 dnsmasq[812]: query[A] dutyguide.net from 192.168.1.42
+Nov 23 09:38:03 dnsmasq[812]: forwarded dutyguide.net to 8.8.8.8
+Nov 23 09:38:03 dnsmasq[812]: reply dutyguide.net is NXDOMAIN
+Nov 23 09:38:03 dnsmasq[812]: query[A] fonts.gstatic.com from 192.168.1.15
+Nov 23 09:38:03 dnsmasq[812]: forwarded fonts.gstatic.com to 8.8.8.8
+Nov 23 09:38:03 dnsmasq[812]: reply fonts.gstatic.com is 106.205.123.215
+Nov 23 09:38:06 dnsmasq[812]: query[A] thenhome.net from 192.168.1.42
+Nov 23 09:38:06 dnsmasq[812]: forwarded thenhome.net to 8.8.8.8
+Nov 23 09:38:06 dnsmasq[812]: reply thenhome.net is NXDOMAIN
+Nov 23 09:38:09 dnsmasq[812]: query[A] amounttravel.net from 192.168.1.42
+Nov 23 09:38:09 dnsmasq[812]: forwarded amounttravel.net to 8.8.8.8
+Nov 23 09:38:09 dnsmasq[812]: reply amounttravel.net is NXDOMAIN
+Nov 23 09:38:11 dnsmasq[812]: query[A] www.instagram.com from 192.168.1.10
+Nov 23 09:38:11 dnsmasq[812]: forwarded www.instagram.com to 8.8.8.8
+Nov 23 09:38:11 dnsmasq[812]: reply www.instagram.com is 130.102.10.58
+Nov 23 09:38:12 dnsmasq[812]: query[A] gentleconsider.net from 192.168.1.42
+Nov 23 09:38:12 dnsmasq[812]: forwarded gentleconsider.net to 8.8.8.8
+Nov 23 09:38:12 dnsmasq[812]: reply gentleconsider.net is NXDOMAIN
+Nov 23 09:38:49 dnsmasq[812]: query[A] www.jazz.com.pk from 192.168.1.10
+Nov 23 09:38:49 dnsmasq[812]: forwarded www.jazz.com.pk to 8.8.8.8
+Nov 23 09:38:49 dnsmasq[812]: reply www.jazz.com.pk is 180.18.51.65
+Nov 23 09:39:23 dnsmasq[812]: query[A] www.nu.edu.pk from 192.168.1.23
+Nov 23 09:39:23 dnsmasq[812]: forwarded www.nu.edu.pk to 8.8.8.8
+Nov 23 09:39:23 dnsmasq[812]: reply www.nu.edu.pk is 80.20.147.29
+Nov 23 09:39:26 dnsmasq[812]: query[A] x.com from 192.168.1.10
+Nov 23 09:39:26 dnsmasq[812]: forwarded x.com to 8.8.8.8
+Nov 23 09:39:26 dnsmasq[812]: reply x.com is 35.137.43.120
+Nov 23 09:39:27 dnsmasq[812]: query[A] update.microsoft.com from 192.168.1.23
+Nov 23 09:39:27 dnsmasq[812]: forwarded update.microsoft.com to 8.8.8.8
+Nov 23 09:39:27 dnsmasq[812]: reply update.microsoft.com is 51.67.150.235
+Nov 23 09:39:29 dnsmasq[812]: query[A] www.geo.tv from 192.168.1.23
+Nov 23 09:39:29 dnsmasq[812]: forwarded www.geo.tv to 8.8.8.8
+Nov 23 09:39:29 dnsmasq[812]: reply www.geo.tv is 82.44.147.215
+Nov 23 09:39:33 dnsmasq[812]: query[A] www.wikipedia.org from 192.168.1.42
+Nov 23 09:39:33 dnsmasq[812]: forwarded www.wikipedia.org to 8.8.8.8
+Nov 23 09:39:33 dnsmasq[812]: reply www.wikipedia.org is 71.187.235.229
+Nov 23 09:40:16 dnsmasq[812]: query[A] www.geo.tv from 192.168.1.15
+Nov 23 09:40:16 dnsmasq[812]: forwarded www.geo.tv to 8.8.8.8
+Nov 23 09:40:16 dnsmasq[812]: reply www.geo.tv is 99.15.124.86
+Nov 23 09:40:56 dnsmasq[812]: query[A] www.kaggle.com from 192.168.1.15
+Nov 23 09:40:56 dnsmasq[812]: forwarded www.kaggle.com to 8.8.8.8
+Nov 23 09:40:56 dnsmasq[812]: reply www.kaggle.com is 23.180.83.221
+Nov 23 09:40:57 dnsmasq[812]: query[A] update.microsoft.com from 192.168.1.10
+Nov 23 09:40:57 dnsmasq[812]: forwarded update.microsoft.com to 8.8.8.8
+Nov 23 09:40:57 dnsmasq[812]: reply update.microsoft.com is 145.138.145.225
+Nov 23 09:41:15 dnsmasq[812]: query[A] www.bbc.co.uk from 192.168.1.23
+Nov 23 09:41:15 dnsmasq[812]: forwarded www.bbc.co.uk to 8.8.8.8
+Nov 23 09:41:15 dnsmasq[812]: reply www.bbc.co.uk is 217.11.81.142
+Nov 23 09:41:31 dnsmasq[812]: query[A] pypi.org from 192.168.1.42
+Nov 23 09:41:31 dnsmasq[812]: forwarded pypi.org to 8.8.8.8
+Nov 23 09:41:31 dnsmasq[812]: reply pypi.org is 188.31.198.214
+Nov 23 09:41:33 dnsmasq[812]: query[A] x.com from 192.168.1.10
+Nov 23 09:41:33 dnsmasq[812]: forwarded x.com to 8.8.8.8
+Nov 23 09:41:33 dnsmasq[812]: reply x.com is 193.79.213.87
+Nov 23 09:41:33 dnsmasq[812]: query[A] www.jazz.com.pk from 192.168.1.15
+Nov 23 09:41:33 dnsmasq[812]: forwarded www.jazz.com.pk to 8.8.8.8
+Nov 23 09:41:33 dnsmasq[812]: reply www.jazz.com.pk is 177.141.48.190
+Nov 23 09:41:46 dnsmasq[812]: query[A] fonts.gstatic.com from 192.168.1.10
+Nov 23 09:41:46 dnsmasq[812]: forwarded fonts.gstatic.com to 8.8.8.8
+Nov 23 09:41:46 dnsmasq[812]: reply fonts.gstatic.com is 220.65.211.223
+Nov 23 09:41:49 dnsmasq[812]: query[A] www.wikipedia.org from 192.168.1.10
+Nov 23 09:41:49 dnsmasq[812]: forwarded www.wikipedia.org to 8.8.8.8
+Nov 23 09:41:49 dnsmasq[812]: reply www.wikipedia.org is 147.203.76.107
+Nov 23 09:41:57 dnsmasq[812]: query[A] fonts.gstatic.com from 192.168.1.15
+Nov 23 09:41:57 dnsmasq[812]: forwarded fonts.gstatic.com to 8.8.8.8
+Nov 23 09:41:57 dnsmasq[812]: reply fonts.gstatic.com is 117.231.234.74
+Nov 23 09:42:01 dnsmasq[812]: query[A] github.com from 192.168.1.15
+Nov 23 09:42:01 dnsmasq[812]: forwarded github.com to 8.8.8.8
+Nov 23 09:42:01 dnsmasq[812]: reply github.com is 120.196.164.2
+Nov 23 09:42:23 dnsmasq[812]: query[A] x.com from 192.168.1.10
+Nov 23 09:42:23 dnsmasq[812]: forwarded x.com to 8.8.8.8
+Nov 23 09:42:23 dnsmasq[812]: reply x.com is 133.153.94.138
+Nov 23 09:43:19 dnsmasq[812]: query[A] www.youtube.com from 192.168.1.15
+Nov 23 09:43:19 dnsmasq[812]: forwarded www.youtube.com to 8.8.8.8
+Nov 23 09:43:19 dnsmasq[812]: reply www.youtube.com is 167.193.118.23
+Nov 23 09:43:29 dnsmasq[812]: query[A] classroom.google.com from 192.168.1.10
+Nov 23 09:43:29 dnsmasq[812]: forwarded classroom.google.com to 8.8.8.8
+Nov 23 09:43:29 dnsmasq[812]: reply classroom.google.com is 175.124.166.53
+Nov 23 09:43:45 dnsmasq[812]: query[A] api.spotify.com from 192.168.1.42
+Nov 23 09:43:45 dnsmasq[812]: forwarded api.spotify.com to 8.8.8.8
+Nov 23 09:43:45 dnsmasq[812]: reply api.spotify.com is 32.131.254.77
+Nov 23 09:43:46 dnsmasq[812]: query[A] www.amazon.com from 192.168.1.10
+Nov 23 09:43:46 dnsmasq[812]: forwarded www.amazon.com to 8.8.8.8
+Nov 23 09:43:46 dnsmasq[812]: reply www.amazon.com is 152.220.199.119
+Nov 23 09:44:00 dnsmasq[812]: query[A] wikipeida.org from 192.168.1.10
+Nov 23 09:44:00 dnsmasq[812]: forwarded wikipeida.org to 8.8.8.8
+Nov 23 09:44:00 dnsmasq[812]: reply wikipeida.org is NXDOMAIN
+Nov 23 09:44:01 dnsmasq[812]: query[A] www.dawn.com from 192.168.1.23
+Nov 23 09:44:01 dnsmasq[812]: forwarded www.dawn.com to 8.8.8.8
+Nov 23 09:44:01 dnsmasq[812]: reply www.dawn.com is 68.215.249.103
+Nov 23 09:44:18 dnsmasq[812]: query[A] www.nu.edu.pk from 192.168.1.10
+Nov 23 09:44:18 dnsmasq[812]: forwarded www.nu.edu.pk to 8.8.8.8
+Nov 23 09:44:18 dnsmasq[812]: reply www.nu.edu.pk is 63.185.162.94
+Nov 23 09:44:23 dnsmasq[812]: query[A] www.bbc.co.uk from 192.168.1.10
+Nov 23 09:44:23 dnsmasq[812]: forwarded www.bbc.co.uk to 8.8.8.8
+Nov 23 09:44:23 dnsmasq[812]: reply www.bbc.co.uk is 48.150.175.211
+Nov 23 09:44:44 dnsmasq[812]: query[A] www.kaggle.com from 192.168.1.42
+Nov 23 09:44:44 dnsmasq[812]: forwarded www.kaggle.com to 8.8.8.8
+Nov 23 09:44:44 dnsmasq[812]: reply www.kaggle.com is 154.148.106.130
+Nov 23 09:44:48 dnsmasq[812]: query[A] stackoverflow.com from 192.168.1.15
+Nov 23 09:44:48 dnsmasq[812]: forwarded stackoverflow.com to 8.8.8.8
+Nov 23 09:44:48 dnsmasq[812]: reply stackoverflow.com is 35.54.180.146
+Nov 23 09:44:53 dnsmasq[812]: query[A] github.com from 192.168.1.42
+Nov 23 09:44:53 dnsmasq[812]: forwarded github.com to 8.8.8.8
+Nov 23 09:44:53 dnsmasq[812]: reply github.com is 22.1.157.182
+Nov 23 09:44:58 dnsmasq[812]: query[A] fonts.gstatic.com from 192.168.1.10
+Nov 23 09:44:58 dnsmasq[812]: forwarded fonts.gstatic.com to 8.8.8.8
+Nov 23 09:44:58 dnsmasq[812]: reply fonts.gstatic.com is 121.50.7.172
+Nov 23 09:45:29 dnsmasq[812]: query[A] zoom.us from 192.168.1.10
+Nov 23 09:45:29 dnsmasq[812]: forwarded zoom.us to 8.8.8.8
+Nov 23 09:45:29 dnsmasq[812]: reply zoom.us is 216.136.73.148
+Nov 23 09:45:35 dnsmasq[812]: query[A] www.wikipedia.org from 192.168.1.15
+Nov 23 09:45:35 dnsmasq[812]: forwarded www.wikipedia.org to 8.8.8.8
+Nov 23 09:45:35 dnsmasq[812]: reply www.wikipedia.org is 60.54.14.26
+Nov 23 09:45:49 dnsmasq[812]: query[A] teams.microsoft.com from 192.168.1.15
+Nov 23 09:45:49 dnsmasq[812]: forwarded teams.microsoft.com to 8.8.8.8
+Nov 23 09:45:49 dnsmasq[812]: reply teams.microsoft.com is 176.220.31.167
+Nov 23 09:45:51 dnsmasq[812]: query[A] pypi.org from 192.168.1.23
+Nov 23 09:45:51 dnsmasq[812]: forwarded pypi.org to 8.8.8.8
+Nov 23 09:45:51 dnsmasq[812]: reply pypi.org is 203.121.181.71
+Nov 23 09:45:52 dnsmasq[812]: query[A] teams.microsoft.com from 192.168.1.10
+Nov 23 09:45:52 dnsmasq[812]: forwarded teams.microsoft.com to 8.8.8.8
+Nov 23 09:45:52 dnsmasq[812]: reply teams.microsoft.com is 169.32.178.50
+Nov 23 09:46:01 dnsmasq[812]: query[A] www.instagram.com from 192.168.1.42
+Nov 23 09:46:01 dnsmasq[812]: forwarded www.instagram.com to 8.8.8.8
+Nov 23 09:46:01 dnsmasq[812]: reply www.instagram.com is 33.112.202.150
+Nov 23 09:46:01 dnsmasq[812]: query[A] www.instagram.com from 192.168.1.42
+Nov 23 09:46:01 dnsmasq[812]: forwarded www.instagram.com to 8.8.8.8
+Nov 23 09:46:01 dnsmasq[812]: reply www.instagram.com is 33.122.127.58
+Nov 23 09:46:05 dnsmasq[812]: query[A] www.dawn.com from 192.168.1.10
+Nov 23 09:46:05 dnsmasq[812]: forwarded www.dawn.com to 8.8.8.8
+Nov 23 09:46:05 dnsmasq[812]: reply www.dawn.com is 21.233.155.108
+Nov 23 09:46:38 dnsmasq[812]: query[A] chat.openai.com from 192.168.1.10
+Nov 23 09:46:38 dnsmasq[812]: forwarded chat.openai.com to 8.8.8.8
+Nov 23 09:46:38 dnsmasq[812]: reply chat.openai.com is 82.199.113.106
+Nov 23 09:47:02 dnsmasq[812]: query[A] outlook.office365.com from 192.168.1.15
+Nov 23 09:47:02 dnsmasq[812]: forwarded outlook.office365.com to 8.8.8.8
+Nov 23 09:47:02 dnsmasq[812]: reply outlook.office365.com is 82.44.88.44
+Nov 23 09:47:03 dnsmasq[812]: query[A] stackoverflow.com from 192.168.1.15
+Nov 23 09:47:03 dnsmasq[812]: forwarded stackoverflow.com to 8.8.8.8
+Nov 23 09:47:03 dnsmasq[812]: reply stackoverflow.com is 94.202.185.30
+Nov 23 09:47:39 dnsmasq[812]: query[A] cdn.jsdelivr.net from 192.168.1.10
+Nov 23 09:47:39 dnsmasq[812]: forwarded cdn.jsdelivr.net to 8.8.8.8
+Nov 23 09:47:39 dnsmasq[812]: reply cdn.jsdelivr.net is 123.33.63.109
+Nov 23 09:47:58 dnsmasq[812]: query[A] github.com from 192.168.1.10
+Nov 23 09:47:58 dnsmasq[812]: forwarded github.com to 8.8.8.8
+Nov 23 09:47:58 dnsmasq[812]: reply github.com is 119.97.239.73
+Nov 23 09:48:21 dnsmasq[812]: query[A] www.nu.edu.pk from 192.168.1.10
+Nov 23 09:48:21 dnsmasq[812]: forwarded www.nu.edu.pk to 8.8.8.8
+Nov 23 09:48:21 dnsmasq[812]: reply www.nu.edu.pk is 91.12.174.207
+Nov 23 09:48:23 dnsmasq[812]: query[A] outlook.office365.com from 192.168.1.10
+Nov 23 09:48:23 dnsmasq[812]: forwarded outlook.office365.com to 8.8.8.8
+Nov 23 09:48:23 dnsmasq[812]: reply outlook.office365.com is 70.138.65.143
+Nov 23 09:49:11 dnsmasq[812]: query[A] fonts.gstatic.com from 192.168.1.15
+Nov 23 09:49:11 dnsmasq[812]: forwarded fonts.gstatic.com to 8.8.8.8
+Nov 23 09:49:11 dnsmasq[812]: reply fonts.gstatic.com is 114.180.110.185
+Nov 23 09:49:11 dnsmasq[812]: query[A] www.jazz.com.pk from 192.168.1.42
+Nov 23 09:49:11 dnsmasq[812]: forwarded www.jazz.com.pk to 8.8.8.8
+Nov 23 09:49:11 dnsmasq[812]: reply www.jazz.com.pk is 141.104.116.220
+Nov 23 09:49:34 dnsmasq[812]: query[A] api.spotify.com from 192.168.1.15
+Nov 23 09:49:34 dnsmasq[812]: forwarded api.spotify.com to 8.8.8.8
+Nov 23 09:49:34 dnsmasq[812]: reply api.spotify.com is 172.225.188.137
+Nov 23 09:49:35 dnsmasq[812]: query[A] www.bbc.co.uk from 192.168.1.23
+Nov 23 09:49:35 dnsmasq[812]: forwarded www.bbc.co.uk to 8.8.8.8
+Nov 23 09:49:35 dnsmasq[812]: reply www.bbc.co.uk is 212.62.46.139
+Nov 23 09:49:37 dnsmasq[812]: query[A] www.dawn.com from 192.168.1.15
+Nov 23 09:49:37 dnsmasq[812]: forwarded www.dawn.com to 8.8.8.8
+Nov 23 09:49:37 dnsmasq[812]: reply www.dawn.com is 188.74.159.4
+Nov 23 09:50:03 dnsmasq[812]: query[A] web.whatsapp.com from 192.168.1.15
+Nov 23 09:50:03 dnsmasq[812]: forwarded web.whatsapp.com to 8.8.8.8
+Nov 23 09:50:03 dnsmasq[812]: reply web.whatsapp.com is 218.118.164.49
+Nov 23 09:50:04 dnsmasq[812]: query[A] www.daraz.pk from 192.168.1.10
+Nov 23 09:50:04 dnsmasq[812]: forwarded www.daraz.pk to 8.8.8.8
+Nov 23 09:50:04 dnsmasq[812]: reply www.daraz.pk is 163.185.152.50
+Nov 23 09:50:08 dnsmasq[812]: query[A] web.whatsapp.com from 192.168.1.23
+Nov 23 09:50:08 dnsmasq[812]: forwarded web.whatsapp.com to 8.8.8.8
+Nov 23 09:50:08 dnsmasq[812]: reply web.whatsapp.com is 77.147.64.210
+Nov 23 09:50:23 dnsmasq[812]: query[A] www.dawn.com from 192.168.1.15
+Nov 23 09:50:23 dnsmasq[812]: forwarded www.dawn.com to 8.8.8.8
+Nov 23 09:50:23 dnsmasq[812]: reply www.dawn.com is 123.237.67.240
+Nov 23 09:50:46 dnsmasq[812]: query[A] cdn.jsdelivr.net from 192.168.1.42
+Nov 23 09:50:46 dnsmasq[812]: forwarded cdn.jsdelivr.net to 8.8.8.8
+Nov 23 09:50:46 dnsmasq[812]: reply cdn.jsdelivr.net is 193.179.211.7
+Nov 23 09:50:56 dnsmasq[812]: query[A] chat.openai.com from 192.168.1.10
+Nov 23 09:50:56 dnsmasq[812]: forwarded chat.openai.com to 8.8.8.8
+Nov 23 09:50:56 dnsmasq[812]: reply chat.openai.com is 122.180.50.47
+Nov 23 09:51:50 dnsmasq[812]: query[A] www.linkedin.com from 192.168.1.10
+Nov 23 09:51:50 dnsmasq[812]: forwarded www.linkedin.com to 8.8.8.8
+Nov 23 09:51:50 dnsmasq[812]: reply www.linkedin.com is 202.20.207.11
+Nov 23 09:52:13 dnsmasq[812]: query[A] www.amazon.com from 192.168.1.23
+Nov 23 09:52:13 dnsmasq[812]: forwarded www.amazon.com to 8.8.8.8
+Nov 23 09:52:13 dnsmasq[812]: reply www.amazon.com is 213.155.79.98
+Nov 23 09:52:22 dnsmasq[812]: query[A] docs.google.com from 192.168.1.15
+Nov 23 09:52:22 dnsmasq[812]: forwarded docs.google.com to 8.8.8.8
+Nov 23 09:52:22 dnsmasq[812]: reply docs.google.com is 164.116.254.184
+Nov 23 09:52:27 dnsmasq[812]: query[A] update.microsoft.com from 192.168.1.10
+Nov 23 09:52:27 dnsmasq[812]: forwarded update.microsoft.com to 8.8.8.8
+Nov 23 09:52:27 dnsmasq[812]: reply update.microsoft.com is 20.57.146.231
+Nov 23 09:52:59 dnsmasq[812]: query[A] web.whatsapp.com from 192.168.1.15
+Nov 23 09:52:59 dnsmasq[812]: forwarded web.whatsapp.com to 8.8.8.8
+Nov 23 09:52:59 dnsmasq[812]: reply web.whatsapp.com is 194.56.19.203
+Nov 23 09:53:00 dnsmasq[812]: query[A] www.geo.tv from 192.168.1.10
+Nov 23 09:53:00 dnsmasq[812]: forwarded www.geo.tv to 8.8.8.8
+Nov 23 09:53:00 dnsmasq[812]: reply www.geo.tv is 126.201.113.72
+Nov 23 09:53:13 dnsmasq[812]: query[A] x.com from 192.168.1.10
+Nov 23 09:53:13 dnsmasq[812]: forwarded x.com to 8.8.8.8
+Nov 23 09:53:13 dnsmasq[812]: reply x.com is 133.174.231.131
+Nov 23 09:53:51 dnsmasq[812]: query[A] mail.google.com from 192.168.1.15
+Nov 23 09:53:51 dnsmasq[812]: forwarded mail.google.com to 8.8.8.8
+Nov 23 09:53:51 dnsmasq[812]: reply mail.google.com is 192.65.250.196
+Nov 23 09:54:34 dnsmasq[812]: query[A] api.spotify.com from 192.168.1.10
+Nov 23 09:54:34 dnsmasq[812]: forwarded api.spotify.com to 8.8.8.8
+Nov 23 09:54:34 dnsmasq[812]: reply api.spotify.com is 159.83.120.140
+Nov 23 09:54:35 dnsmasq[812]: query[A] www.instagram.com from 192.168.1.10
+Nov 23 09:54:35 dnsmasq[812]: forwarded www.instagram.com to 8.8.8.8
+Nov 23 09:54:35 dnsmasq[812]: reply www.instagram.com is 111.177.210.24
+Nov 23 09:54:35 dnsmasq[812]: query[A] www.youtube.com from 192.168.1.23
+Nov 23 09:54:35 dnsmasq[812]: forwarded www.youtube.com to 8.8.8.8
+Nov 23 09:54:35 dnsmasq[812]: reply www.youtube.com is 54.249.247.61
+Nov 23 09:54:36 dnsmasq[812]: query[A] x.com from 192.168.1.15
+Nov 23 09:54:36 dnsmasq[812]: forwarded x.com to 8.8.8.8
+Nov 23 09:54:36 dnsmasq[812]: reply x.com is 54.179.153.35
+Nov 23 09:55:22 dnsmasq[812]: query[A] www.instagram.com from 192.168.1.15
+Nov 23 09:55:22 dnsmasq[812]: forwarded www.instagram.com to 8.8.8.8
+Nov 23 09:55:22 dnsmasq[812]: reply www.instagram.com is 105.60.217.195
+Nov 23 09:55:36 dnsmasq[812]: query[A] www.linkedin.com from 192.168.1.15
+Nov 23 09:55:36 dnsmasq[812]: forwarded www.linkedin.com to 8.8.8.8
+Nov 23 09:55:36 dnsmasq[812]: reply www.linkedin.com is 216.207.105.30
+Nov 23 09:56:04 dnsmasq[812]: query[A] stackoverflow.com from 192.168.1.15
+Nov 23 09:56:04 dnsmasq[812]: forwarded stackoverflow.com to 8.8.8.8
+Nov 23 09:56:04 dnsmasq[812]: reply stackoverflow.com is 144.105.22.16
+Nov 23 09:56:10 dnsmasq[812]: query[A] www.youtube.com from 192.168.1.42
+Nov 23 09:56:10 dnsmasq[812]: forwarded www.youtube.com to 8.8.8.8
+Nov 23 09:56:10 dnsmasq[812]: reply www.youtube.com is 48.158.229.247
+Nov 23 09:56:17 dnsmasq[812]: query[A] classroom.google.com from 192.168.1.15
+Nov 23 09:56:17 dnsmasq[812]: forwarded classroom.google.com to 8.8.8.8
+Nov 23 09:56:17 dnsmasq[812]: reply classroom.google.com is 139.185.148.44
+Nov 23 09:56:22 dnsmasq[812]: query[A] www.reddit.com from 192.168.1.15
+Nov 23 09:56:22 dnsmasq[812]: forwarded www.reddit.com to 8.8.8.8
+Nov 23 09:56:22 dnsmasq[812]: reply www.reddit.com is 139.248.42.192
+Nov 23 09:56:40 dnsmasq[812]: query[A] www.kaggle.com from 192.168.1.10
+Nov 23 09:56:40 dnsmasq[812]: forwarded www.kaggle.com to 8.8.8.8
+Nov 23 09:56:40 dnsmasq[812]: reply www.kaggle.com is 185.250.222.126
+Nov 23 09:56:50 dnsmasq[812]: query[A] web.whatsapp.com from 192.168.1.10
+Nov 23 09:56:50 dnsmasq[812]: forwarded web.whatsapp.com to 8.8.8.8
+Nov 23 09:56:50 dnsmasq[812]: reply web.whatsapp.com is 111.46.146.161
+Nov 23 09:57:03 dnsmasq[812]: query[A] www.reddit.com from 192.168.1.10
+Nov 23 09:57:03 dnsmasq[812]: forwarded www.reddit.com to 8.8.8.8
+Nov 23 09:57:03 dnsmasq[812]: reply www.reddit.com is 40.70.14.7
+Nov 23 09:57:09 dnsmasq[812]: query[A] www.dawn.com from 192.168.1.42
+Nov 23 09:57:09 dnsmasq[812]: forwarded www.dawn.com to 8.8.8.8
+Nov 23 09:57:09 dnsmasq[812]: reply www.dawn.com is 114.95.86.27
+Nov 23 09:57:11 dnsmasq[812]: query[A] web.whatsapp.com from 192.168.1.10
+Nov 23 09:57:11 dnsmasq[812]: forwarded web.whatsapp.com to 8.8.8.8
+Nov 23 09:57:11 dnsmasq[812]: reply web.whatsapp.com is 117.94.182.82
+Nov 23 09:57:18 dnsmasq[812]: query[A] www.reddit.com from 192.168.1.10
+Nov 23 09:57:18 dnsmasq[812]: forwarded www.reddit.com to 8.8.8.8
+Nov 23 09:57:18 dnsmasq[812]: reply www.reddit.com is 84.122.29.11
+Nov 23 09:57:19 dnsmasq[812]: query[A] www.reddit.com from 192.168.1.10
+Nov 23 09:57:19 dnsmasq[812]: forwarded www.reddit.com to 8.8.8.8
+Nov 23 09:57:19 dnsmasq[812]: reply www.reddit.com is 75.253.216.128
+Nov 23 09:57:27 dnsmasq[812]: query[A] outlook.office365.com from 192.168.1.10
+Nov 23 09:57:27 dnsmasq[812]: forwarded outlook.office365.com to 8.8.8.8
+Nov 23 09:57:27 dnsmasq[812]: reply outlook.office365.com is 56.116.83.36
+Nov 23 09:57:34 dnsmasq[812]: query[A] update.microsoft.com from 192.168.1.23
+Nov 23 09:57:34 dnsmasq[812]: forwarded update.microsoft.com to 8.8.8.8
+Nov 23 09:57:34 dnsmasq[812]: reply update.microsoft.com is 30.225.245.49
+Nov 23 09:57:42 dnsmasq[812]: query[A] teams.microsoft.com from 192.168.1.23
+Nov 23 09:57:42 dnsmasq[812]: forwarded teams.microsoft.com to 8.8.8.8
+Nov 23 09:57:42 dnsmasq[812]: reply teams.microsoft.com is 28.217.73.73
+Nov 23 09:58:03 dnsmasq[812]: query[A] www.bbc.co.uk from 192.168.1.15
+Nov 23 09:58:03 dnsmasq[812]: forwarded www.bbc.co.uk to 8.8.8.8
+Nov 23 09:58:03 dnsmasq[812]: reply www.bbc.co.uk is 106.32.224.3
+Nov 23 09:58:13 dnsmasq[812]: query[A] zoom.us from 192.168.1.23
+Nov 23 09:58:13 dnsmasq[812]: forwarded zoom.us to 8.8.8.8
+Nov 23 09:58:13 dnsmasq[812]: reply zoom.us is 116.151.2.114
+Nov 23 09:58:18 dnsmasq[812]: query[A] stackoverflow.com from 192.168.1.15
+Nov 23 09:58:18 dnsmasq[812]: forwarded stackoverflow.com to 8.8.8.8
+Nov 23 09:58:18 dnsmasq[812]: reply stackoverflow.com is 140.43.165.133
+Nov 23 09:58:42 dnsmasq[812]: query[A] github.com from 192.168.1.10
+Nov 23 09:58:42 dnsmasq[812]: forwarded github.com to 8.8.8.8
+Nov 23 09:58:42 dnsmasq[812]: reply github.com is 175.41.30.186
+Nov 23 09:58:54 dnsmasq[812]: query[A] www.dawn.com from 192.168.1.23
+Nov 23 09:58:54 dnsmasq[812]: forwarded www.dawn.com to 8.8.8.8
+Nov 23 09:58:54 dnsmasq[812]: reply www.dawn.com is 114.246.70.77
+Nov 23 09:59:04 dnsmasq[812]: query[A] www.jazz.com.pk from 192.168.1.10
+Nov 23 09:59:04 dnsmasq[812]: forwarded www.jazz.com.pk to 8.8.8.8
+Nov 23 09:59:04 dnsmasq[812]: reply www.jazz.com.pk is 76.229.43.38
+Nov 23 09:59:22 dnsmasq[812]: query[A] www.linkedin.com from 192.168.1.10
+Nov 23 09:59:22 dnsmasq[812]: forwarded www.linkedin.com to 8.8.8.8
+Nov 23 09:59:22 dnsmasq[812]: reply www.linkedin.com is 112.123.225.102
+Nov 23 09:59:35 dnsmasq[812]: query[A] www.youtube.com from 192.168.1.10
+Nov 23 09:59:35 dnsmasq[812]: forwarded www.youtube.com to 8.8.8.8
+Nov 23 09:59:35 dnsmasq[812]: reply www.youtube.com is 71.57.113.221
+Nov 23 09:59:38 dnsmasq[812]: query[A] update.microsoft.com from 192.168.1.42
+Nov 23 09:59:38 dnsmasq[812]: forwarded update.microsoft.com to 8.8.8.8
+Nov 23 09:59:38 dnsmasq[812]: reply update.microsoft.com is 155.128.250.59
+Nov 23 09:59:38 dnsmasq[812]: query[A] www.nu.edu.pk from 192.168.1.15
+Nov 23 09:59:38 dnsmasq[812]: forwarded www.nu.edu.pk to 8.8.8.8
+Nov 23 09:59:38 dnsmasq[812]: reply www.nu.edu.pk is 208.41.208.174
+Nov 23 09:59:39 dnsmasq[812]: query[A] mail.google.com from 192.168.1.15
+Nov 23 09:59:39 dnsmasq[812]: forwarded mail.google.com to 8.8.8.8
+Nov 23 09:59:39 dnsmasq[812]: reply mail.google.com is 148.58.52.118
+Nov 23 09:59:40 dnsmasq[812]: query[A] facebook.com from 192.168.1.15
+Nov 23 09:59:40 dnsmasq[812]: forwarded facebook.com to 8.8.8.8
+Nov 23 09:59:40 dnsmasq[812]: reply facebook.com is 69.243.47.36
