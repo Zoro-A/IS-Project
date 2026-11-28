@@ -1,0 +1,158 @@
+{
+  "E1_unseen_families": {
+    "held_out": {
+      "random-looking": [
+        "necurs",
+        "ranbyus",
+        "pykspa"
+      ],
+      "dictionary-based": [
+        "gozi",
+        "matsnu",
+        "suppobox"
+      ]
+    },
+    "seconds": 533,
+    "false_positive_rate_benign_test": {
+      "random_forest": 0.029495015793575913,
+      "char_cnn": 0.026028633548016572,
+      "ensemble": 0.018993313369159454
+    },
+    "families": {
+      "necurs": {
+        "kind": "random-looking",
+        "unseen": {
+          "random_forest": 0.9792929292929293,
+          "char_cnn": 0.956060606060606,
+          "ensemble": 0.9727272727272728
+        },
+        "seen_in_training": 0.9798
+      },
+      "ranbyus": {
+        "kind": "random-looking",
+        "unseen": {
+          "random_forest": 0.9965432098765432,
+          "char_cnn": 0.9940740740740741,
+          "ensemble": 0.9980246913580247
+        },
+        "seen_in_training": 0.9985
+      },
+      "pykspa": {
+        "kind": "random-looking",
+        "unseen": {
+          "random_forest": 0.817283950617284,
+          "char_cnn": 0.7817283950617284,
+          "ensemble": 0.8039506172839506
+        },
+        "seen_in_training": 0.9516
+      },
+      "gozi": {
+        "kind": "dictionary-based",
+        "unseen": {
+          "random_forest": 0.028641975308641977,
+          "char_cnn": 0.054814814814814816,
+          "ensemble": 0.028641975308641977
+        },
+        "seen_in_training": 0.8444
+      },
+      "matsnu": {
+        "kind": "dictionary-based",
+        "unseen": {
+          "random_forest": 0.0004938271604938272,
+          "char_cnn": 0.006913580246913581,
+          "ensemble": 0.0
+        },
+        "seen_in_training": 0.9506
+      },
+      "suppobox": {
+        "kind": "dictionary-based",
+        "unseen": {
+          "random_forest": 0.0044444444444444444,
+          "char_cnn": 0.0034567901234567903,
+          "ensemble": 0.0014814814814814814
+        },
+        "seen_in_training": 0.2331
+      }
+    }
+  },
+  "E2_evasion_attack": {
+    "attack_domains": 4992,
+    "examples": [
+      "xgameliyu",
+      "help-acctv",
+      "weilcanualabeth",
+      "lehumarket",
+      "preccagenine",
+      "tierussy",
+      "javanoemforums",
+      "ahrisarecreatio",
+      "evecloudabker",
+      "marityteensity",
+      "binstroducatsho",
+      "campinformult-c"
+    ],
+    "detection_rate_production": {
+      "random_forest": 0.038461538461538464,
+      "char_cnn": 0.04006410256410257,
+      "ensemble": 0.025040064102564104
+    }
+  },
+  "E3_adversarial_retraining": {
+    "before": {
+      "attack_detection_rate": {
+        "random_forest": 0.038461538461538464,
+        "char_cnn": 0.04006410256410257,
+        "ensemble": 0.025040064102564104
+      },
+      "original_families_detection_rate": {
+        "random_forest": 0.8853627203018989,
+        "char_cnn": 0.8661929423100084,
+        "ensemble": 0.8835561443654903
+      },
+      "false_positive_rate_benign_test": {
+        "random_forest": 0.04606801493210814,
+        "char_cnn": 0.036735447347909914,
+        "ensemble": 0.030007794232268122
+      },
+      "false_positive_rate_tranco_top_10k": {
+        "random_forest": 0.047,
+        "char_cnn": 0.039,
+        "ensemble": 0.0334
+      },
+      "false_positive_rate_tranco_random_50k": {
+        "random_forest": 0.05572,
+        "char_cnn": 0.04742,
+        "ensemble": 0.0408
+      }
+    },
+    "adversarial_training_domains": 12749,
+    "seconds": 579,
+    "after": {
+      "attack_detection_rate": {
+        "random_forest": 0.10817307692307693,
+        "char_cnn": 0.047275641025641024,
+        "ensemble": 0.046474358974358976
+      },
+      "original_families_detection_rate": {
+        "random_forest": 0.8875506844915493,
+        "char_cnn": 0.8655305311333253,
+        "ensemble": 0.8846802360592557
+      },
+      "false_positive_rate_benign_test": {
+        "random_forest": 0.05068302088033803,
+        "char_cnn": 0.04325798908807482,
+        "ensemble": 0.034725355868236454
+      },
+      "false_positive_rate_tranco_top_10k": {
+        "random_forest": 0.0511,
+        "char_cnn": 0.0445,
+        "ensemble": 0.0365
+      },
+      "false_positive_rate_tranco_random_50k": {
+        "random_forest": 0.05934,
+        "char_cnn": 0.05426,
+        "ensemble": 0.04516
+      }
+    }
+  }
+}

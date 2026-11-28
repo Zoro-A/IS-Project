@@ -1,0 +1,54 @@
+
+DGA-Guard: 97 unique domains, 42 flagged as DGA
+
+VERDICT   SCORE  DOMAIN                                   LIKELY FAMILY    HOSTS
+DGA       1.000  qovjbhsqacnhjcqd.eu                      emotet (44%)     192.168.1.23
+DGA       1.000  uyqftvvfvtwgaoja.eu                      emotet (45%)     192.168.1.23
+DGA       1.000  jnyivyrjpdgpxcnt.eu                      emotet (43%)     192.168.1.23
+DGA       1.000  gfaoepulmsmwxhpx.eu                      emotet (48%)     192.168.1.23
+DGA       1.000  jryhyjbsjvfmmtny.eu                      emotet (46%)     192.168.1.23
+DGA       1.000  dhhlvqfkbunwnllc.eu                      emotet (47%)     192.168.1.23
+DGA       1.000  xsjyhvtwjuhacvop.eu                      emotet (48%)     192.168.1.23
+DGA       1.000  jknnlpngbpvwqscx.eu                      emotet (43%)     192.168.1.23
+DGA       1.000  nxrgjyjvctrhfutl.eu                      emotet (46%)     192.168.1.23
+DGA       1.000  qijnuisacnkeihfw.eu                      emotet (43%)     192.168.1.23
+DGA       1.000  bkwhxvslfuryvlhi.eu                      emotet (45%)     192.168.1.23
+DGA       1.000  eivoqresxubkefbd.eu                      emotet (40%)     192.168.1.23
+DGA       1.000  wmxvuumuabsprhgx.eu                      emotet (46%)     192.168.1.23
+DGA       1.000  ntfhktceqddugpox.eu                      emotet (49%)     192.168.1.23
+DGA       1.000  ndjdypmsuwftvvep.eu                      emotet (46%)     192.168.1.23
+DGA       1.000  reimrlppxuupsbxx.eu                      emotet (37%)     192.168.1.23
+DGA       1.000  nhwblrnvcmyvmvdo.eu                      emotet (44%)     192.168.1.23
+DGA       1.000  fqsaehblwpfbrwal.eu                      emotet (48%)     192.168.1.23
+DGA       1.000  wlncjuwntdixnfve.eu                      emotet (46%)     192.168.1.23
+DGA       1.000  bsyjnrqaqpgobrxd.eu                      emotet (46%)     192.168.1.23
+DGA       1.000  ioppsbwlkbvywchk.eu                      emotet (45%)     192.168.1.23
+DGA       1.000  xxdaanagmwolbdqg.eu                      emotet (46%)     192.168.1.23
+DGA       0.999  gxyosdkopgoxjrmi.eu                      emotet (45%)     192.168.1.23
+DGA       0.999  hrfchwndtouolvgx.eu                      emotet (42%)     192.168.1.23
+DGA       0.999  dqpncyalnfsxjtep.eu                      emotet (45%)     192.168.1.23
+DGA       0.999  iqaxgreeyqccfowm.eu                      emotet (31%)     192.168.1.23
+DGA       0.999  ghtdbpcirehwryhx.eu                      emotet (47%)     192.168.1.23
+DGA       0.999  kifkbdvusdcluasp.eu                      emotet (45%)     192.168.1.23
+DGA       0.999  waqntpffpuptpssu.eu                      emotet (35%)     192.168.1.23
+DGA       0.999  gpplexvkoabqupii.eu                      emotet (48%)     192.168.1.23
+DGA       0.998  ssdcobihiagnsvhf.eu                      emotet (48%)     192.168.1.23
+DGA       0.998  afyjjfarnnlpfbur.eu                      emotet (43%)     192.168.1.23
+DGA       0.998  pennkjjtwhquisrn.eu                      emotet (42%)     192.168.1.23
+DGA       0.998  oatrhpbjkoppyduk.eu                      emotet (48%)     192.168.1.23
+DGA       0.998  xkfoxqgmtletavyd.eu                      emotet (32%)     192.168.1.23
+DGA       0.998  cgonmwgjfdmpoque.eu                      emotet (51%)     192.168.1.23
+DGA       0.996  bqwsekmywbelbiop.eu                      emotet (47%)     192.168.1.23
+DGA       0.991  rkcifyccowjhffon.eu                      emotet (44%)     192.168.1.23
+DGA       0.982  rkenukotuoutgktu.eu                      emotet (18%)     192.168.1.23
+DGA       0.955  mptsiydprourdhej.eu                      emotet (33%)     192.168.1.23
+DGA       0.851  maximilianchristopherson.net             suppobox (48%)   192.168.1.42
+DGA       0.790  washingtongeorgeson.net                  suppobox (75%)   192.168.1.42
+
+Per-host summary
+HOST             QUERIES UNIQUE   DGA  SHARE  FAMILY       STATUS
+192.168.1.23          80     63    40    64%  emotet       SUSPECTED INFECTION
+192.168.1.42          55     44     2     4%  suppobox     ok
+192.168.1.10         120     31     0     0%               ok
+192.168.1.15          80     30     0     0%               ok
+

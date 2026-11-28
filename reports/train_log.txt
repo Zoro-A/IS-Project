@@ -1,0 +1,67 @@
+train 460,002 | val 98,572 | test 98,572 | 25 families
+  training character CNN ...
+  epoch 1: train_loss=2.5735 val_loss=1.3214 val_acc=0.8768 val_family_acc=0.6372 (131.2s)
+  epoch 2: train_loss=1.3524 val_loss=1.0660 val_acc=0.9034 val_family_acc=0.7114 (126.7s)
+  epoch 3: train_loss=1.2013 val_loss=1.0010 val_acc=0.9121 val_family_acc=0.7308 (137.0s)
+  epoch 4: train_loss=1.1434 val_loss=0.9819 val_acc=0.9137 val_family_acc=0.7342 (141.9s)
+  out-of-fold features for 460,002 names in 140s
+  binary Random Forest trained in 20s
+  family Random Forest trained in 11s
+training finished in 721s
+{
+  "binary": {
+    "random_forest": {
+      "accuracy": 0.9192772795520026,
+      "precision": 0.9515457467693569,
+      "recall": 0.8853627203018989,
+      "f1": 0.9172619604662529,
+      "roc_auc": 0.9725929237657465,
+      "false_positive_rate": 0.04606801493210814,
+      "recall_at_fpr_0.1pct": 0.6218635834437352
+    },
+    "char_cnn": {
+      "accuracy": 0.9142048451893032,
+      "precision": 0.9601495227287898,
+      "recall": 0.8661929423100084,
+      "f1": 0.9107544242884731,
+      "roc_auc": 0.9679391141032763,
+      "false_positive_rate": 0.036735447347909914,
+      "recall_at_fpr_0.1pct": 0.6045204544542133
+    },
+    "ensemble": {
+      "accuracy": 0.9263076735787039,
+      "precision": 0.9678320140721196,
+      "recall": 0.8835561443654903,
+      "f1": 0.9237759449306386,
+      "roc_auc": 0.9759145865508436,
+      "false_positive_rate": 0.030007794232268122,
+      "recall_at_fpr_0.1pct": 0.6473563772130555
+    }
+  },
+  "family": {
+    "random_forest": {
+      "accuracy": 0.7652254205307318,
+      "macro_f1": 0.727982583175489
+    },
+    "char_cnn": {
+      "accuracy": 0.7313420851900919,
+      "macro_f1": 0.6915107741297569
+    },
+    "ensemble": {
+      "accuracy": 0.8189208719739853,
+      "macro_f1": 0.777763739079467
+    }
+  },
+  "fresh_benign_false_positive_rate": {
+    "tranco_top_10k": {
+      "random_forest": 0.047,
+      "char_cnn": 0.039,
+      "ensemble": 0.0334
+    },
+    "tranco_random_50k": {
+      "random_forest": 0.05572,
+      "char_cnn": 0.04742,
+      "ensemble": 0.0408
+    }
+  }
+}

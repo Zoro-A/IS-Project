@@ -1,0 +1,9 @@
+numpy>=2.0
+pandas>=2.2
+scikit-learn>=1.5
+torch>=2.3
+tldextract>=5.1
+scapy>=2.5
+streamlit>=1.40
+matplotlib>=3.8
+joblib>=1.4
