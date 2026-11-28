@@ -12,6 +12,11 @@ Blocklists can't keep up, so DGA-Guard judges each domain **by how it looks**:
 * a **character-level CNN** that reads the raw name;
 * an **ensemble** of the two decides *DGA vs legitimate*, and a family classifier names the
   most likely malware family (25 families, e.g. Conficker, Necurs, Cryptolocker);
+* a **behavioural detector** that watches *how* each host uses DNS: bots get NXDOMAIN
+  ("no such domain") again and again, in bursts, at a regular pace. This catches dictionary-word
+  DGAs whose names look normal;
+* a **live monitor** that captures DNS traffic as it happens (or replays a capture) and raises
+  per-host alerts, with a **bot simulator** for safe demos;
 * a **CLI scanner** and a **Streamlit dashboard** that read single domains, DNS logs or
   packet captures and point at the infected host.
 
@@ -50,7 +55,39 @@ streamlit run app.py
 ```
 
 Tabs: *Check domains* · *Scan DNS traffic* (upload a pcap/log, or click "Use the demo office capture")
-· *How DGAs work* (live daily domain lists) · *Model report* (metrics and charts).
+· *Live monitor* (start a demo replay or live capture and watch alerts appear) · *How DGAs work*
+(live daily domain lists) · *Model report* (metrics and charts).
+
+**Live monitor**
+
+```
+python monitor.py --replay samples/demo_capture.pcap --speed 30   # demo: no network, no admin rights
+python monitor.py                                                  # live capture on the default interface
+python monitor.py --list-ifaces                                    # pick one with --iface "Wi-Fi"
+```
+
+Live capture needs [Npcap](https://npcap.com) on Windows (libpcap on Linux/macOS) and usually an
+Administrator / root terminal. Only DNS packets (UDP port 53) are read; nothing is sent.
+Each host is shown with a status:
+
+| Status | Meaning |
+|---|---|
+| `INFECTED` | DGA-like names **and** an NXDOMAIN storm: both detectors agree |
+| `SUSPECTED: NXDOMAIN storm` | ≥ 10 distinct failed lookups in 10 min, ≥ 30% of the host's domains (catches word-based DGAs) |
+| `SUSPECTED: DGA-like names` | ≥ 3 names the ML models flag (used when DNS answers are not visible) |
+| `ok` | nothing unusual |
+
+**Simulate an infected PC (safe).** With the monitor running, in a second terminal:
+
+```
+python scripts/simulate_bot.py --family suppobox   # dictionary-word bot: invisible to the name models
+python scripts/simulate_bot.py --family emotet     # random-looking bot
+```
+
+The simulator only looks up names under `.test`, a top-level domain reserved by RFC 6761 that never
+exists, so the DNS server answers NXDOMAIN exactly as for a real bot, but no real domain is contacted.
+Tested on a real home network: the simulated suppobox bot raised an alert after 10 failed lookups
+(about 10 seconds), although the name models flagged only 2 of its 20 names.
 
 **Command line**
 
@@ -64,24 +101,34 @@ python scan.py --pcap samples/demo_capture.pcap --json > report.json
 Real output on the demo capture (full text in `reports/demo_scan_output.txt`):
 
 ```
-DGA-Guard: 97 unique domains, 42 flagged as DGA
+DGA-Guard: 99 unique domains, 42 flagged as DGA
 
-VERDICT   SCORE  DOMAIN                                   LIKELY FAMILY    HOSTS
-DGA       1.000  qovjbhsqacnhjcqd.eu                      emotet (44%)     192.168.1.23
-DGA       1.000  uyqftvvfvtwgaoja.eu                      emotet (45%)     192.168.1.23
+VERDICT   SCORE  DOMAIN                                   ANSWER    LIKELY FAMILY    HOSTS
+DGA       1.000  qovjbhsqacnhjcqd.eu                      NXDOMAIN  emotet (44%)     192.168.1.23
+DGA       1.000  uyqftvvfvtwgaoja.eu                      NXDOMAIN  emotet (45%)     192.168.1.23
 ...
-Per-host summary
-HOST             QUERIES UNIQUE   DGA  SHARE  FAMILY       STATUS
-192.168.1.23          80     63    40    64%  emotet       SUSPECTED INFECTION
-192.168.1.42          55     44     2     4%  suppobox     ok
-192.168.1.10         120     31     0     0%               ok
-192.168.1.15          80     30     0     0%               ok
+HOST             QUERIES UNIQUE  DGA   NX  NX% BURST  FAMILY       STATUS
+192.168.1.23          80     63   40   39  62%    32  emotet       INFECTED
+                  - 40 DGA-like names
+                  - 39 failed lookups (NXDOMAIN) in 10 min, 81% of its domains
+                  - burst of 32 new domains in 60 s
+                  - regular timing (one failure every ~2.0 s)
+192.168.1.42          55     44    2   24  55%    22  suppobox     SUSPECTED: NXDOMAIN storm
+                  - 24 failed lookups (NXDOMAIN) in 10 min, 83% of its domains
+                  - burst of 22 new domains in 60 s
+                  - regular timing (one failure every ~3.1 s)
+192.168.1.10         122     33    0    2   6%     3               ok
+192.168.1.15          80     30    0    0   0%     1               ok
 ```
 
-The emotet-infected PC is caught (40/40 bot domains flagged). The suppobox-infected PC is **missed**:
-suppobox builds domains from dictionary words, and only 2 of its 25 domains are flagged. This is the
-main limitation of name-only detection, analysed in [docs/SECURITY_ANALYSIS.md](docs/SECURITY_ANALYSIS.md).
-No normal browsing domain was flagged.
+* The emotet PC is `INFECTED`: the name models flag all 40 bot domains *and* they fail in a burst.
+* The suppobox PC builds names from dictionary words, so the name models flag only 2 of its 25 domains.
+  On names alone it would be missed; its **behaviour** (24 failed lookups at a steady ~3 s pace) gives it away.
+* The laptop's two typos (`gooogle.com`, `wikipeida.org`) also fail, but stay far below the threshold.
+  No normal domain was flagged.
+
+The NX% column covers the whole capture; the reasons describe the host's worst 10-minute window.
+`--file samples/dns_queries.log` (the same traffic as a dnsmasq / Pi-hole log) gives the same result.
 
 ## Results at a glance
 
@@ -106,11 +153,14 @@ dgaguard/          core package
   charmodel.py     character-level CNN (binary head + family head), training and inference
   training.py      trains/scores/saves all models (shared by the scripts)
   detector.py      high-level Detector API: verdict, score, family, explanation
-  sources.py       DNS-query extraction from pcap and log files, per-host summary
+  sources.py       DNS events (time, host, name, answer) from pcaps and BIND/dnsmasq logs; per-host summary
+  behaviour.py     sliding-window behavioural detector: NXDOMAIN storms, bursts, timing
+  live.py          live monitor engine: capture or replay, batch scoring, alerts, dashboard state
   attack.py        classic DGA demo + "smart" Markov-chain DGA used to attack the model
   plotting.py      report figure style
-scripts/           download, prepare, train, experiments, demo-sample generation
-scan.py            CLI scanner
+scripts/           download, prepare, train, experiments, demo samples, bot simulator
+scan.py            CLI scanner for files
+monitor.py         CLI live monitor
 app.py             Streamlit dashboard
 models/            trained models (created by train.py)
 reports/           metrics.json, experiments.json, figures/
@@ -131,4 +181,6 @@ docs/              architecture and security analysis
 
 No malware is downloaded or executed. The dataset contains domain *names* only; the demo
 capture is synthesised with Scapy. The "smart DGA" in `attack.py` only generates strings to
-test the detector.
+test the detector. The bot simulator only queries reserved `.test` names. The live monitor reads DNS
+packets on your own machine and writes its state to `live_state/` (ignored by git): don't commit
+captures of other people's traffic.

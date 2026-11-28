@@ -14,8 +14,10 @@ All numbers come from `reports/metrics.json` and `reports/experiments.json` (pro
   to 0–3% detection.
 * **An adaptive attacker wins.** Our own "smart DGA" (a Markov chain trained on legitimate domain names)
   evades the detector 97.5% of the time, and adversarial retraining only raises detection to 4.6%.
-  Name-only detection has a hard ceiling. A production system must add behavioural signals
-  (Section 7).
+  Name-only detection has a hard ceiling.
+* **Behaviour covers the gap.** The added behavioural detector watches failed (NXDOMAIN) lookups per
+  host. It catches the dictionary-word bot that the name models miss: in the demo capture, and in a
+  real live capture where a simulated bot was flagged after 10 failed lookups (Section 7).
 
 ## 2. How we evaluated
 
@@ -145,26 +147,56 @@ that looks only at the name can separate the two without flagging real sites. Th
 limit of lexical DGA detection. Against an attacker who imitates legitimate statistics, a defender
 needs information that the attacker cannot imitate as cheaply.
 
-## 7. Other evasions and how a deployment should respond
+## 7. Defence in depth: behavioural detection
+
+Sections 5 and 6 show that names alone cannot catch a bot whose names look normal. DGA-Guard therefore
+adds a second, independent detector (`dgaguard/behaviour.py`, ARCHITECTURE §2.6) that ignores what the
+names look like and watches how each host uses DNS. The attacker registers only one or two names a day,
+so a bot's lookups mostly fail with **NXDOMAIN**, in a burst, at a regular pace.
+
+A host is `SUSPECTED: NXDOMAIN storm` after ≥ 10 distinct failed names that are ≥ 30% of its names in a
+10-minute window, and `INFECTED` when the name models agree.
+
+**Results**
+
+| Test | Name models alone | With behaviour |
+|---|---|---|
+| Demo capture: emotet bot (random names, 40 lookups) | flagged (40/40 names) | `INFECTED`: both signals agree |
+| Demo capture: suppobox bot (dictionary words, 25 lookups) | **missed** (2/25 names flagged, below the 3-name rule) | **caught**: 24 failed lookups, one every ~3.1 s |
+| Demo capture: laptop with 2 typos (`gooogle.com`, `wikipeida.org`) | ok | ok (2 failures, far below 10) |
+| Live demo replay at 30× (dashboard) | n/a | emotet PC `SUSPECTED` 16 s into its burst, `INFECTED` 34 s in; suppobox PC `SUSPECTED` 42 s in |
+| **Real live capture**, home network, simulated suppobox bot (20 `.test` lookups, 1/s) | 2 of 20 names flagged: missed | **caught after 10 failures (~10 s)**, alongside the laptop's normal traffic (the bot ran on the capturing laptop, the only host visible) |
+
+**Limits of the behavioural detector, and how an attacker could respond**
+
+| Evasion | Effect | Countermeasure |
+|---|---|---|
+| Low and slow: < 10 failed lookups per 10 min | stays under the threshold | longer windows (hours) with a lower rate threshold; the trade-off is detection delay |
+| Register more of the day's domains | fewer NXDOMAIN answers | raises the attacker's cost (every domain costs money and is a lead for takedown); domain-age / WHOIS checks |
+| Resolver that never says NXDOMAIN (some ISPs redirect failures to an ad page) | storm becomes invisible | run DGA-Guard on the organisation's own resolver, or detect the redirect IP |
+| DNS over HTTPS / TLS from the bot | a network sensor sees no DNS at all | block or inspect DoH endpoints; endpoint telemetry |
+| Shared NAT address (many users behind one IP) | their failures add up | monitor inside the NAT, at the internal resolver |
+
+False alarms are possible too: misconfigured software retrying a dead hostname, or a security
+scanner, can produce an NXDOMAIN storm. The alert lists the evidence, so an analyst can dismiss these
+quickly. Single-label lookups are ignored entirely, because browser intranet probes (Chrome looks up
+random single-label names at startup) would otherwise look exactly like a small DGA.
+
+## 8. Other evasions
 
 | Evasion | Effect on DGA-Guard | Countermeasure |
 |---|---|---|
 | Change the TLD (`.com` → `.top`) | none: the TLD is deliberately not a feature | n/a |
-| Dictionary or Markov DGA | evades (§5, §6) | behavioural signals below |
-| Fewer domains per day (≤ 2) | stays under the host alert threshold of 3 | lower threshold for high-confidence scores; longer time window |
+| Dictionary or Markov DGA | evades the name models (§5, §6); caught by behaviour if most lookups fail (§7) | n/a |
+| Fewer domains per day (≤ 2) | stays under both host thresholds | lower thresholds for high-confidence scores; longer time window |
 | Subdomains of a dynamic-DNS provider | handled: private suffixes such as `ddns.net` are stripped | n/a |
-| DNS over HTTPS from the bot | DNS traffic is invisible to a network sensor | block or inspect DoH endpoints; endpoint telemetry |
 | Hard-coded IPs or peer-to-peer C2 | not a DGA: out of scope | different detector |
 
-**Signals that do not depend on the name**, recommended as future work:
+**Further signals for future work:** domain age / WHOIS / passive DNS (C2 domains are typically
+registered hours before use), and correlation across hosts (several hosts querying the same
+never-before-seen names is a botnet signature).
 
-* **NXDOMAIN rate.** A bot tries hundreds of names, and almost all are unregistered. A host with a
-  burst of failed lookups is suspicious however pronounceable the names are.
-* **Timing.** Bots query in tight bursts at regular intervals (as in the demo capture).
-* **Domain age / WHOIS / passive DNS.** C2 domains are typically registered hours before use.
-* **Correlation across hosts.** Several hosts querying the same never-before-seen names is a botnet signature.
-
-## 8. Performance
+## 9. Performance
 
 | | |
 |---|---|
@@ -177,7 +209,7 @@ Throughput comfortably covers a small or medium network. Each unique domain is s
 queried many times. Feature extraction is pure Python and is the main cost; vectorising it would be
 the first optimisation.
 
-## 9. Lessons learned
+## 10. Lessons learned
 
 1. **Leakage hides in features, not only in splits.** Our first Random Forest scored legitimate
    *training* names with an n-gram model fitted on those same names. It learned a rule that only holds
@@ -193,7 +225,7 @@ the first optimisation.
    careful ordering of model training, and a workaround for a crash in PyTorch's oneDNN kernels.
    Memory, not compute, was the bottleneck.
 
-## 10. Ethics and safety
+## 11. Ethics and safety
 
 No malware was downloaded or executed. The dataset contains domain *names* only, and the demo traffic is
 synthesised with Scapy. The smart-DGA generator outputs strings for testing the detector. It contains no

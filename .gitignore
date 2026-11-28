@@ -13,3 +13,9 @@ venv/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Live monitor output
+live_state/
+
+# Local tool settings
+.claude/

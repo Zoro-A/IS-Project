@@ -6,27 +6,39 @@
 |---|---|
 | **Attacker** | Malware operator running a botnet whose bots locate the command-and-control (C2) server through a DGA. |
 | **Asset protected** | Hosts on a network (office, campus, ISP subscribers). |
-| **Defender's vantage point** | DNS traffic: a resolver log or a packet capture. The defender sees *which names are looked up and by whom*, not packet payloads. |
-| **Goal** | Flag DGA lookups, name the likely malware family, and point at the infected host, **without** prior knowledge of the specific domains. |
+| **Defender's vantage point** | DNS traffic: live packets, a resolver log or a packet capture. The defender sees *which names are looked up, by whom, when, and what the server answered*, not packet payloads. |
+| **Goal** | Flag DGA lookups, name the likely malware family, and point at the infected host, **without** prior knowledge of the specific domains, ideally while it is happening. |
 | **Out of scope** | DNS tunnelling / exfiltration, blocking at the resolver, malware that uses hard-coded IPs or peer-to-peer C2. |
 
 ## 2. Pipeline
 
+Every host is judged by two independent detectors: **what** it looks up (the ML models on each name)
+and **how** it looks things up (the behavioural detector on its traffic pattern).
+
 ```
- input                 normalise              score                         decide              report
- ─────                 ─────────              ─────                         ──────              ──────
- domain / URL  ─┐                        ┌─> 14 lexical features ─> Random Forest ─┐
- DNS log file  ─┼─> extract queries ─> registered name                              ├─> ensemble ─> DGA? ─┬─> family classifier
- .pcap capture ─┘   (sources.py)        (domain.py)   └─> character CNN ───────────┘   (mean)    (≥ 0.5) │   (RF + CNN heads)
-                                                                                                          └─> per-host summary
-                                                                                                              CLI table / dashboard / JSON
+ input                      per name (ML)                                   per host (window)          output
+ ─────                      ─────────────                                   ─────────────────          ──────
+ live packets ─┐                         ┌─> 14 features ─> Random Forest ─┐
+ .pcap file   ─┼─> DnsEvent ─> registered ┤                                 ├─> ensemble ─> DGA-like? ─┐
+ DNS log      ─┘  (time, host,   name     └─> character CNN ───────────────┘   + family               ├─> status ─> alerts, CLI,
+                   name, answer)                                                                       │   per host   dashboard, JSON
+                        └──────────────── answer = NXDOMAIN? ─> behaviour tracker ────────────────────┘
+                                          (failed lookups, bursts, timing; 10-min window)
 ```
 
 ### 2.1 Input and extraction (`dgaguard/sources.py`)
 
-* **pcap / pcapng**: Scapy streams packets; each DNS *query* (`qr = 0`) yields `(client IP, qname)`.
-* **Text logs**: any log where a line contains a client IP and a domain (BIND, dnsmasq, Pi-hole, plain lists).
-  Domain-like tokens are found by regex and kept only if their suffix is a real public suffix.
+Every source becomes a list of `DnsEvent(ts, host, domain, rcode)`: when a host asked for a name,
+and what the server answered (`NOERROR`, `NXDOMAIN`, ... or unknown).
+
+* **pcap / pcapng**: Scapy streams packets. Each query is matched to its answer by
+  (client IP, DNS transaction id, name), which gives the answer code.
+* **dnsmasq / Pi-hole logs** (`query[A] x from ip` + `reply x is NXDOMAIN`): times and answers.
+* **BIND query logs** (`client ip#port (x): query: x`): times only (BIND logs no answers there).
+* **Any other text**: every domain-like token on a line, the first IPv4 address as the client.
+* Names a bot cannot use for C2 are skipped: single-label names (browser intranet probes such as
+  Chrome's random lookups, which would otherwise look exactly like DGA names), reverse lookups
+  (`.arpa`) and local suffixes (`.local`, `.lan`, ...).
 * Each unique domain is scored once, then results are joined back to every host that queried it.
 
 ### 2.2 Normalisation (`dgaguard/domain.py`)
@@ -96,9 +108,58 @@ Engineering notes from building it on a 16 GB Windows laptop:
 
 * `P(DGA) = (P_RF + P_CNN) / 2`, verdict **DGA** if ≥ 0.5 (configurable with `--threshold`).
 * Family = argmax of the averaged family probabilities of the two models; top three are reported.
-* **Host alert**: a host is *SUSPECTED INFECTION* when it looked up ≥ 3 distinct DGA domains.
-  This host-level rule tolerates the occasional false positive on a single odd-looking legitimate domain,
-  while a bot cycling through its daily list trips it almost immediately.
+
+### 2.6 Behavioural detector (`dgaguard/behaviour.py`)
+
+The name models fail on dictionary-word DGAs and on the "smart DGA" attack (SECURITY_ANALYSIS §5–6).
+Such a bot still has to *behave* like one: the attacker registers one or two names a day, so almost every
+lookup the bot makes fails with **NXDOMAIN**, in a burst, often at a fixed pace. People mistyping
+addresses produce a handful of failures, not dozens.
+
+`BehaviourTracker` keeps, per host, a sliding **10-minute window** of every lookup, every NXDOMAIN
+answer and every name the ML models flag. It computes:
+
+| Signal | Definition |
+|---|---|
+| NXDOMAIN names | distinct names in the window answered NXDOMAIN |
+| NXDOMAIN share | those as a share of the host's distinct names in the window |
+| Burst | distinct new names in the last 60 s (supporting evidence only: browsers burst too) |
+| Regular timing | coefficient of variation of the gaps between failures < 0.5 (supporting evidence) |
+| DGA-like names | distinct names the ensemble flags |
+
+Host status rules (`classify`), with configurable thresholds:
+
+| Status | Rule |
+|---|---|
+| `INFECTED` | NXDOMAIN storm **and** DGA-like names |
+| `SUSPECTED: NXDOMAIN storm` | ≥ 10 NXDOMAIN names **and** NXDOMAIN share ≥ 30% |
+| `SUSPECTED: DGA-like names` | ≥ 3 DGA-like names (the only rule available when answers are not visible, e.g. BIND logs) |
+| `ok` | otherwise |
+
+Rules instead of a trained model: there is no labelled dataset of per-host DNS behaviour, and fixed
+rules are transparent, explainable in an alert, and easy to tune per network. Files are replayed through
+the same tracker in time order, and each host keeps its worst window.
+
+### 2.7 Live monitor (`dgaguard/live.py`, `monitor.py`)
+
+```
+ capture thread (scapy AsyncSniffer, "udp port 53")         main loop (every 0.5 s)
+ ───────────────────────────────────────────────            ───────────────────────────────────────────
+ packet ─> parse_dns_packet ─> queue  ───────────────────>  drain queue ─> score NEW names in one batch
+                                                             ─> match answers to queries ─> tracker
+                                                             ─> re-classify touched hosts ─> alert if worse
+                                                             ─> write live_state/state.json (+ alerts.jsonl)
+ --replay file.pcap: same pipeline, packets paced by their timestamps / --speed
+```
+
+* The capture thread only parses packets. Scoring happens in batches, because the models cost ~57 ms
+  for one name but ~0.7 ms per name in a batch, and names are cached so each is scored once.
+* Answers are matched to queries by (client, DNS id, name); unanswered queries expire after 30 s.
+* A host's status is **sticky**: it only rises. An infected machine does not become clean because
+  its burst left the 10-minute window, and each rise prints and records one alert.
+* The dashboard's *Live monitor* tab starts/stops a monitor process and re-reads `state.json` every 2 s.
+* `scripts/simulate_bot.py` imitates an infected PC by looking up DGA-style names under the reserved
+  `.test` TLD (RFC 6761), which always returns NXDOMAIN and never reaches a real domain.
 
 ## 3. Data and training
 
@@ -121,18 +182,25 @@ de-duplicates on the registered name (so the same name never sits in both train 
 | Character CNN | `dgaguard/charmodel.py` | PyTorch, CPU |
 | Training / scoring / persistence | `dgaguard/training.py` | `models/feature_models.joblib`, `models/char_cnn.pt` |
 | Inference API | `dgaguard/detector.py` | `Detector().analyse([...])` → verdict, score, family, reasons |
-| Traffic readers | `dgaguard/sources.py` | pcap + logs, per-host summary |
+| Traffic readers | `dgaguard/sources.py` | pcap + BIND/dnsmasq logs → `DnsEvent`s, per-host summary |
+| Behavioural detector | `dgaguard/behaviour.py` | sliding window, NXDOMAIN / burst / timing rules |
+| Live monitor | `dgaguard/live.py`, `monitor.py` | capture or replay, alerts, dashboard state |
+| Bot simulator | `scripts/simulate_bot.py` | reserved `.test` names only |
 | Attack generators | `dgaguard/attack.py` | classic DGA demo + Markov "smart" DGA |
 | CLI | `scan.py` | table or JSON output |
-| Dashboard | `app.py` | Streamlit |
+| Dashboard | `app.py` | Streamlit, including the live tab |
 | Evaluation | `scripts/train.py`, `scripts/experiments.py` | `reports/` |
 
 ## 5. Design decisions
 
 * **Two different models.** The Random Forest is fast and explainable; the CNN catches patterns no
   hand-made feature describes. They make different mistakes, so averaging them reduces false alarms.
-* **Name-only detection.** No WHOIS, passive DNS or IP reputation is needed, so the tool works offline,
+* **No external lookups.** No WHOIS, passive DNS or IP reputation is needed, so the tool works offline,
   on a single packet capture, and on domains that are not even registered yet. That is the point of a
-  DGA defence: the attacker registers only one name per day, so most queried names do not exist.
+  DGA defence: the attacker registers only one name per day, so most queried names do not exist, and
+  that very fact (NXDOMAIN) is what the behavioural detector uses.
+* **Two complementary views.** Names catch classic DGAs from the first few lookups, even when answers
+  are not visible. Behaviour catches bots whose names look normal. Requiring both for `INFECTED` keeps
+  the strongest alert for cases where the evidence agrees.
 * **Honest evaluation.** De-duplication before splitting, a separate *fresh* legitimate set (Tranco),
   held-out families, and an adaptive attacker (see `SECURITY_ANALYSIS.md`).
