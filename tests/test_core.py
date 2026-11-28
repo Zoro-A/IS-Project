@@ -29,7 +29,7 @@ def test_extract_domains_from_bind_log_line():
 def test_read_log_attributes_query_to_client(tmp_path):
     p = tmp_path / "q.log"
     p.write_text("client 10.0.0.5#1234 (abc.example.com): query: abc.example.com IN A\n")
-    assert read_log(p) == [("10.0.0.5", "abc.example.com")]
+    assert [(e.host, e.domain) for e in read_log(p)] == [("10.0.0.5", "abc.example.com")]
 
 
 def test_ngram_model_prefers_wordlike_names():
