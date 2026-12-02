@@ -38,7 +38,10 @@ def main(argv=None):
     ap.add_argument("--nx-min", type=int, default=10, help="NXDOMAIN names in the window to alert (default 10)")
     ap.add_argument("--threshold", type=float, help="DGA score threshold (default 0.5)")
     ap.add_argument("--out", default=str(DEFAULT_OUT), help="folder for state.json / alerts.jsonl")
-    ap.add_argument("--quiet", action="store_true", help="print alerts only, not each DGA-like name")
+    ap.add_argument("--quiet", action="store_true",
+                    help="print alerts only, not each DGA-like name or the status line")
+    ap.add_argument("--heartbeat", type=float, default=10,
+                    help="print a status line every N seconds (default 10, 0 = off)")
     args = ap.parse_args(argv)
 
     if args.list_ifaces:
@@ -55,8 +58,13 @@ def main(argv=None):
     source = f"replay of {Path(args.replay).name} at {args.speed:g}x" if args.replay else \
         f"live capture on {args.iface or 'default interface'}"
     mon = LiveMonitor(Detector(threshold=args.threshold), th, out_dir=args.out, source=source,
-                      printer=lambda s: print(s, flush=True), show_domains=not args.quiet)
-    print(f"DGA-Guard live monitor: {source}.  Ctrl+C to stop.\n", flush=True)
+                      printer=lambda s: print(s, flush=True), show_domains=not args.quiet,
+                      heartbeat_s=0 if args.quiet else args.heartbeat)
+    print(f"DGA-Guard live monitor: {source}.  Ctrl+C to stop.", flush=True)
+    if not args.quiet:
+        print("Prints DGA-like names and alerts as they happen, plus a status line every "
+              f"{args.heartbeat:g} s.\n" if args.heartbeat else
+              "Prints DGA-like names and alerts as they happen.\n", flush=True)
     try:
         if args.replay:
             mon.run_replay(args.replay, speed=args.speed)
