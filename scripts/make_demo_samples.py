@@ -12,8 +12,11 @@ domain the attacker registered, which resolves. DGA names come from the
 held-out TEST split, so the models never saw them.
 
 Outputs: demo_capture.pcap (queries + answers), dns_queries.log (dnsmasq /
-Pi-hole format, queries + answers), domains.txt
+Pi-hole format, queries + answers), domains.txt (a mixed list of legitimate
+sites and two names from every DGA family, for scan.py --file or the
+dashboard). --domains-only rebuilds just domains.txt.
 """
+import argparse
 import random
 import sys
 from datetime import datetime, timedelta
@@ -33,16 +36,43 @@ NORMAL = ["google.com", "www.youtube.com", "facebook.com", "web.whatsapp.com", "
           "www.reddit.com", "update.microsoft.com", "www.nu.edu.pk", "mail.google.com",
           "www.geo.tv", "www.jazz.com.pk", "chat.openai.com", "www.kaggle.com", "pypi.org"]
 TYPOS = ["gooogle.com", "wikipeida.org"]  # a human mistyping: NXDOMAIN, but only twice
+# Extra well-known sites for domains.txt only (not part of the simulated traffic).
+EXTRA_LEGIT = ["www.microsoft.com", "www.apple.com", "www.espncricinfo.com", "www.olx.com.pk",
+               "www.foodpanda.pk", "www.hbl.com", "www.coursera.org", "www.w3schools.com"]
 RESOLVER = "192.168.1.1"
+PER_FAMILY = 2  # DGA names per family in domains.txt
 
 
-def main():
-    from scapy.all import DNS, DNSQR, DNSRR, IP, UDP, Ether, wrpcap
+def write_domain_list(test: pd.DataFrame) -> int:
+    """Every legitimate site above plus PER_FAMILY held-out names from each of
+    the 25 DGA families, shuffled. Word-based families (suppobox, matsnu, gozi)
+    are included on purpose: the name models miss most of them."""
+    rng = random.Random(11)
+    picks = NORMAL + EXTRA_LEGIT
+    for _, grp in sorted(test.groupby("family")):
+        picks += grp.domain.sample(PER_FAMILY, random_state=3).tolist()
+    rng.shuffle(picks)
+    (OUT / "domains.txt").write_text("\n".join(picks) + "\n")
+    return len(picks)
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    ap.add_argument("--domains-only", action="store_true",
+                    help="rebuild only domains.txt, leaving the capture and log untouched")
+    args = ap.parse_args(argv)
 
     OUT.mkdir(exist_ok=True)
-    rng = random.Random(7)
     df = pd.read_csv(ROOT / "data" / "processed" / "dataset.csv.gz", keep_default_na=False)
     test = df[(df.split == "test") & (df.is_dga == 1)]
+    n = write_domain_list(test)
+    print(f"wrote {n} domains to {OUT / 'domains.txt'}")
+    if args.domains_only:
+        return
+
+    from scapy.all import DNS, DNSQR, DNSRR, IP, UDP, Ether, wrpcap
+
+    rng = random.Random(7)
     emotet = test[test.family == "emotet"].domain.sample(40, random_state=1).tolist()
     suppobox = test[test.family == "suppobox"].domain.sample(25, random_state=1).tolist()
     registered = {emotet[17], suppobox[11]}  # the attacker's C2 domain of the day resolves
@@ -92,11 +122,6 @@ def main():
         log.append(f"{stamp} dnsmasq[812]: reply {dom} is {ip if exists(dom) else 'NXDOMAIN'}")
     wrpcap(str(OUT / "demo_capture.pcap"), pkts)
     (OUT / "dns_queries.log").write_text("\n".join(log) + "\n")
-
-    with open(OUT / "domains.txt", "w") as fh:
-        picks = NORMAL[:8] + emotet[:4] + suppobox[:4] + test[test.family == "conficker"].domain.head(2).tolist()
-        rng.shuffle(picks)
-        fh.write("\n".join(picks) + "\n")
     print(f"wrote {len(events)} DNS queries ({len(pkts)} packets) to {OUT}")
 
 
