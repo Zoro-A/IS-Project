@@ -111,3 +111,25 @@ def test_live_monitor_replay_raises_alert(tmp_path):
     assert any("ALERT" in s for s in lines)
     assert (tmp_path / "state" / "state.json").exists()
     assert (tmp_path / "state" / "alerts.jsonl").read_text().strip()
+
+
+def test_heartbeat_reports_progress(tmp_path):
+    lines = []
+    mon = LiveMonitor(StubDetector(), printer=lines.append, heartbeat_s=10)
+    mon.run_replay(_pcap(tmp_path), speed=1000)
+    first = mon.heartbeat()
+    assert "12 DNS lookups (+12 new) from 1 host" in first and "12 failed" in first
+    assert "(+0 new)" in mon.heartbeat()  # counts only what arrived since the last line
+
+
+def test_bot_uses_fresh_names_unless_seeded(capsys):
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import simulate_bot
+    assert simulate_bot.bot_names("classic", 5, 1) == simulate_bot.bot_names("classic", 5, 1)
+    assert simulate_bot.bot_names("classic", 5, 1) != simulate_bot.bot_names("classic", 5, 2)
+    simulate_bot.lookup_os = lambda name: "stub"  # no real DNS lookups in tests
+    seeds = set()
+    for _ in range(3):
+        simulate_bot.main(["--family", "classic", "--count", "1", "--interval", "0"])
+        seeds.add(capsys.readouterr().out.split("(seed ")[1].split(";")[0])
+    assert len(seeds) > 1

@@ -33,8 +33,13 @@ def _clock(ts: float) -> str:
 
 class LiveMonitor:
     def __init__(self, detector, thresholds: Thresholds | None = None, out_dir: str | Path | None = None,
-                 source: str = "", printer=print, show_domains: bool = True):
+                 source: str = "", printer=print, show_domains: bool = True, heartbeat_s: float = 0):
         self.detector = detector
+        # Print a one-line "still watching" summary every heartbeat_s seconds
+        # (0 = off), so a quiet screen never looks like a dead monitor.
+        self.heartbeat_s = heartbeat_s
+        self._last_beat = time.time()
+        self._beat_queries = 0
         self.tracker = BehaviourTracker(thresholds)
         self.out_dir = Path(out_dir) if out_dir else None
         self.source = source
@@ -153,6 +158,22 @@ class LiveMonitor:
                     fh.write(json.dumps(alert) + "\n")
 
     # ------------------------------------------------------------ outputs
+    def heartbeat(self) -> str:
+        """Print and return a one-line summary of what has been seen so far."""
+        c = self.counts
+        new = c["queries"] - self._beat_queries
+        self._beat_queries, self._last_beat = c["queries"], time.time()
+        hosts = len(self.tracker.hosts)
+        line = (f"{_clock(time.time())}  watching: {c['queries']} DNS lookups (+{new} new) from "
+                f"{hosts} host{'s' if hosts != 1 else ''}, {c['nxdomain']} failed (NXDOMAIN), "
+                f"{len(self.flagged)} DGA-like, {len(self.alerts)} alert{'s' if len(self.alerts) != 1 else ''}")
+        self.print(line)
+        return line
+
+    def _maybe_heartbeat(self) -> None:
+        if self.heartbeat_s and time.time() - self._last_beat >= self.heartbeat_s:
+            self.heartbeat()
+
     def host_rows(self) -> list[dict]:
         rows = []
         for host in self.tracker.hosts:
@@ -196,6 +217,7 @@ class LiveMonitor:
                 if getattr(sniffer, "exception", None):
                     raise sniffer.exception
                 self.process()
+                self._maybe_heartbeat()
         finally:
             try:
                 sniffer.stop()
@@ -222,5 +244,6 @@ class LiveMonitor:
                 self.feed(pkt)
                 if time.time() - last_flush >= 0.5:
                     self.process()
+                    self._maybe_heartbeat()
                     last_flush = time.time()
         self.process()
